@@ -61,6 +61,38 @@ AIGC:
 | [留白之美：从马远夏圭到现代极简设计](https://www.tcpc.org.cn/21521.html) | 传统到现代极简的"互译"现成文章 |
 | [光明网：中国美学与极简主义](https://epaper.gmw.cn/gmrb/html/2022-05/20/nw.D110000gmrb_20220520_4-16.htm) | 主流媒体视角的中国美学解读 |
 
+### 设计网站与个人主页（国风极简）
+
+> 全部链接于 2026-08-10 实测验证（HTTP 200 或 GitHub API 复核）。
+
+| 设计网站（国风素材/灵感） | 说明 |
+| --- | --- |
+| [纹藏 · 中国纹样数据库](https://www.wenzang.cn/) | 399万+ 可编辑矢量纹样，可溯源可再造 |
+| [中国传统色彩](https://zhongguose.com/) | 传统色名+色号词典，东方配色直接取用 |
+| [故宫名画记](https://minghuaji.dpm.org.cn/) | 1000+ 故宫名画高清大图 |
+| [数字多宝阁](https://www.dpm.org.cn/shuziduobaoge.html) | 故宫文物 3D 建模，360° 旋转看釉色 |
+| [数字敦煌](https://ip.e-dunhuang.com/) | 敦煌壁画 720° 全景漫游 |
+| [千年调 · 宋代人物画谱](https://news.cgtn.com/event/2022/The-Song-Painted/index.html) | CGTN 数字展，宋画交互浏览 |
+| [中国图像志索引典](https://chineseiconography.org/) | 传统图像符号索引与解析 |
+| [纪妖](https://cbaigui.com/) | 3000+ 中国志怪资料库 |
+| [唐墓壁画数字展](https://oe.sxhm.com/tmbh/) | 乾陵唐墓壁画高清数字展 |
+| [古籍知识图谱](https://cnkgraph.com/) | 古籍知识图谱化解析 |
+| [中国非物质文化遗产网](https://www.ihchina.cn/) | 非遗项目官方档案 |
+
+| 东方极简官网范例 | 说明 |
+| --- | --- |
+| [花西子](https://www.florasis.com/) | 东方美学商业官网教科书，低饱和配色+纹样 |
+| [云门舞集](https://www.cloudgate.org.tw/) | 黑白留白线条，最纯粹的"东方极简" |
+| [无印良品（中国站）](https://www.muji.com.cn/) | 日系极简与东方审美同源参照 |
+
+| 个人主页（开源主题） | 说明 |
+| --- | --- |
+| [Hexo Theme Qing（青）](https://github.com/merrier/hexo-theme-qing) | 中国风 Hexo 主题：山水首屏/卷轴轮播/竹林归档/太极 Loading |
+| [FangYuan（方圆）](https://github.com/Virace/FangYuan) | 中文优先 Astro 个人站主题 |
+| [纸鸢 Astro](https://cnb.cool/icc.cool/grdoc-astro-vue) | Astro+Vue 个人主页模板 |
+| [BLOOM 侘寂美学博客](https://blog.csdn.net/zsh_1314520/article/details/162073447) | 侘寂极简博客首页源码教程，明暗双模式 |
+
+
 ## 🎨 灵感网站（找"美"的地方）
 
 | 资源 | 说明 | 适合谁 |
