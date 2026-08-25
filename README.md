@@ -98,6 +98,7 @@ AIGC:
 | 资源 | 说明 | 适合谁 |
 | --- | --- | --- |
 | [Minimal Gallery](https://minimal.gallery) | 极简主义设计专项画廊 | 喜欢干净风格、想提升审美的人 |
+| [Variant](https://variant.com) | 通过自然语音prompt生成UI界面/排版和视觉 | 适合找灵感，个性化设计的人 |
 | [Collect UI](https://collectui.com) | 卡片/按钮/表单等 UI 组件灵感库 | 做设计、做网页、做小程序的人 |
 | [Awwwards](https://www.awwwards.com) | 全球顶级网页设计奖 | 设计师找高端参考 |
 | [CSS Design Awards](https://www.cssdesignawards.com) | CSS 设计奖，技术与美学结合 | 前端设计师 |
