@@ -1,0 +1,53 @@
+name: Capture Website Previews
+
+on:
+  workflow_dispatch:
+    inputs:
+      overwrite:
+        description: "Overwrite existing WebP previews"
+        type: boolean
+        default: false
+      limit:
+        description: "Max sites to capture (0 = all)"
+        type: string
+        default: "0"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Playwright & Pillow
+        run: |
+          pip install playwright pillow
+          playwright install chromium
+          playwright install-deps chromium
+
+      - name: Capture live website screenshots
+        run: |
+          ARGS=""
+          if [ "${{ inputs.overwrite }}" = "true" ]; then
+            ARGS="$ARGS --overwrite"
+          fi
+          if [ "${{ inputs.limit }}" != "0" ] && [ -n "${{ inputs.limit }}" ]; then
+            ARGS="$ARGS --limit ${{ inputs.limit }}"
+          fi
+          python3 scripts/capture_previews.py $ARGS
+
+      - name: Open PR with new previews
+        uses: peter-evans/create-pull-request@v6
+        with:
+          commit-message: "chore: update real website preview screenshots"
+          branch: "chore/capture-previews"
+          title: "chore: capture real website previews"
+          body: "Automated 1280x800 WebP screenshots generated via Playwright."
+          delete-branch: true
