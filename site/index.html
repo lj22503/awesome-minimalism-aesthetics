@@ -3,157 +3,204 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Awesome Minimalism — Global Aesthetics & Reverse-Engineering Bazaar</title>
-  <meta name="description" content="全球极简主义美学案例与设计系统逆向拆解展馆。提供实时配色色板、字体组合、减法动作、CSS Token、Reverse-Engineer Prompt 与 DESIGN.md。" />
+  <title>Awesome Minimalism — Visual-First Aesthetics Gallery</title>
+  <meta name="description" content="高对比、视觉优先的极简主义美学灵感画廊。先凭直觉感受创意方向，再一键复制 Code Prompt、Design Prompt 与 CSS Tokens。" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
   <header class="topbar">
-    <div class="container topbar-inner">
+    <div class="shell topbar-inner">
       <div class="brand">
-        <a href="./" class="brand-title">Awesome Minimalism</a>
-        <span class="brand-count" id="liveCount" aria-live="polite">0 Works</span>
+        <a href="./" class="brand-mark" aria-label="Awesome Minimalism home">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="brand-title">Awesome Minimalism</span>
+        </a>
+        <span class="brand-count" id="liveCount" aria-live="polite">45 Works</span>
       </div>
 
-      <div class="topbar-actions">
+      <div class="topbar-center">
+        <div class="segmented" id="toneSwitch" role="tablist" aria-label="Tone filter">
+          <button type="button" class="seg-btn active" data-tone="All" role="tab" aria-selected="true">All</button>
+          <button type="button" class="seg-btn" data-tone="light" role="tab" aria-selected="false">Light</button>
+          <button type="button" class="seg-btn" data-tone="dark" role="tab" aria-selected="false">Dark</button>
+        </div>
+
         <label class="search-wrap" aria-label="Search works">
-          <span class="search-icon" aria-hidden="true">⌕</span>
+          <svg class="search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
           <input
             id="searchInput"
             type="search"
-            placeholder="搜索作品、流派、减法动作…  ( / )"
+            placeholder="搜索作品、流派、风格… ( / )"
             autocomplete="off"
           />
         </label>
+      </div>
 
-        <button id="themeToggle" class="btn btn-outline" type="button" aria-label="Toggle Light/Dark theme">
-          Dark
+      <div class="topbar-actions">
+        <button id="themeToggle" class="btn btn-icon" type="button" aria-label="Toggle Light/Dark theme" title="切换站点明暗主题">
+          <span id="themeIcon" aria-hidden="true">◐</span>
         </button>
-
         <a
           class="btn btn-solid"
           href="https://github.com/lj22503/awesome-minimalism-aesthetics/issues/new?template=submit-work.yml"
           target="_blank"
           rel="noopener noreferrer"
         >
-          提交新作品
+          提交作品
         </a>
       </div>
     </div>
   </header>
 
-  <main class="container">
-    <section class="hero">
-      <p class="eyebrow">GLOBAL RESOURCE &amp; REVERSE-ENGINEERING BAZAAR</p>
-      <h1>少即是美，拆到骨架。</h1>
+  <main class="shell">
+    <section class="gallery-hero">
+      <div class="hero-copy">
+        <p class="eyebrow">VISUAL-FIRST AESTHETICS GALLERY</p>
+        <h1>先看见气场，再拿走提示词。</h1>
+      </div>
       <p class="hero-sub">
-        收录全球与中国传统极简标杆，提炼每件作品的色板 Token、字体层级与「减法动作」，支持一键复制 CSS 变量与 Agent 逆向 Prompt。
+        45 个全球与东方极简标杆，每个卡片直接呈现可感知的构图与色彩骨架——点击任意作品，一键复制 Code / Design Prompt 与 CSS Token。
       </p>
     </section>
 
-    <section class="filter-bar" aria-label="Filters">
-      <div class="filter-row">
-        <span class="filter-label">Category</span>
-        <div class="chips" id="categoryChips"></div>
-      </div>
-      <div class="filter-row">
-        <span class="filter-label">Style</span>
+    <section class="filter-strip" aria-label="Gallery filters">
+      <div class="filter-line">
+        <span class="filter-tag">Style</span>
         <div class="chips" id="styleChips"></div>
       </div>
-      <div class="filter-row filter-row-inline">
-        <div class="filter-group">
-          <span class="filter-label">Region</span>
-          <div class="chips" id="regionChips"></div>
+      <div class="filter-line filter-line-secondary">
+        <div class="filter-pair">
+          <span class="filter-tag">Category</span>
+          <div class="chips" id="categoryChips"></div>
         </div>
-        <div class="filter-group">
-          <span class="filter-label">Tone</span>
-          <div class="chips" id="toneChips"></div>
+        <div class="filter-controls">
+          <label class="select-wrap" aria-label="Filter by region">
+            <span class="filter-tag">Region</span>
+            <select id="regionSelect" class="region-select"></select>
+          </label>
+          <button id="resetFilters" class="btn btn-ghost" type="button">重置</button>
         </div>
-        <button id="resetFilters" class="btn btn-ghost" type="button">重置筛选</button>
       </div>
     </section>
 
-    <section id="worksGrid" class="works-grid" aria-live="polite"></section>
+    <section id="worksGrid" class="works-grid" aria-live="polite" aria-label="Minimalism gallery"></section>
 
-    <p id="emptyState" class="empty-state" hidden>
-      未找到匹配作品，请尝试清空关键词或重置筛选条件。
-    </p>
+    <div id="emptyState" class="empty-state" hidden>
+      <p>没有找到匹配的作品。</p>
+      <button id="emptyResetBtn" class="btn btn-outline" type="button">恢复全部 45 个作品</button>
+    </div>
   </main>
 
   <footer class="footer">
-    <div class="container footer-inner">
-      <span>Awesome Minimalism · Zero-build data-driven gallery</span>
+    <div class="shell footer-inner">
+      <span>Awesome Minimalism · Pure HTML/CSS/SVG live previews · Zero external hotlinks</span>
       <span>
-        <a href="https://github.com/lj22503/awesome-minimalism-aesthetics" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+        <a href="https://github.com/lj22503/awesome-minimalism-aesthetics" target="_blank" rel="noopener noreferrer">GitHub</a>
         · CC0-1.0
       </span>
     </div>
   </footer>
 
-  <!-- Detail Drawer -->
-  <div id="drawerBackdrop" class="drawer-backdrop" hidden></div>
-  <aside id="detailDrawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" hidden>
-    <div class="drawer-header">
-      <div>
-        <p class="drawer-eyebrow" id="drawerMeta"></p>
-        <h2 id="drawerTitle"></h2>
-      </div>
-      <button id="drawerClose" class="btn btn-outline drawer-close" type="button" aria-label="Close drawer">✕</button>
-    </div>
-
-    <div class="drawer-body">
-      <div class="drawer-section">
-        <div class="section-head">
-          <h3>Live Skeleton Previewer</h3>
-          <span class="mono-small" id="specimenFontLabel"></span>
-        </div>
-        <div id="specimenCard" class="specimen-card">
-          <div class="specimen-top">
-            <span class="specimen-tag" id="specimenStyleTag"></span>
-            <span class="specimen-dot" id="specimenAccentDot"></span>
+  <!-- Detail Showcase Modal -->
+  <div id="modalBackdrop" class="modal-backdrop" hidden>
+    <div id="detailModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <header class="modal-header">
+        <div class="modal-title-group">
+          <div class="modal-meta-row">
+            <span class="modal-index" id="modalIndex">#01</span>
+            <span class="modal-meta" id="modalMeta"></span>
+            <span class="badge-accent" id="modalDesignBadge" hidden>DESIGN.md</span>
           </div>
-          <h4 class="specimen-heading" id="specimenTitle">Less, but better.</h4>
-          <p class="specimen-copy" id="specimenCopy"></p>
-          <div class="specimen-actions">
-            <span class="specimen-btn-primary" id="specimenBtn">Primary Action</span>
-            <span class="specimen-btn-ghost" id="specimenLink">Explore Spec →</span>
+          <h2 id="modalTitle"></h2>
+        </div>
+
+        <div class="modal-header-actions">
+          <button id="modalPrev" class="btn btn-icon" type="button" aria-label="Previous work" title="上一个 (←)">←</button>
+          <button id="modalNext" class="btn btn-icon" type="button" aria-label="Next work" title="下一个 (→)">→</button>
+          <a id="modalExternalLink" class="btn btn-outline" href="#" target="_blank" rel="noopener noreferrer">访问原站 ↗</a>
+          <button id="modalClose" class="btn btn-icon" type="button" aria-label="Close modal" title="关闭 (Esc)">✕</button>
+        </div>
+      </header>
+
+      <div class="modal-body">
+        <!-- Interactive Showcase Stage -->
+        <section class="showcase-stage-wrap">
+          <div class="stage-toolbar">
+            <span class="stage-label" id="stageArchetypeLabel">LIVE PREVIEW</span>
+            <div class="stage-toggles">
+              <div class="mini-seg" role="group" aria-label="Preview viewport">
+                <button type="button" class="mini-seg-btn active" data-viewport="desktop">Desktop</button>
+                <button type="button" class="mini-seg-btn" data-viewport="mobile">Mobile</button>
+              </div>
+              <div class="mini-seg" role="group" aria-label="Preview polarity">
+                <button type="button" class="mini-seg-btn active" data-polarity="original">原色</button>
+                <button type="button" class="mini-seg-btn" data-polarity="inverted">反色</button>
+              </div>
+            </div>
+          </div>
+          <div id="showcaseStage" class="showcase-stage">
+            <div id="showcaseFrame" class="showcase-frame"></div>
+          </div>
+        </section>
+
+        <!-- Two-Column Detail Grid -->
+        <div class="modal-columns">
+          <!-- Left: Plain-language breakdown + Style System -->
+          <div class="modal-col">
+            <section class="detail-panel">
+              <h3 class="panel-heading">灵感拆解</h3>
+              <div class="insight-item">
+                <span class="insight-kicker">第一眼亮点</span>
+                <p id="modalWhy"></p>
+              </div>
+              <div class="insight-item">
+                <span class="insight-kicker">它删掉了什么</span>
+                <p id="modalSubtraction"></p>
+              </div>
+              <div class="tag-list" id="modalTags"></div>
+            </section>
+
+            <section class="detail-panel">
+              <div class="panel-head-row">
+                <h3 class="panel-heading">Style System</h3>
+                <button id="modalCopyCssBtn" class="btn-link" type="button">复制 CSS Variables</button>
+              </div>
+              <div id="modalSwatches" class="modal-swatches"></div>
+              <div class="type-specimen" id="modalTypeSpecimen"></div>
+            </section>
+          </div>
+
+          <!-- Right: Prompt Tabs & 1-click Copy -->
+          <div class="modal-col">
+            <section class="detail-panel prompt-panel">
+              <div class="prompt-tabs-bar">
+                <div class="prompt-tabs" role="tablist" aria-label="Prompt and specification tabs">
+                  <button type="button" class="prompt-tab active" data-tab="code" role="tab" aria-selected="true">Code Prompt</button>
+                  <button type="button" class="prompt-tab" data-tab="design" role="tab" aria-selected="false">Design Prompt</button>
+                  <button type="button" class="prompt-tab" data-tab="css" role="tab" aria-selected="false">CSS Tokens</button>
+                  <button type="button" class="prompt-tab" data-tab="designmd" id="tabDesignMd" role="tab" aria-selected="false" hidden>DESIGN.md</button>
+                </div>
+                <button id="modalCopyActiveBtn" class="btn btn-solid btn-sm" type="button">Copy</button>
+              </div>
+
+              <div class="prompt-content-wrap">
+                <pre id="modalPromptOutput" class="prompt-output"></pre>
+              </div>
+
+              <div class="prompt-footer-actions">
+                <button id="modalCopyCssSecondary" class="btn btn-outline btn-sm" type="button">复制 CSS 变量</button>
+                <button id="modalViewDesignMdBtn" class="btn btn-outline btn-sm" type="button" hidden>查看 DESIGN.md</button>
+                <a id="modalSourceFooterLink" class="btn btn-ghost btn-sm" href="#" target="_blank" rel="noopener noreferrer">原站链接 ↗</a>
+              </div>
+            </section>
           </div>
         </div>
       </div>
-
-      <div class="drawer-section">
-        <h3>Color Tokens</h3>
-        <div id="drawerSwatches" class="drawer-swatches"></div>
-        <pre class="code-box" id="drawerCssBox"></pre>
-        <div class="drawer-btn-row">
-          <button id="drawerCopyCss" class="btn btn-solid" type="button">复制 CSS Token</button>
-          <a id="drawerExternalLink" class="btn btn-outline" href="#" target="_blank" rel="noopener noreferrer">访问原站 ↗</a>
-        </div>
-      </div>
-
-      <div class="drawer-section">
-        <h3>减法动作 &amp; 结构巧思</h3>
-        <p class="drawer-note"><strong>删掉了什么：</strong><span id="drawerSubtraction"></span></p>
-        <p class="drawer-note"><strong>为什么有效：</strong><span id="drawerWhy"></span></p>
-      </div>
-
-      <div class="drawer-section">
-        <div class="section-head">
-          <h3>Reverse-Engineer Prompt</h3>
-          <button id="drawerCopyPrompt" class="btn btn-outline" type="button">复制 Prompt</button>
-        </div>
-        <pre class="code-box" id="drawerPromptBox"></pre>
-      </div>
-
-      <div class="drawer-section" id="drawerDesignMdSection" hidden>
-        <div class="section-head">
-          <h3 id="drawerDesignMdTitle">DESIGN.md Breakdown</h3>
-          <span class="mono-small" id="drawerDesignMdPath"></span>
-        </div>
-        <pre class="code-box code-box-tall" id="drawerDesignMdBox"></pre>
-      </div>
     </div>
-  </aside>
+  </div>
 
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
