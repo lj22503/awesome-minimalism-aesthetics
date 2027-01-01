@@ -1,0 +1,103 @@
+name: 提交新极简作品 / Submit Minimalist Work
+description: 推荐一个值得逆向拆解的极简主义网站、设计系统或东方美学案例
+title: "[Work] "
+labels: ["new-work"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢分享！请尽量提供**可访问的实测 URL**、主色 Hex、字体组合与一句「减法动作」。审核合并后将同步进 `data/works.json` 并自动更新展馆站点。
+  - type: input
+    id: name
+    attributes:
+      label: 作品名称 / Name
+      placeholder: 例如：Minimal Gallery / 云门舞集
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 网站 URL / Verified URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: dropdown
+    id: region
+    attributes:
+      label: 区域 / Region
+      options:
+        - Global
+        - Europe
+        - Japan
+        - China
+        - North America
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 分类 / Category
+      options:
+        - Web Showcase
+        - Typography
+        - Editorial & Print
+        - Product & Industrial
+        - Chinese & Eastern
+        - Architecture & Space
+        - CSS Base
+        - Design System
+    validations:
+      required: true
+  - type: dropdown
+    id: style
+    attributes:
+      label: 风格流派 / Style School
+      options:
+        - Swiss Grid
+        - Japanese Ma
+        - Dieter Rams
+        - Editorial Print
+        - Brutalist Minimal
+        - Mono-Type
+        - Eastern Ink
+        - Classless Web
+    validations:
+      required: true
+  - type: dropdown
+    id: tone
+    attributes:
+      label: 明暗基调 / Tone
+      options:
+        - light
+        - dark
+        - both
+    validations:
+      required: true
+  - type: input
+    id: palette
+    attributes:
+      label: 配色 Hex（bg / surface / ink / muted / accent）
+      placeholder: "#F4F4F2, #FFFFFF, #111111, #666662, #D9381E"
+    validations:
+      required: false
+  - type: input
+    id: fonts
+    attributes:
+      label: 字体组合 / Font Pair (Display / Body / Mono)
+      placeholder: "Inter / Inter / JetBrains Mono"
+    validations:
+      required: false
+  - type: textarea
+    id: subtraction
+    attributes:
+      label: 减法动作 / What did they deliberately remove?
+      placeholder: 用一句话指出它刻意删掉了什么（例如：删掉渐变阴影与多余导航，只留单列文字与网格线）。
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 为什么有效 / Why it works（可选）
+      placeholder: 一句话概括视觉/结构上的巧思。
+    validations:
+      required: false
