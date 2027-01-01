@@ -1,6 +1,7 @@
 (() => {
   const state = {
     query: "",
+    scope: "all",
     category: "All",
     style: "All",
     region: "All",
@@ -23,6 +24,11 @@
     themeToggle: document.getElementById("themeToggle"),
     themeIcon: document.getElementById("themeIcon"),
     toneSwitch: document.getElementById("toneSwitch"),
+    scopeSwitch: document.getElementById("scopeSwitch"),
+    scopeCountAll: document.getElementById("scopeCountAll"),
+    scopeCountReal: document.getElementById("scopeCountReal"),
+    scopeCountPattern: document.getElementById("scopeCountPattern"),
+    scopeCountTools: document.getElementById("scopeCountTools"),
     styleChips: document.getElementById("styleChips"),
     categoryChips: document.getElementById("categoryChips"),
     regionSelect: document.getElementById("regionSelect"),
@@ -37,12 +43,14 @@
     modalNext: document.getElementById("modalNext"),
     modalIndex: document.getElementById("modalIndex"),
     modalMeta: document.getElementById("modalMeta"),
+    modalLiveBadge: document.getElementById("modalLiveBadge"),
     modalDesignBadge: document.getElementById("modalDesignBadge"),
     modalTitle: document.getElementById("modalTitle"),
     modalExternalLink: document.getElementById("modalExternalLink"),
     modalSourceFooterLink: document.getElementById("modalSourceFooterLink"),
     stageArchetypeLabel: document.getElementById("stageArchetypeLabel"),
     showcaseFrame: document.getElementById("showcaseFrame"),
+    modalSkeleton: document.getElementById("modalSkeleton"),
     modalWhy: document.getElementById("modalWhy"),
     modalSubtraction: document.getElementById("modalSubtraction"),
     modalTags: document.getElementById("modalTags"),
@@ -161,6 +169,53 @@
     if (style === "Editorial Print") return { id: "editorial", label: "Editorial Specimen" };
     if (style === "Classless Web") return { id: "classless", label: "Pure Semantic Sheet" };
     return { id: "swiss-grid", label: "Swiss Grid Poster" };
+  }
+
+  /* Top-level collection filter: all / real / pattern / tools */
+  function matchesScope(work, scope) {
+    if (scope === "all") return true;
+    const archId = getArchetype(work).id;
+    const tags = work.tags || [];
+
+    if (scope === "real") {
+      return Boolean(work.preview_image);
+    }
+    if (scope === "pattern") {
+      return (
+        archId === "eastern-color" ||
+        archId === "eastern-pattern" ||
+        tags.some((t) => ["pattern", "color", "palette", "symbols"].includes(t))
+      );
+    }
+    if (scope === "tools") {
+      return (
+        ["CSS Base", "Design System", "Typography"].includes(work.category) ||
+        tags.some((t) =>
+          ["design-md", "classless", "css", "tokens", "tools", "open-source", "skill", "json-schema", "awesome-list", "theme"].includes(t)
+        )
+      );
+    }
+    return true;
+  }
+
+  function buildSkeletonSummary(work) {
+    const arch = getArchetype(work);
+    const skeletonMap = {
+      "eastern-color": "全屏染色画布 + 竖排衬线色名 + 侧栏 CMYK/RGB 等宽参数，零卡片框线干扰。",
+      "eastern-pattern": "双栏装裱框架：左侧高密度矢量纹样格纹，右侧留白题签、卷号与朱砂印。",
+      "eastern-dark": "暗场聚光灯单主轴舞台：中心陈列文物/洞窟全景，四周极细元数据静默退后。",
+      "eastern-scroll": "宣纸低饱和长卷流：顶部轻导航 + 大比例影像/画作视口 + 底部衬线题跋。",
+      "swiss-bento": "高对比 Bento 区块网格：主视觉块 / 强调色数据块 / 字体标本块形成节奏。",
+      "japanese-ma": "居中画幅 + 45%+ 呼吸留白：以微弱纸面明度差取代边框与投影。",
+      "dieter-rams": "功能主义双区结构：左侧参数栅格与状态指示灯，右侧核心操作控件。",
+      "brutalist": "粗黑实线边框 + 硬偏移阴影 + 反常规大字标题，直白暴露页面原始骨架。",
+      "mono": "单栏终端/索引视窗：等宽字体贯穿标题与元数据，细横线区分层级。",
+      "editorial": "杂志跨页比例：放大字标或首字居中，搭配克制的多栏阅读正文与页眉细线。",
+      "classless": "居中单栏语义 HTML 文档流：零复杂网格，靠字号、引用线与行高建立秩序。",
+      "swiss-grid": "严格 4 列瑞士网格 + 1px 发丝分割线 + 单一信号色几何块锚定视觉重心。",
+    };
+    const base = skeletonMap[arch.id] || skeletonMap["swiss-grid"];
+    return `${base}（${work.style} · ${work.tone} · ${work.fonts.display} / ${work.fonts.body}）`;
   }
 
   function renderEasternPatternSvg(seed, accent, ink) {
@@ -556,6 +611,7 @@
   }
 
   function matches(work) {
+    if (!matchesScope(work, state.scope)) return false;
     if (state.tone !== "All" && work.tone !== state.tone && work.tone !== "both") return false;
     if (state.category !== "All" && work.category !== state.category) return false;
     if (state.style !== "All" && work.style !== state.style) return false;
@@ -605,6 +661,21 @@
     });
   }
 
+  function syncScopeButtons() {
+    els.scopeSwitch.querySelectorAll(".scope-btn").forEach((btn) => {
+      const active = btn.dataset.scope === state.scope;
+      btn.classList.toggle("active", active);
+      btn.setAttribute("aria-selected", String(active));
+    });
+  }
+
+  function updateScopeCounts() {
+    els.scopeCountAll.textContent = String(works.length);
+    els.scopeCountReal.textContent = String(works.filter((w) => matchesScope(w, "real")).length);
+    els.scopeCountPattern.textContent = String(works.filter((w) => matchesScope(w, "pattern")).length);
+    els.scopeCountTools.textContent = String(works.filter((w) => matchesScope(w, "tools")).length);
+  }
+
   function renderGrid() {
     filteredWorks = works.filter(matches);
     els.liveCount.textContent =
@@ -618,20 +689,34 @@
     const fragment = document.createDocumentFragment();
     filteredWorks.forEach((work, idx) => {
       const origIdx = works.indexOf(work);
-      const num = formatIndex(origIdx >= 0 ? origIdx : idx);
+      const safeOrigIdx = origIdx >= 0 ? origIdx : idx;
+      const num = formatIndex(safeOrigIdx);
       const card = document.createElement("article");
       card.className = "work-card";
 
+      const hasRealImg = Boolean(work.preview_image);
+      const liveBadge = hasRealImg
+        ? `<span class="card-live-badge">实站</span>`
+        : "";
       const designBadge = work.designMdPath
         ? `<span class="card-design-dot">DESIGN.md</span>`
+        : "";
+      const realImgMarkup = hasRealImg
+        ? `<img class="card-preview-img" src="${escapeHtml(work.preview_image)}" loading="lazy" alt="${escapeHtml(work.name)} 实站截图" />`
         : "";
 
       card.innerHTML = `
         <button class="card-visual-trigger" type="button" aria-label="查看 ${escapeHtml(work.name)} 详情">
           <div class="card-visual-inner">
-            ${renderPreview(work, origIdx >= 0 ? origIdx : idx, "original")}
+            <div class="card-preview-fallback">
+              ${renderPreview(work, safeOrigIdx, "original")}
+            </div>
+            ${realImgMarkup}
           </div>
-          ${designBadge}
+          <div class="card-badges-left">
+            ${liveBadge}
+            ${designBadge}
+          </div>
           <span class="card-hover-pill">查看 &amp; 复制 Prompt ↗</span>
         </button>
         <div class="card-meta-strip">
@@ -645,6 +730,15 @@
           <button class="card-copy-btn" type="button" aria-label="复制 ${escapeHtml(work.name)} Prompt">Copy</button>
         </div>
       `;
+
+      const imgEl = card.querySelector(".card-preview-img");
+      if (imgEl) {
+        imgEl.addEventListener("error", () => {
+          imgEl.remove();
+          const badgeEl = card.querySelector(".card-live-badge");
+          if (badgeEl) badgeEl.remove();
+        });
+      }
 
       const openHandler = () => openModal(work, idx);
       card.querySelector(".card-visual-trigger").addEventListener("click", openHandler);
@@ -663,14 +757,31 @@
   function renderModalStage() {
     if (!activeWork) return;
     const origIdx = works.indexOf(activeWork);
+    const safeOrigIdx = origIdx >= 0 ? origIdx : 0;
     const arch = getArchetype(activeWork);
-    els.stageArchetypeLabel.textContent = `${arch.label} · LIVE PREVIEW`;
+    const useRealScreenshot =
+      Boolean(activeWork.preview_image) && state.previewPolarity === "original";
+
     els.showcaseFrame.classList.toggle("is-mobile", state.previewViewport === "mobile");
-    els.showcaseFrame.innerHTML = renderPreview(
-      activeWork,
-      origIdx >= 0 ? origIdx : 0,
-      state.previewPolarity
-    );
+
+    if (useRealScreenshot) {
+      els.stageArchetypeLabel.textContent = `${arch.label} · 实站截图`;
+      els.showcaseFrame.innerHTML = `<img class="stage-preview-img" src="${escapeHtml(activeWork.preview_image)}" alt="${escapeHtml(activeWork.name)} 实站截图" />`;
+      const img = els.showcaseFrame.querySelector(".stage-preview-img");
+      if (img) {
+        img.addEventListener("error", () => {
+          els.stageArchetypeLabel.textContent = `${arch.label} · LIVE PREVIEW`;
+          els.showcaseFrame.innerHTML = renderPreview(activeWork, safeOrigIdx, state.previewPolarity);
+        });
+      }
+    } else {
+      els.stageArchetypeLabel.textContent = `${arch.label} · LIVE PREVIEW`;
+      els.showcaseFrame.innerHTML = renderPreview(
+        activeWork,
+        safeOrigIdx,
+        state.previewPolarity
+      );
+    }
 
     document.querySelectorAll("[data-viewport]").forEach((btn) => {
       btn.classList.toggle("active", btn.dataset.viewport === state.previewViewport);
@@ -696,8 +807,10 @@
     els.modalTitle.textContent = work.name;
     els.modalExternalLink.href = work.url;
     els.modalSourceFooterLink.href = work.url;
+    els.modalLiveBadge.hidden = !work.preview_image;
     els.modalDesignBadge.hidden = !work.designMdPath;
 
+    els.modalSkeleton.textContent = buildSkeletonSummary(work);
     els.modalWhy.textContent = work.whyItWorks;
     els.modalSubtraction.textContent = work.subtraction;
     els.modalTags.innerHTML = (work.tags || [])
@@ -779,12 +892,14 @@
 
   function resetAllFilters(categories, styles) {
     state.query = "";
+    state.scope = "all";
     state.category = "All";
     state.style = "All";
     state.region = "All";
     state.tone = "All";
     els.searchInput.value = "";
     els.regionSelect.value = "All";
+    syncScopeButtons();
     syncToneButtons();
     renderChipGroup(els.styleChips, "style", styles);
     renderChipGroup(els.categoryChips, "category", categories);
@@ -822,6 +937,7 @@
   async function bootstrap() {
     initTheme();
     await loadData();
+    updateScopeCounts();
 
     const styles = uniqueValues("style");
     const categories = uniqueValues("category");
@@ -836,6 +952,14 @@
     els.regionSelect.addEventListener("change", (e) => {
       state.region = e.target.value;
       renderGrid();
+    });
+
+    els.scopeSwitch.querySelectorAll(".scope-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.scope = btn.dataset.scope;
+        syncScopeButtons();
+        renderGrid();
+      });
     });
 
     els.toneSwitch.querySelectorAll(".seg-btn").forEach((btn) => {

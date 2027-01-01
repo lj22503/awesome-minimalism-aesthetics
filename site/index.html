@@ -62,8 +62,23 @@
         <h1>先看见气场，再拿走提示词。</h1>
       </div>
       <p class="hero-sub">
-        45 个全球与东方极简标杆，每个卡片直接呈现可感知的构图与色彩骨架——点击任意作品，一键复制 Code / Design Prompt 与 CSS Token。
+        45 个全球与东方极简标杆，实站截图与实时构图骨架同屏展示——点击任意作品，查看「网站解构」并一键复制 Code / Design Prompt 与 CSS Token。
       </p>
+    </section>
+
+    <section class="scope-bar" id="scopeSwitch" role="tablist" aria-label="Top-level gallery collections">
+      <button type="button" class="scope-btn active" data-scope="all" role="tab" aria-selected="true">
+        全部 <span class="scope-count" id="scopeCountAll">45</span>
+      </button>
+      <button type="button" class="scope-btn" data-scope="real" role="tab" aria-selected="false">
+        实站案例 <span class="scope-count" id="scopeCountReal">0</span>
+      </button>
+      <button type="button" class="scope-btn" data-scope="pattern" role="tab" aria-selected="false">
+        纹路与色场 <span class="scope-count" id="scopeCountPattern">0</span>
+      </button>
+      <button type="button" class="scope-btn" data-scope="tools" role="tab" aria-selected="false">
+        规范与工具 <span class="scope-count" id="scopeCountTools">0</span>
+      </button>
     </section>
 
     <section class="filter-strip" aria-label="Gallery filters">
@@ -96,7 +111,7 @@
 
   <footer class="footer">
     <div class="shell footer-inner">
-      <span>Awesome Minimalism · Pure HTML/CSS/SVG live previews · Zero external hotlinks</span>
+      <span>Awesome Minimalism · Real previews &amp; live HTML/CSS/SVG archetypes</span>
       <span>
         <a href="https://github.com/lj22503/awesome-minimalism-aesthetics" target="_blank" rel="noopener noreferrer">GitHub</a>
         · CC0-1.0
@@ -112,6 +127,7 @@
           <div class="modal-meta-row">
             <span class="modal-index" id="modalIndex">#01</span>
             <span class="modal-meta" id="modalMeta"></span>
+            <span class="badge-live" id="modalLiveBadge" hidden>实站</span>
             <span class="badge-accent" id="modalDesignBadge" hidden>DESIGN.md</span>
           </div>
           <h2 id="modalTitle"></h2>
@@ -148,10 +164,14 @@
 
         <!-- Two-Column Detail Grid -->
         <div class="modal-columns">
-          <!-- Left: Plain-language breakdown + Style System -->
+          <!-- Left: Website Breakdown + Style System -->
           <div class="modal-col">
             <section class="detail-panel">
-              <h3 class="panel-heading">灵感拆解</h3>
+              <h3 class="panel-heading">网站解构</h3>
+              <div class="insight-item">
+                <span class="insight-kicker">结构骨架</span>
+                <p id="modalSkeleton"></p>
+              </div>
               <div class="insight-item">
                 <span class="insight-kicker">第一眼亮点</span>
                 <p id="modalWhy"></p>
