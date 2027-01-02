@@ -7,13 +7,30 @@
     "category": "Chinese & Eastern",
     "style": "Eastern Ink",
     "tone": "light",
-    "palette": { "bg": "#F6F3EC", "surface": "#FFFFFF", "ink": "#1C1B18", "muted": "#6F6A61", "accent": "#B33A2E" },
-    "fonts": { "display": "Noto Serif SC", "body": "PingFang SC", "mono": "JetBrains Mono" },
+    "palette": {
+      "bg": "#F6F3EC",
+      "surface": "#FFFFFF",
+      "ink": "#1C1B18",
+      "muted": "#6F6A61",
+      "accent": "#B33A2E"
+    },
+    "fonts": {
+      "display": "Noto Serif SC",
+      "body": "PingFang SC",
+      "mono": "JetBrains Mono"
+    },
     "subtraction": "删掉繁复的背景底纹与浮夸弹窗，只留高清可编辑矢量纹样与朝代溯源索引。",
     "whyItWorks": "以素白宣纸底衬托极高密度的纹样线条，繁与简形成 museum-grade 张力。",
     "prompt": "Design an Eastern pattern archive inspired by Wenzang: warm rice-paper bg #F6F3EC, pure white sample tiles #FFFFFF, charcoal ink #1C1B18, cinnabar seal accent #B33A2E, serif headings, crisp 1px borders, zero drop shadows, generous negative space around intricate vector motifs.",
     "designMdPath": "design-md/eastern-editorial.md",
-    "tags": ["migrated", "pattern", "vector", "heritage", "china"]
+    "tags": [
+      "migrated",
+      "pattern",
+      "vector",
+      "heritage",
+      "china"
+    ],
+    "layer": "source_library"
   },
   {
     "id": "zhongguose",
@@ -23,13 +40,30 @@
     "category": "Chinese & Eastern",
     "style": "Eastern Ink",
     "tone": "both",
-    "palette": { "bg": "#F2EFE9", "surface": "#FFFFFF", "ink": "#201F1C", "muted": "#6E6A63", "accent": "#C04851" },
-    "fonts": { "display": "Noto Serif SC", "body": "PingFang SC", "mono": "SFMono-Regular" },
+    "palette": {
+      "bg": "#F2EFE9",
+      "surface": "#FFFFFF",
+      "ink": "#201F1C",
+      "muted": "#6E6A63",
+      "accent": "#C04851"
+    },
+    "fonts": {
+      "display": "Noto Serif SC",
+      "body": "PingFang SC",
+      "mono": "SFMono-Regular"
+    },
     "subtraction": "删掉一切无关导航与解释长文，整屏就是一个随点击染色的传统色号与竖排色名。",
     "whyItWorks": "用整站背景色本身作为唯一主角，把色彩词典做成可沉浸呼吸的视觉标本。",
     "prompt": "Build an interactive traditional color dictionary inspired by Zhongguose: full-viewport color wash transitions, vertical serif color title, crisp CMYK/RGB/HEX monospace readouts, zero card chrome or heavy UI overlays.",
     "designMdPath": "design-md/eastern-editorial.md",
-    "tags": ["migrated", "color", "palette", "chinese", "interactive"]
+    "tags": [
+      "migrated",
+      "color",
+      "palette",
+      "chinese",
+      "interactive"
+    ],
+    "layer": "source_library"
   },
   {
     "id": "cloudgate",
@@ -39,13 +73,30 @@
     "category": "Chinese & Eastern",
     "style": "Eastern Ink",
     "tone": "light",
-    "palette": { "bg": "#FFFFFF", "surface": "#F7F7F5", "ink": "#111111", "muted": "#666666", "accent": "#8F2D22" },
-    "fonts": { "display": "Noto Serif TC", "body": "Noto Sans TC", "mono": "IBM Plex Mono" },
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F7F7F5",
+      "ink": "#111111",
+      "muted": "#666666",
+      "accent": "#8F2D22"
+    },
+    "fonts": {
+      "display": "Noto Serif TC",
+      "body": "Noto Sans TC",
+      "mono": "IBM Plex Mono"
+    },
     "subtraction": "剔除所有装饰边框、渐变与多余色调，仅用黑白留白与极细线条衬托肢体张力。",
     "whyItWorks": "让大面积留白承担剧场般的静默感，舞者影像与精炼文字自然成为绝对焦点。",
     "prompt": "Create a minimalist performing arts showcase inspired by Cloud Gate: stark white #FFFFFF bg, ink black #111111 typography, hairline dividers, editorial serif display paired with airy sans body, dramatic full-bleed monochrome photography with 45%+ whitespace.",
     "designMdPath": "design-md/eastern-editorial.md",
-    "tags": ["migrated", "dance", "editorial", "monochrome", "flagship"]
+    "tags": [
+      "migrated",
+      "dance",
+      "editorial",
+      "monochrome",
+      "flagship"
+    ],
+    "layer": "source_library"
   },
   {
     "id": "minghuaji",
@@ -55,12 +106,28 @@
     "category": "Chinese & Eastern",
     "style": "Eastern Ink",
     "tone": "light",
-    "palette": { "bg": "#F4F1EA", "surface": "#FDFBF7", "ink": "#23201B", "muted": "#726B5F", "accent": "#9E2A2B" },
-    "fonts": { "display": "Songti SC", "body": "PingFang SC", "mono": "Menlo" },
+    "palette": {
+      "bg": "#F4F1EA",
+      "surface": "#FDFBF7",
+      "ink": "#23201B",
+      "muted": "#726B5F",
+      "accent": "#9E2A2B"
+    },
+    "fonts": {
+      "display": "Songti SC",
+      "body": "PingFang SC",
+      "mono": "Menlo"
+    },
     "subtraction": "隐去商业化菜单与侧栏干扰，只留超高清卷轴画作与轻量缩放定位。",
     "whyItWorks": "尊重古画本身的比例与留白，UI 退到画框之外做安静的展签。",
     "prompt": "Design a digital museum painting viewer inspired by Palace Museum Minghuaji: aged silk bg #F4F1EA, quiet serif captions, cinnabar seal accents #9E2A2B, edge-to-edge zoomable artwork viewport with unobtrusive floating hairline controls.",
-    "tags": ["migrated", "museum", "painting", "archive"]
+    "tags": [
+      "migrated",
+      "museum",
+      "painting",
+      "archive"
+    ],
+    "layer": "source_library"
   },
   {
     "id": "digicol-dpm",
@@ -70,12 +137,28 @@
     "category": "Chinese & Eastern",
     "style": "Eastern Ink",
     "tone": "light",
-    "palette": { "bg": "#F5F3EE", "surface": "#FFFFFF", "ink": "#1E1C19", "muted": "#6D685E", "accent": "#8C2D19" },
-    "fonts": { "display": "Noto Serif SC", "body": "Noto Sans SC", "mono": "JetBrains Mono" },
+    "palette": {
+      "bg": "#F5F3EE",
+      "surface": "#FFFFFF",
+      "ink": "#1E1C19",
+      "muted": "#6D685E",
+      "accent": "#8C2D19"
+    },
+    "fonts": {
+      "display": "Noto Serif SC",
+      "body": "Noto Sans SC",
+      "mono": "JetBrains Mono"
+    },
     "subtraction": "去掉臃肿的多级门户分类广告，直达宋瓷、书画与器物的检索与高清缩略图墙。",
     "whyItWorks": "以整齐的博物馆卡片网格承载海量文物，克制的低饱和背景让釉色跃然纸上。",
     "prompt": "Build a museum artifact archive inspired by Palace Museum Digital Collection: neutral warm gallery bg #F5F3EE, clean white square object cards #FFFFFF, minimal serif titles, subtle hairline filters by dynasty and material.",
-    "tags": ["migrated", "museum", "archive", "ceramic"]
+    "tags": [
+      "migrated",
+      "museum",
+      "archive",
+      "ceramic"
+    ],
+    "layer": "source_library"
   },
   {
     "id": "shuziduobaoge",
@@ -85,12 +168,28 @@
     "category": "Chinese & Eastern",
     "style": "Eastern Ink",
     "tone": "dark",
-    "palette": { "bg": "#151412", "surface": "#1F1D1A", "ink": "#EFECE6", "muted": "#9E978B", "accent": "#C8A464" },
-    "fonts": { "display": "Noto Serif SC", "body": "PingFang SC", "mono": "SFMono-Regular" },
+    "palette": {
+      "bg": "#151412",
+      "surface": "#1F1D1A",
+      "ink": "#EFECE6",
+      "muted": "#9E978B",
+      "accent": "#C8A464"
+    },
+    "fonts": {
+      "display": "Noto Serif SC",
+      "body": "PingFang SC",
+      "mono": "SFMono-Regular"
+    },
     "subtraction": "拉黑周围全部背景噪音，只留一盏聚光灯式的 3D 器物旋转舞台。",
     "whyItWorks": "暗场背景最大化凸显瓷器釉面与金石材质反射，视觉沉浸感极强。",
     "prompt": "Design a dark gallery 3D object stage inspired by Shuzu Duobaoge: obsidian ink bg #151412, charcoal panel #1F1D1A, ivory serif type #EFECE6, subtle antique gold accent #C8A464, centered 360-degree artifact viewport with whisper-thin labels.",
-    "tags": ["migrated", "3d", "museum", "dark-mode"]
+    "tags": [
+      "migrated",
+      "3d",
+      "museum",
+      "dark-mode"
+    ],
+    "layer": "source_library"
   },
   {
     "id": "e-dunhuang",
@@ -100,12 +199,28 @@
     "category": "Chinese & Eastern",
     "style": "Eastern Ink",
     "tone": "dark",
-    "palette": { "bg": "#181512", "surface": "#25201B", "ink": "#F2EAE0", "muted": "#A6998A", "accent": "#C96A42" },
-    "fonts": { "display": "Noto Serif SC", "body": "Noto Sans SC", "mono": "JetBrains Mono" },
+    "palette": {
+      "bg": "#181512",
+      "surface": "#25201B",
+      "ink": "#F2EAE0",
+      "muted": "#A6998A",
+      "accent": "#C96A42"
+    },
+    "fonts": {
+      "display": "Noto Serif SC",
+      "body": "Noto Sans SC",
+      "mono": "JetBrains Mono"
+    },
     "subtraction": "弱化所有传统网页框线，以 720° 洞窟空间取代平面图文堆砌。",
     "whyItWorks": "低明度矿石暗底与壁画赭石暖色无缝融合，把网页变成幽静的数字石窟。",
     "prompt": "Build an immersive mural archive inspired by Digital Dunhuang: deep cavern bg #181512, terracotta ochre accent #C96A42, warm parchment text #F2EAE0, full-screen panoramic canvas with minimal translucent caption strips.",
-    "tags": ["migrated", "dunhuang", "heritage", "dark-mode"]
+    "tags": [
+      "migrated",
+      "dunhuang",
+      "heritage",
+      "dark-mode"
+    ],
+    "layer": "source_library"
   },
   {
     "id": "song-painted",
@@ -115,12 +230,28 @@
     "category": "Editorial & Print",
     "style": "Eastern Ink",
     "tone": "light",
-    "palette": { "bg": "#EDE8DF", "surface": "#F7F3EC", "ink": "#26231F", "muted": "#70685D", "accent": "#7A4B3A" },
-    "fonts": { "display": "Noto Serif SC", "body": "PingFang SC", "mono": "IBM Plex Mono" },
+    "palette": {
+      "bg": "#EDE8DF",
+      "surface": "#F7F3EC",
+      "ink": "#26231F",
+      "muted": "#70685D",
+      "accent": "#7A4B3A"
+    },
+    "fonts": {
+      "display": "Noto Serif SC",
+      "body": "PingFang SC",
+      "mono": "IBM Plex Mono"
+    },
     "subtraction": "砍掉传统新闻专题的板块框与大字横幅，改用宣纸长卷式叙事滚动。",
     "whyItWorks": "宋画低饱和矿物色与缓慢水平/垂直叙事完美契合，像在展卷细读。",
     "prompt": "Design a Song-dynasty scroll editorial inspired by The Song Painted: muted silk parchment bg #EDE8DF, refined serif narrative captions, earthy sienna accent #7A4B3A, continuous scroll choreography with generous margins.",
-    "tags": ["migrated", "song-dynasty", "editorial", "scroll"]
+    "tags": [
+      "migrated",
+      "song-dynasty",
+      "editorial",
+      "scroll"
+    ],
+    "layer": "source_library"
   },
   {
     "id": "shuge",
@@ -130,12 +261,28 @@
     "category": "Editorial & Print",
     "style": "Eastern Ink",
     "tone": "light",
-    "palette": { "bg": "#F9F8F5", "surface": "#FFFFFF", "ink": "#222222", "muted": "#6B6B6B", "accent": "#9A3412" },
-    "fonts": { "display": "Noto Serif SC", "body": "Noto Sans SC", "mono": "Menlo" },
+    "palette": {
+      "bg": "#F9F8F5",
+      "surface": "#FFFFFF",
+      "ink": "#222222",
+      "muted": "#6B6B6B",
+      "accent": "#9A3412"
+    },
+    "fonts": {
+      "display": "Noto Serif SC",
+      "body": "Noto Sans SC",
+      "mono": "Menlo"
+    },
     "subtraction": "拒绝广告、会员墙与花哨动效，像古籍图书馆书目卡片一样纯朴清晰。",
     "whyItWorks": "高信任度的学术排版与克制留白，让数千种善本影印一目了然。",
     "prompt": "Build an open rare-book digital library inspired by Shuge: paper white #F9F8F5 bg, clean book-plate cards with crisp metadata, scholarly serif headings, rust seal accent #9A3412, zero ads or noisy widgets.",
-    "tags": ["migrated", "books", "library", "open-access"]
+    "tags": [
+      "migrated",
+      "books",
+      "library",
+      "open-access"
+    ],
+    "layer": "source_library"
   },
   {
     "id": "chinese-iconography",
@@ -145,12 +292,28 @@
     "category": "Chinese & Eastern",
     "style": "Editorial Print",
     "tone": "light",
-    "palette": { "bg": "#F4F3EF", "surface": "#FFFFFF", "ink": "#191919", "muted": "#666560", "accent": "#2E4057" },
-    "fonts": { "display": "Noto Serif SC", "body": "Inter", "mono": "JetBrains Mono" },
+    "palette": {
+      "bg": "#F4F3EF",
+      "surface": "#FFFFFF",
+      "ink": "#191919",
+      "muted": "#666560",
+      "accent": "#2E4057"
+    },
+    "fonts": {
+      "display": "Noto Serif SC",
+      "body": "Inter",
+      "mono": "JetBrains Mono"
+    },
     "subtraction": "去除感性装饰语言，采用严谨的学术索引编号与干净的双语对照栏。",
     "whyItWorks": "用图书馆卡片目录的结构理性，驾驭极其庞大的传统图像符号体系。",
     "prompt": "Design a bilingual scholarly iconography index: archival off-white bg #F4F3EF, crisp white index cards, ink slate accent #2E4057, monospace classification codes, hairline table rows, generous whitespace.",
-    "tags": ["migrated", "academic", "index", "symbols"]
+    "tags": [
+      "migrated",
+      "academic",
+      "index",
+      "symbols"
+    ],
+    "layer": "source_library"
   },
   {
     "id": "cbaigui",
@@ -160,12 +323,28 @@
     "category": "Chinese & Eastern",
     "style": "Eastern Ink",
     "tone": "light",
-    "palette": { "bg": "#F6F4EF", "surface": "#FFFFFF", "ink": "#20201E", "muted": "#6D6A63", "accent": "#A63A3A" },
-    "fonts": { "display": "Noto Serif SC", "body": "PingFang SC", "mono": "SFMono-Regular" },
+    "palette": {
+      "bg": "#F6F4EF",
+      "surface": "#FFFFFF",
+      "ink": "#20201E",
+      "muted": "#6D6A63",
+      "accent": "#A63A3A"
+    },
+    "fonts": {
+      "display": "Noto Serif SC",
+      "body": "PingFang SC",
+      "mono": "SFMono-Regular"
+    },
     "subtraction": "舍弃玄幻游戏风暗黑特效，用干净素雅的志怪条目与朝代标签回归文献阅读。",
     "whyItWorks": "反差式的极简书目排版，反而把古老志怪题材衬托出高级的博物感。",
     "prompt": "Create a literary folklore encyclopedia inspired by Cbaigui: light parchment bg #F6F4EF, clean serif entry titles, vermilion tag accent #A63A3A, structured citation blocks, calm reading measure of 65ch.",
-    "tags": ["migrated", "folklore", "encyclopedia", "reading"]
+    "tags": [
+      "migrated",
+      "folklore",
+      "encyclopedia",
+      "reading"
+    ],
+    "layer": "source_library"
   },
   {
     "id": "florasis",
@@ -175,12 +354,28 @@
     "category": "Product & Industrial",
     "style": "Eastern Ink",
     "tone": "light",
-    "palette": { "bg": "#F7F4F0", "surface": "#FFFFFF", "ink": "#242220", "muted": "#7A746C", "accent": "#2E5B4F" },
-    "fonts": { "display": "Noto Serif SC", "body": "Noto Sans SC", "mono": "Inter" },
+    "palette": {
+      "bg": "#F7F4F0",
+      "surface": "#FFFFFF",
+      "ink": "#242220",
+      "muted": "#7A746C",
+      "accent": "#2E5B4F"
+    },
+    "fonts": {
+      "display": "Noto Serif SC",
+      "body": "Noto Sans SC",
+      "mono": "Inter"
+    },
     "subtraction": "避开高饱和促销色块与堆满优惠券的电商首页，采用低饱和东方青玉与大面积留白。",
     "whyItWorks": "用奢侈品画册级的克制留白与器物特写，把东方雕刻工艺自然推至视觉中心。",
     "prompt": "Design a luxury Eastern botanical e-commerce landing page inspired by Florasis: warm ivory bg #F7F4F0, charcoal ink #242220, muted celadon green accent #2E5B4F, serif display type, refined product photography framed by ample negative space.",
-    "tags": ["migrated", "ecommerce", "branding", "eastern"]
+    "tags": [
+      "migrated",
+      "ecommerce",
+      "branding",
+      "eastern"
+    ],
+    "layer": "source_library"
   },
   {
     "id": "muji-cn",
@@ -190,13 +385,30 @@
     "category": "Product & Industrial",
     "style": "Japanese Ma",
     "tone": "light",
-    "palette": { "bg": "#F7F5F0", "surface": "#FDFCF9", "ink": "#2A2825", "muted": "#7C776F", "accent": "#7F0019" },
-    "fonts": { "display": "Noto Serif JP", "body": "Noto Sans SC", "mono": "Menlo" },
+    "palette": {
+      "bg": "#F7F5F0",
+      "surface": "#FDFCF9",
+      "ink": "#2A2825",
+      "muted": "#7C776F",
+      "accent": "#7F0019"
+    },
+    "fonts": {
+      "display": "Noto Serif JP",
+      "body": "Noto Sans SC",
+      "mono": "Menlo"
+    },
     "subtraction": "拿掉所有情绪化促销口号与品牌炫耀，只用中性原色网格与诚实的产品名称。",
     "whyItWorks": "以原研哉「空（Emptiness）」为底色，让每个日用品都显得安静、可靠且易于比较。",
     "prompt": "Design a MUJI-inspired Japanese Ma catalog: washi off-white bg #F7F5F0, warm porcelain surface #FDFCF9, soft charcoal ink #2A2825, restrained crimson #7F0019 logo accent, generous 4:3 product tiles, zero drop shadows or loud badges.",
     "designMdPath": "design-md/japanese-ma.md",
-    "tags": ["migrated", "muji", "japanese-ma", "retail", "flagship"]
+    "tags": [
+      "migrated",
+      "muji",
+      "japanese-ma",
+      "retail",
+      "flagship"
+    ],
+    "layer": "source_library"
   },
   {
     "id": "hexo-theme-qing",
@@ -206,12 +418,29 @@
     "category": "Web Showcase",
     "style": "Eastern Ink",
     "tone": "light",
-    "palette": { "bg": "#F4F6F4", "surface": "#FFFFFF", "ink": "#1E2924", "muted": "#62706A", "accent": "#2C6E5B" },
-    "fonts": { "display": "Noto Serif SC", "body": "Noto Sans SC", "mono": "JetBrains Mono" },
+    "palette": {
+      "bg": "#F4F6F4",
+      "surface": "#FFFFFF",
+      "ink": "#1E2924",
+      "muted": "#62706A",
+      "accent": "#2C6E5B"
+    },
+    "fonts": {
+      "display": "Noto Serif SC",
+      "body": "Noto Sans SC",
+      "mono": "JetBrains Mono"
+    },
     "subtraction": "摒弃繁杂的博客侧边栏挂件与彩色标签云，只保留山水意象首屏与克制归档。",
     "whyItWorks": "以青绿淡墨为单一主色系，将传统卷轴阅读节奏转译为清晰的现代静态博客。",
     "prompt": "Build a minimalist Chinese blog theme inspired by Hexo Qing: misty celadon-white bg #F4F6F4, pine-ink text #1E2924, jade accent #2C6E5B, serif article titles, subtle bamboo-line archive timeline, zero widget clutter.",
-    "tags": ["migrated", "hexo", "blog", "theme", "open-source"]
+    "tags": [
+      "migrated",
+      "hexo",
+      "blog",
+      "theme",
+      "open-source"
+    ],
+    "layer": "spec_tool"
   },
   {
     "id": "fangyuan-astro",
@@ -221,12 +450,29 @@
     "category": "Web Showcase",
     "style": "Eastern Ink",
     "tone": "both",
-    "palette": { "bg": "#F5F5F3", "surface": "#FFFFFF", "ink": "#171717", "muted": "#666666", "accent": "#3B3B3B" },
-    "fonts": { "display": "Noto Serif SC", "body": "PingFang SC", "mono": "JetBrains Mono" },
+    "palette": {
+      "bg": "#F5F5F3",
+      "surface": "#FFFFFF",
+      "ink": "#171717",
+      "muted": "#666666",
+      "accent": "#3B3B3B"
+    },
+    "fonts": {
+      "display": "Noto Serif SC",
+      "body": "PingFang SC",
+      "mono": "JetBrains Mono"
+    },
     "subtraction": "去掉冗余动画与重型客户端 JS，用方圆几何比例与中文排印细节撑起个人站。",
     "whyItWorks": "Astro 静态优先 + 中文字体微调，兼具秒开性能与安静的书房质感。",
     "prompt": "Design a Chinese-first static personal site inspired by FangYuan Astro: crisp stone bg #F5F5F3, pure white cards, dark monochrome ink #171717, balanced square-and-circle accents, fast zero-bloat typography.",
-    "tags": ["migrated", "astro", "blog", "chinese", "open-source"]
+    "tags": [
+      "migrated",
+      "astro",
+      "blog",
+      "chinese",
+      "open-source"
+    ],
+    "layer": "spec_tool"
   },
   {
     "id": "heti",
@@ -236,12 +482,29 @@
     "category": "Typography",
     "style": "Editorial Print",
     "tone": "light",
-    "palette": { "bg": "#FFFFFF", "surface": "#FAFAFA", "ink": "#1A1A1A", "muted": "#666666", "accent": "#333333" },
-    "fonts": { "display": "Songti SC", "body": "Noto Serif SC", "mono": "SFMono-Regular" },
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#FAFAFA",
+      "ink": "#1A1A1A",
+      "muted": "#666666",
+      "accent": "#333333"
+    },
+    "fonts": {
+      "display": "Songti SC",
+      "body": "Noto Serif SC",
+      "mono": "SFMono-Regular"
+    },
     "subtraction": "不提供任何花哨组件或网格系统，只专注于标点挤压、中西混排间距与行高细节。",
     "whyItWorks": "解决了中文网页排版最容易显得「廉价拥挤」的底层微距问题。",
     "prompt": "Apply refined Chinese editorial typography rules inspired by Heti: balanced CJK-Latin auto spacing, crisp punctuation hanging, 1.75 line-height, restrained ink #1A1A1A on white #FFFFFF, print-grade reading comfort.",
-    "tags": ["migrated", "typography", "cjk", "css", "open-source"]
+    "tags": [
+      "migrated",
+      "typography",
+      "cjk",
+      "css",
+      "open-source"
+    ],
+    "layer": "spec_tool"
   },
   {
     "id": "variant-ui",
@@ -251,12 +514,28 @@
     "category": "Design System",
     "style": "Swiss Grid",
     "tone": "both",
-    "palette": { "bg": "#F4F4F2", "surface": "#FFFFFF", "ink": "#111111", "muted": "#6B6B68", "accent": "#111111" },
-    "fonts": { "display": "Inter", "body": "Inter", "mono": "JetBrains Mono" },
+    "palette": {
+      "bg": "#F4F4F2",
+      "surface": "#FFFFFF",
+      "ink": "#111111",
+      "muted": "#6B6B68",
+      "accent": "#111111"
+    },
+    "fonts": {
+      "display": "Inter",
+      "body": "Inter",
+      "mono": "JetBrains Mono"
+    },
     "subtraction": "移除传统设计工具繁复的图层树与参数面板，用自然语言 prompt 直达排版变体。",
     "whyItWorks": "将复杂 UI 探索浓缩为极简的画布对比流，加速审美试错与变体收敛。",
     "prompt": "Design a minimal prompt-driven UI variant canvas: neutral studio gray #F4F4F2, crisp white preview frames #FFFFFF, stark monochrome chrome #111111, hairline dividers, fast side-by-side layout comparison.",
-    "tags": ["migrated", "ai-ui", "inspiration", "variants"]
+    "tags": [
+      "migrated",
+      "ai-ui",
+      "inspiration",
+      "variants"
+    ],
+    "layer": "spec_tool"
   },
   {
     "id": "hundred-rabbits",
@@ -266,12 +545,28 @@
     "category": "Editorial & Print",
     "style": "Mono-Type",
     "tone": "light",
-    "palette": { "bg": "#FFFFFF", "surface": "#F2F2F2", "ink": "#000000", "muted": "#555555", "accent": "#000000" },
-    "fonts": { "display": "IBM Plex Mono", "body": "IBM Plex Mono", "mono": "IBM Plex Mono" },
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F2F2F2",
+      "ink": "#000000",
+      "muted": "#555555",
+      "accent": "#000000"
+    },
+    "fonts": {
+      "display": "IBM Plex Mono",
+      "body": "IBM Plex Mono",
+      "mono": "IBM Plex Mono"
+    },
     "subtraction": "砍掉所有外部追踪、重框架与多余色彩，践行极致低功耗的离线生存级网页。",
     "whyItWorks": "纯黑纯白等宽字体 + 像素感图标，证明最硬核的工程极简自带强烈风格辨识度。",
     "prompt": "Build an ultra-lightweight low-power documentation site inspired by Hundred Rabbits: pure #FFFFFF bg, pure #000000 ink, single monospace font family, zero external scripts, crisp 1px horizontal rules, timeless utilitarian clarity.",
-    "tags": ["migrated", "low-tech", "permacomputing", "mono"]
+    "tags": [
+      "migrated",
+      "low-tech",
+      "permacomputing",
+      "mono"
+    ],
+    "layer": "source_library"
   },
   {
     "id": "water-css",
@@ -281,13 +576,29 @@
     "category": "CSS Base",
     "style": "Classless Web",
     "tone": "both",
-    "palette": { "bg": "#FFFFFF", "surface": "#EFEFEF", "ink": "#363636", "muted": "#6E6E6E", "accent": "#0076D1" },
-    "fonts": { "display": "system-ui", "body": "system-ui", "mono": "ui-monospace" },
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#EFEFEF",
+      "ink": "#363636",
+      "muted": "#6E6E6E",
+      "accent": "#0076D1"
+    },
+    "fonts": {
+      "display": "system-ui",
+      "body": "system-ui",
+      "mono": "ui-monospace"
+    },
     "subtraction": "不需要写任何一个 CSS class，引入单文件样式表即可让原生 HTML 自动优雅。",
     "whyItWorks": "自动适配系统深浅色模式与阅读行宽，是文档与工具页的零心智起点。",
     "prompt": "Create a classless semantic HTML page styled like Water.css: pure system-ui font stack, max-width 800px centered container, automatic light/dark prefers-color-scheme tokens, soft #EFEFEF form/code surfaces, clean blue links #0076D1.",
     "designMdPath": "design-md/dead-simple-web.md",
-    "tags": ["migrated", "classless", "css", "drop-in"]
+    "tags": [
+      "migrated",
+      "classless",
+      "css",
+      "drop-in"
+    ],
+    "layer": "spec_tool"
   },
   {
     "id": "minimal-gallery",
@@ -297,13 +608,30 @@
     "category": "Web Showcase",
     "style": "Swiss Grid",
     "tone": "light",
-    "palette": { "bg": "#F4F4F2", "surface": "#FFFFFF", "ink": "#111111", "muted": "#666662", "accent": "#D9381E" },
-    "fonts": { "display": "Inter", "body": "Inter", "mono": "JetBrains Mono" },
+    "palette": {
+      "bg": "#F4F4F2",
+      "surface": "#FFFFFF",
+      "ink": "#111111",
+      "muted": "#666662",
+      "accent": "#D9381E"
+    },
+    "fonts": {
+      "display": "Inter",
+      "body": "Inter",
+      "mono": "JetBrains Mono"
+    },
     "subtraction": "删掉冗余评分星级、社交评论与花哨转场，只用极净的截图网格与克制筛选。",
     "whyItWorks": "策展门槛极高，每一屏都是一本无噪音的全球极简网页设计年鉴。",
     "prompt": "Design a curated minimalist gallery inspired by Minimal Gallery: architectural paper bg #F4F4F2, crisp white card tiles #FFFFFF, hairline borders #DCDCD8, neo-grotesque sans typography, strict 3-column grid, zero drop shadows.",
     "designMdPath": "design-md/swiss-grid.md",
-    "tags": ["migrated", "gallery", "swiss-grid", "benchmark", "flagship"]
+    "tags": [
+      "migrated",
+      "gallery",
+      "swiss-grid",
+      "benchmark",
+      "flagship"
+    ],
+    "layer": "source_library"
   },
   {
     "id": "dead-simple-sites",
@@ -313,13 +641,30 @@
     "category": "Web Showcase",
     "style": "Classless Web",
     "tone": "light",
-    "palette": { "bg": "#FFFFFF", "surface": "#F6F6F6", "ink": "#111111", "muted": "#595959", "accent": "#0055CC" },
-    "fonts": { "display": "system-ui", "body": "system-ui", "mono": "ui-monospace" },
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F6F6F6",
+      "ink": "#111111",
+      "muted": "#595959",
+      "accent": "#0055CC"
+    },
+    "fonts": {
+      "display": "system-ui",
+      "body": "system-ui",
+      "mono": "ui-monospace"
+    },
     "subtraction": "拒绝炫技动画与重型交互，只收录“一眼看懂在讲什么”的极致直白网站。",
     "whyItWorks": "把“可理解性”放到高于“视觉复杂度”的优先级，极具反潮流参考价值。",
     "prompt": "Design a stark directory inspired by Dead Simple Sites: pure #FFFFFF bg, sharp black typography #111111, hairline grid dividers, instant hover states, classic blue link focus #0055CC, zero fluff or animations.",
     "designMdPath": "design-md/dead-simple-web.md",
-    "tags": ["gallery", "simple", "classless", "benchmark", "flagship"]
+    "tags": [
+      "gallery",
+      "simple",
+      "classless",
+      "benchmark",
+      "flagship"
+    ],
+    "layer": "source_library"
   },
   {
     "id": "siiimple",
@@ -329,12 +674,28 @@
     "category": "Web Showcase",
     "style": "Swiss Grid",
     "tone": "light",
-    "palette": { "bg": "#FAFAFA", "surface": "#FFFFFF", "ink": "#141414", "muted": "#6E6E6E", "accent": "#141414" },
-    "fonts": { "display": "Helvetica Neue", "body": "Inter", "mono": "IBM Plex Mono" },
+    "palette": {
+      "bg": "#FAFAFA",
+      "surface": "#FFFFFF",
+      "ink": "#141414",
+      "muted": "#6E6E6E",
+      "accent": "#141414"
+    },
+    "fonts": {
+      "display": "Helvetica Neue",
+      "body": "Inter",
+      "mono": "IBM Plex Mono"
+    },
     "subtraction": "移除冗长案例解读与弹窗广告，只留等比排列的极简网站预览墙。",
     "whyItWorks": "高频扫读效率极高，方便快速校准色彩比例与首屏留白。",
     "prompt": "Create a clean CSS gallery inspired by Siiimple: whisper-light #FAFAFA bg, crisp borderless or 1px-framed screenshot grid, monochrome header bar, instant category filter pills.",
-    "tags": ["gallery", "css", "minimal", "inspiration"]
+    "tags": [
+      "gallery",
+      "css",
+      "minimal",
+      "inspiration"
+    ],
+    "layer": "source_library"
   },
   {
     "id": "httpster-minimal",
@@ -344,12 +705,27 @@
     "category": "Web Showcase",
     "style": "Swiss Grid",
     "tone": "light",
-    "palette": { "bg": "#F2F2F0", "surface": "#FFFFFF", "ink": "#111111", "muted": "#666666", "accent": "#E63946" },
-    "fonts": { "display": "Inter", "body": "Inter", "mono": "JetBrains Mono" },
+    "palette": {
+      "bg": "#F2F2F0",
+      "surface": "#FFFFFF",
+      "ink": "#111111",
+      "muted": "#666666",
+      "accent": "#E63946"
+    },
+    "fonts": {
+      "display": "Inter",
+      "body": "Inter",
+      "mono": "JetBrains Mono"
+    },
     "subtraction": "省掉臃肿社区功能，专注于按风格与行业精确筛选高质量极简网页。",
     "whyItWorks": "大尺寸高清缩略图配合精准风格标签，适合做视觉基准横评。",
     "prompt": "Design a web inspiration index inspired by Httpster Minimal: cool architectural gray #F2F2F0, bold grotesque headings, large 16:10 showcase cards with tight metadata rows underneath.",
-    "tags": ["gallery", "web-design", "filterable"]
+    "tags": [
+      "gallery",
+      "web-design",
+      "filterable"
+    ],
+    "layer": "source_library"
   },
   {
     "id": "brutalist-websites",
@@ -359,12 +735,28 @@
     "category": "Web Showcase",
     "style": "Brutalist Minimal",
     "tone": "light",
-    "palette": { "bg": "#FFFFFF", "surface": "#EDEDED", "ink": "#000000", "muted": "#444444", "accent": "#0000FF" },
-    "fonts": { "display": "Arial", "body": "Arial", "mono": "Courier New" },
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#EDEDED",
+      "ink": "#000000",
+      "muted": "#444444",
+      "accent": "#0000FF"
+    },
+    "fonts": {
+      "display": "Arial",
+      "body": "Arial",
+      "mono": "Courier New"
+    },
     "subtraction": "彻底撕掉精致圆角、柔光阴影与标准化模板感，暴露原生 HTML 的生猛骨架。",
     "whyItWorks": "极致的反精致与诚实结构，在千篇一律的 SaaS 模板海里极具视觉冲击力。",
     "prompt": "Design a raw brutalist web index: pure white #FFFFFF canvas, pure black #000000 1px solid borders, 0px border-radius, default hyperlink blue #0000FF, dense monospace/Arial metadata, unapologetically direct layout.",
-    "tags": ["migrated", "brutalist", "gallery", "raw"]
+    "tags": [
+      "migrated",
+      "brutalist",
+      "gallery",
+      "raw"
+    ],
+    "layer": "source_library"
   },
   {
     "id": "awwwards-minimal",
@@ -374,12 +766,28 @@
     "category": "Web Showcase",
     "style": "Swiss Grid",
     "tone": "both",
-    "palette": { "bg": "#F8F8F8", "surface": "#FFFFFF", "ink": "#222222", "muted": "#707070", "accent": "#111111" },
-    "fonts": { "display": "Inter", "body": "Inter", "mono": "Space Mono" },
+    "palette": {
+      "bg": "#F8F8F8",
+      "surface": "#FFFFFF",
+      "ink": "#222222",
+      "muted": "#707070",
+      "accent": "#111111"
+    },
+    "fonts": {
+      "display": "Inter",
+      "body": "Inter",
+      "mono": "Space Mono"
+    },
     "subtraction": "相比普通商业门户，精选集去除了浮夸的视觉噪音，专注克制动效与构图。",
     "whyItWorks": "集结全球获奖级极简案例，适合研究微交互与排版节奏的上限。",
     "prompt": "Design an award-grade minimalist directory inspired by Awwwards Minimal: light neutral #F8F8F8 canvas, crisp dark typography #222222, sharp grid thumbnails, restrained hover zoom, clean award badges.",
-    "tags": ["migrated", "awards", "interactive", "benchmark"]
+    "tags": [
+      "migrated",
+      "awards",
+      "interactive",
+      "benchmark"
+    ],
+    "layer": "source_library"
   },
   {
     "id": "the-index",
@@ -389,12 +797,28 @@
     "category": "Architecture & Space",
     "style": "Swiss Grid",
     "tone": "light",
-    "palette": { "bg": "#EFEFEC", "surface": "#FFFFFF", "ink": "#101010", "muted": "#5F5F5B", "accent": "#101010" },
-    "fonts": { "display": "Helvetica Neue", "body": "Inter", "mono": "IBM Plex Mono" },
+    "palette": {
+      "bg": "#EFEFEC",
+      "surface": "#FFFFFF",
+      "ink": "#101010",
+      "muted": "#5F5F5B",
+      "accent": "#101010"
+    },
+    "fonts": {
+      "display": "Helvetica Neue",
+      "body": "Inter",
+      "mono": "IBM Plex Mono"
+    },
     "subtraction": "去掉冗余营销包装，把独立设计工作室与建筑感网站整理成纯粹的目录索引。",
     "whyItWorks": "冷静的欧洲档案目录气质，高信息密度却依然保持极佳的可读性。",
     "prompt": "Build an archival studio index inspired by The Index: warm concrete bg #EFEFEC, crisp tabular listing rows with 1px ink rules, monospace location tags, instant hover preview cards.",
-    "tags": ["europe", "studios", "directory", "swiss-grid"]
+    "tags": [
+      "europe",
+      "studios",
+      "directory",
+      "swiss-grid"
+    ],
+    "layer": "source_library"
   },
   {
     "id": "siteinspire",
@@ -404,12 +828,27 @@
     "category": "Web Showcase",
     "style": "Editorial Print",
     "tone": "light",
-    "palette": { "bg": "#F4F4F4", "surface": "#FFFFFF", "ink": "#1A1A1A", "muted": "#6E6E6E", "accent": "#000000" },
-    "fonts": { "display": "Inter", "body": "Inter", "mono": "SFMono-Regular" },
+    "palette": {
+      "bg": "#F4F4F4",
+      "surface": "#FFFFFF",
+      "ink": "#1A1A1A",
+      "muted": "#6E6E6E",
+      "accent": "#000000"
+    },
+    "fonts": {
+      "display": "Inter",
+      "body": "Inter",
+      "mono": "SFMono-Regular"
+    },
     "subtraction": "删掉无关热榜与浮夸推荐算法，保留极其细致的多维标签筛选系统。",
     "whyItWorks": "常年稳定策展，按 Style/Type/Subject 精准切片查找极简排版参考。",
     "prompt": "Design a multi-faceted web showcase inspired by SiteInspire: neutral #F4F4F4 backdrop, clean white frame cards, compact sticky filter chips, sharp editorial spacing.",
-    "tags": ["gallery", "curation", "filter"]
+    "tags": [
+      "gallery",
+      "curation",
+      "filter"
+    ],
+    "layer": "source_library"
   },
   {
     "id": "fonts-in-use-minimalist",
@@ -419,12 +858,28 @@
     "category": "Typography",
     "style": "Editorial Print",
     "tone": "light",
-    "palette": { "bg": "#F7F7F5", "surface": "#FFFFFF", "ink": "#181818", "muted": "#656562", "accent": "#C83E2B" },
-    "fonts": { "display": "Georgia", "body": "Inter", "mono": "IBM Plex Mono" },
+    "palette": {
+      "bg": "#F7F7F5",
+      "surface": "#FFFFFF",
+      "ink": "#181818",
+      "muted": "#656562",
+      "accent": "#C83E2B"
+    },
+    "fonts": {
+      "display": "Georgia",
+      "body": "Inter",
+      "mono": "IBM Plex Mono"
+    },
     "subtraction": "不卖字体也不搞花哨榜单，只用真实印刷品与网页案例标注具体用了哪套字。",
     "whyItWorks": "从真实语境学习极简字体搭配，比空看字体样张实用十倍。",
     "prompt": "Build a typography archive inspired by Fonts In Use: warm editorial bg #F7F7F5, crisp print-specimen cards, typeface tags in monospace, restrained vermilion accent #C83E2B, clear hierarchy.",
-    "tags": ["typography", "fonts", "editorial", "print"]
+    "tags": [
+      "typography",
+      "fonts",
+      "editorial",
+      "print"
+    ],
+    "layer": "source_library"
   },
   {
     "id": "a1-gallery",
@@ -434,12 +889,27 @@
     "category": "Web Showcase",
     "style": "Swiss Grid",
     "tone": "light",
-    "palette": { "bg": "#F5F5F5", "surface": "#FFFFFF", "ink": "#111111", "muted": "#6E6E6E", "accent": "#111111" },
-    "fonts": { "display": "Inter", "body": "Inter", "mono": "JetBrains Mono" },
+    "palette": {
+      "bg": "#F5F5F5",
+      "surface": "#FFFFFF",
+      "ink": "#111111",
+      "muted": "#6E6E6E",
+      "accent": "#111111"
+    },
+    "fonts": {
+      "display": "Inter",
+      "body": "Inter",
+      "mono": "JetBrains Mono"
+    },
     "subtraction": "克制减少文字说明与多余按钮，用高速加载的大图瀑布流直达当代极简网站。",
     "whyItWorks": "更新节奏快，聚焦当代独立品牌、AI 产品与设计工作室的高审美首屏。",
     "prompt": "Design a sleek contemporary website showcase inspired by A1 Gallery: clean #F5F5F5 canvas, sharp 1px-bordered white cards, crisp dark typography, fast filter bar with zero visual noise.",
-    "tags": ["gallery", "modern", "inspiration"]
+    "tags": [
+      "gallery",
+      "modern",
+      "inspiration"
+    ],
+    "layer": "source_library"
   },
   {
     "id": "admire-the-web",
@@ -449,12 +919,27 @@
     "category": "Web Showcase",
     "style": "Editorial Print",
     "tone": "light",
-    "palette": { "bg": "#F8F7F4", "surface": "#FFFFFF", "ink": "#1C1C1A", "muted": "#6C6A65", "accent": "#333330" },
-    "fonts": { "display": "Georgia", "body": "Inter", "mono": "Menlo" },
+    "palette": {
+      "bg": "#F8F7F4",
+      "surface": "#FFFFFF",
+      "ink": "#1C1C1A",
+      "muted": "#6C6A65",
+      "accent": "#333330"
+    },
+    "fonts": {
+      "display": "Georgia",
+      "body": "Inter",
+      "mono": "Menlo"
+    },
     "subtraction": "避开高饱和度大杂烩收录，坚持杂志编辑式的小体量精选。",
     "whyItWorks": "安静克制的排版节奏，适合做长期审美复盘与配色采集。",
     "prompt": "Create an editorial web gallery inspired by Admire The Web: soft off-white #F8F7F4 ground, balanced white screenshot frames, subtle serif titles paired with clean sans metadata.",
-    "tags": ["gallery", "editorial", "curated"]
+    "tags": [
+      "gallery",
+      "editorial",
+      "curated"
+    ],
+    "layer": "source_library"
   },
   {
     "id": "404s-design",
@@ -464,12 +949,28 @@
     "category": "Web Showcase",
     "style": "Brutalist Minimal",
     "tone": "both",
-    "palette": { "bg": "#F4F4F2", "surface": "#FFFFFF", "ink": "#111111", "muted": "#666662", "accent": "#FF4500" },
-    "fonts": { "display": "Space Grotesk", "body": "Inter", "mono": "JetBrains Mono" },
+    "palette": {
+      "bg": "#F4F4F2",
+      "surface": "#FFFFFF",
+      "ink": "#111111",
+      "muted": "#666662",
+      "accent": "#FF4500"
+    },
+    "fonts": {
+      "display": "Space Grotesk",
+      "body": "Inter",
+      "mono": "JetBrains Mono"
+    },
     "subtraction": "放弃整个网站的大而全收录，只切取“404 错误页”这一极小瞬间做深策展。",
     "whyItWorks": "极简的最高境界往往藏在边角细节：一个克制又不失幽默的 404 页最考验设计品味。",
     "prompt": "Design a focused micro-pattern gallery inspired by 404s.design: neutral grid bg #F4F4F2, crisp framed 404 specimens, bold signal orange accent #FF4500, playful yet ultra-clean monospace captions.",
-    "tags": ["micro-pattern", "404", "playful", "gallery"]
+    "tags": [
+      "micro-pattern",
+      "404",
+      "playful",
+      "gallery"
+    ],
+    "layer": "source_library"
   },
   {
     "id": "awesome-design-md",
@@ -479,13 +980,30 @@
     "category": "Design System",
     "style": "Swiss Grid",
     "tone": "both",
-    "palette": { "bg": "#F4F4F2", "surface": "#FFFFFF", "ink": "#0F1115", "muted": "#5E6470", "accent": "#111111" },
-    "fonts": { "display": "Inter", "body": "Inter", "mono": "JetBrains Mono" },
+    "palette": {
+      "bg": "#F4F4F2",
+      "surface": "#FFFFFF",
+      "ink": "#0F1115",
+      "muted": "#5E6470",
+      "accent": "#111111"
+    },
+    "fonts": {
+      "display": "Inter",
+      "body": "Inter",
+      "mono": "JetBrains Mono"
+    },
     "subtraction": "不用臃肿的 Figma 文件传输设计规范，直接压缩为 Coding Agent 可读的纯文本 `DESIGN.md`。",
     "whyItWorks": "确立了逆向工程美学的黄金标准：色彩、排版、间距、反模式一键喂给 AI。",
     "prompt": "Write a structured 9-section DESIGN.md spec covering visual mood, hex color tokens, typography scale, component states, grid/whitespace, elevation rules, strict anti-patterns, responsive rules, and a copy-paste agent prompt.",
     "designMdPath": "design-md/swiss-grid.md",
-    "tags": ["design-md", "agent", "tokens", "open-source", "flagship"]
+    "tags": [
+      "design-md",
+      "agent",
+      "tokens",
+      "open-source",
+      "flagship"
+    ],
+    "layer": "spec_tool"
   },
   {
     "id": "awesome-design",
@@ -495,12 +1013,28 @@
     "category": "Design System",
     "style": "Swiss Grid",
     "tone": "light",
-    "palette": { "bg": "#FFFFFF", "surface": "#F6F8FA", "ink": "#1F2328", "muted": "#656D76", "accent": "#0969DA" },
-    "fonts": { "display": "system-ui", "body": "system-ui", "mono": "ui-monospace" },
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F6F8FA",
+      "ink": "#1F2328",
+      "muted": "#656D76",
+      "accent": "#0969DA"
+    },
+    "fonts": {
+      "display": "system-ui",
+      "body": "system-ui",
+      "mono": "ui-monospace"
+    },
     "subtraction": "去除多余包装，以清晰的 Awesome Markdown 目录聚合全球顶尖设计资源。",
     "whyItWorks": "结构清晰、分类稳定，是建立个人设计工具书签树的经典母本。",
     "prompt": "Organize a clean curated resource index in the style of awesome-design: pure white reading surface, hairline markdown tables, crisp GitHub-style ink #1F2328 and link blue #0969DA.",
-    "tags": ["awesome-list", "resources", "design", "open-source"]
+    "tags": [
+      "awesome-list",
+      "resources",
+      "design",
+      "open-source"
+    ],
+    "layer": "spec_tool"
   },
   {
     "id": "awesome-design-systems",
@@ -510,12 +1044,27 @@
     "category": "Design System",
     "style": "Dieter Rams",
     "tone": "light",
-    "palette": { "bg": "#F7F7F5", "surface": "#FFFFFF", "ink": "#1A1A1A", "muted": "#666666", "accent": "#E65C00" },
-    "fonts": { "display": "Inter", "body": "Inter", "mono": "JetBrains Mono" },
+    "palette": {
+      "bg": "#F7F7F5",
+      "surface": "#FFFFFF",
+      "ink": "#1A1A1A",
+      "muted": "#666666",
+      "accent": "#E65C00"
+    },
+    "fonts": {
+      "display": "Inter",
+      "body": "Inter",
+      "mono": "JetBrains Mono"
+    },
     "subtraction": "剔除零散 UI 截图，只收录可落地、有文档的完整企业级 Design System。",
     "whyItWorks": "系统化拆解按钮、表单、色彩 token 与无障碍规则的权威入口。",
     "prompt": "Design a Dieter Rams-inspired design system catalog: functional neutral ground #F7F7F5, crisp white spec cards, industrial orange indicator #E65C00, clear status pills for tokens, docs, and accessibility.",
-    "tags": ["design-system", "tokens", "open-source"]
+    "tags": [
+      "design-system",
+      "tokens",
+      "open-source"
+    ],
+    "layer": "spec_tool"
   },
   {
     "id": "awesome-design-tools",
@@ -525,12 +1074,27 @@
     "category": "Design System",
     "style": "Dieter Rams",
     "tone": "light",
-    "palette": { "bg": "#F5F6F7", "surface": "#FFFFFF", "ink": "#18191B", "muted": "#636870", "accent": "#111111" },
-    "fonts": { "display": "Inter", "body": "Inter", "mono": "SFMono-Regular" },
+    "palette": {
+      "bg": "#F5F6F7",
+      "surface": "#FFFFFF",
+      "ink": "#18191B",
+      "muted": "#636870",
+      "accent": "#111111"
+    },
+    "fonts": {
+      "display": "Inter",
+      "body": "Inter",
+      "mono": "SFMono-Regular"
+    },
     "subtraction": "克制按工作流阶段分类，避免工具清单变成无序堆砌。",
     "whyItWorks": "从原型、配色、排版到交付全链路覆盖，方便精准查缺补漏。",
     "prompt": "Structure a clean design tools directory: crisp neutral backdrop #F5F6F7, monochrome typography #18191B, clear workflow stage tabs, hairline bordered rows with concise one-line descriptions.",
-    "tags": ["tools", "workflow", "open-source"]
+    "tags": [
+      "tools",
+      "workflow",
+      "open-source"
+    ],
+    "layer": "spec_tool"
   },
   {
     "id": "classless-css",
@@ -540,13 +1104,29 @@
     "category": "CSS Base",
     "style": "Classless Web",
     "tone": "both",
-    "palette": { "bg": "#FFFFFF", "surface": "#F4F4F4", "ink": "#111111", "muted": "#5E5E5E", "accent": "#0055CC" },
-    "fonts": { "display": "system-ui", "body": "system-ui", "mono": "ui-monospace" },
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F4F4F4",
+      "ink": "#111111",
+      "muted": "#5E5E5E",
+      "accent": "#0055CC"
+    },
+    "fonts": {
+      "display": "system-ui",
+      "body": "system-ui",
+      "mono": "ui-monospace"
+    },
     "subtraction": "彻底抛弃构建工具与类名体系，汇总全球最精致的“纯语义 HTML”极简样式表。",
     "whyItWorks": "一行 `<link>` 即可让枯燥文档获得出版级舒适排版。",
     "prompt": "Design a comparison index of classless CSS frameworks: single centered reading column, system font stack, hairline tables comparing file size, dark-mode support, and aesthetic tone.",
     "designMdPath": "design-md/dead-simple-web.md",
-    "tags": ["classless", "css", "index", "open-source"]
+    "tags": [
+      "classless",
+      "css",
+      "index",
+      "open-source"
+    ],
+    "layer": "spec_tool"
   },
   {
     "id": "mvp-css",
@@ -556,12 +1136,28 @@
     "category": "CSS Base",
     "style": "Classless Web",
     "tone": "both",
-    "palette": { "bg": "#FFFFFF", "surface": "#F9F9F9", "ink": "#000000", "muted": "#666666", "accent": "#118BEE" },
-    "fonts": { "display": "system-ui", "body": "system-ui", "mono": "ui-monospace" },
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F9F9F9",
+      "ink": "#000000",
+      "muted": "#666666",
+      "accent": "#118BEE"
+    },
+    "fonts": {
+      "display": "system-ui",
+      "body": "system-ui",
+      "mono": "ui-monospace"
+    },
     "subtraction": "无需学习任何框架 API，只写标准 `<header>`/`<main>`/`<section>` 就自动生成落地页。",
     "whyItWorks": "为独立开发者与原型验证提供最快、最体面的极简视觉底座。",
     "prompt": "Create a minimalist MVP landing page using semantic HTML5 like mvp.css: clean #FFFFFF bg, crisp sky-blue accent #118BEE, balanced centered section rhythm, simple hairline card borders.",
-    "tags": ["migrated", "classless", "css", "mvp"]
+    "tags": [
+      "migrated",
+      "classless",
+      "css",
+      "mvp"
+    ],
+    "layer": "spec_tool"
   },
   {
     "id": "sakura-css",
@@ -571,12 +1167,28 @@
     "category": "CSS Base",
     "style": "Editorial Print",
     "tone": "light",
-    "palette": { "bg": "#F9F9F9", "surface": "#FFFFFF", "ink": "#4A4A4A", "muted": "#7A7A7A", "accent": "#2C8898" },
-    "fonts": { "display": "Georgia", "body": "Verdana", "mono": "monospace" },
+    "palette": {
+      "bg": "#F9F9F9",
+      "surface": "#FFFFFF",
+      "ink": "#4A4A4A",
+      "muted": "#7A7A7A",
+      "accent": "#2C8898"
+    },
+    "fonts": {
+      "display": "Georgia",
+      "body": "Verdana",
+      "mono": "monospace"
+    },
     "subtraction": "只保留舒适阅读所需的最少 CSS 规则，柔和灰黑正文告别纯黑刺眼感。",
     "whyItWorks": "微暖纸感与低对比舒缓配色，极适合长篇随笔与技术笔记。",
     "prompt": "Style a calm reading article inspired by sakura.css: soft paper bg #F9F9F9, gentle charcoal ink #4A4A4A, muted teal link accent #2C8898, comfortable 38em measure, relaxed line-height.",
-    "tags": ["migrated", "classless", "css", "reading"]
+    "tags": [
+      "migrated",
+      "classless",
+      "css",
+      "reading"
+    ],
+    "layer": "spec_tool"
   },
   {
     "id": "new-css",
@@ -586,12 +1198,28 @@
     "category": "CSS Base",
     "style": "Mono-Type",
     "tone": "both",
-    "palette": { "bg": "#FFFFFF", "surface": "#F6F8FA", "ink": "#111111", "muted": "#666666", "accent": "#0070F3" },
-    "fonts": { "display": "Inter", "body": "Inter", "mono": "JetBrains Mono" },
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F6F8FA",
+      "ink": "#111111",
+      "muted": "#666666",
+      "accent": "#0070F3"
+    },
+    "fonts": {
+      "display": "Inter",
+      "body": "Inter",
+      "mono": "JetBrains Mono"
+    },
     "subtraction": "仅 ~4.5KB 压缩体积，删掉全部复杂网格与 JS 依赖。",
     "whyItWorks": "自带现代开发者最喜欢的冷静气质、自动暗色与利落代码块。",
     "prompt": "Build a modern minimal docs page inspired by new.css: crisp white #FFFFFF bg, subtle #F6F8FA code blocks, pure black headings #111111, cobalt blue link accent #0070F3, compact 750px centered column.",
-    "tags": ["migrated", "classless", "css", "minimal"]
+    "tags": [
+      "migrated",
+      "classless",
+      "css",
+      "minimal"
+    ],
+    "layer": "spec_tool"
   },
   {
     "id": "github-markdown-css",
@@ -601,12 +1229,28 @@
     "category": "CSS Base",
     "style": "Classless Web",
     "tone": "both",
-    "palette": { "bg": "#FFFFFF", "surface": "#F6F8FA", "ink": "#1F2328", "muted": "#656D76", "accent": "#0969DA" },
-    "fonts": { "display": "system-ui", "body": "system-ui", "mono": "ui-monospace" },
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F6F8FA",
+      "ink": "#1F2328",
+      "muted": "#656D76",
+      "accent": "#0969DA"
+    },
+    "fonts": {
+      "display": "system-ui",
+      "body": "system-ui",
+      "mono": "ui-monospace"
+    },
     "subtraction": "零装饰、零主观风格炫技，忠实还原全球开发者最熟悉的文档阅读标准。",
     "whyItWorks": "极高的一致性与表格/代码/引用块细节打磨，让人一秒进入阅读状态。",
     "prompt": "Style technical documentation like github-markdown-css: crisp #1F2328 ink on #FFFFFF, subtle #F6F8FA surface blocks, 1px hairline borders, clear heading anchors, predictable link blue #0969DA.",
-    "tags": ["markdown", "docs", "css", "open-source"]
+    "tags": [
+      "markdown",
+      "docs",
+      "css",
+      "open-source"
+    ],
+    "layer": "spec_tool"
   },
   {
     "id": "pico-css",
@@ -616,12 +1260,28 @@
     "category": "CSS Base",
     "style": "Dieter Rams",
     "tone": "both",
-    "palette": { "bg": "#FFFFFF", "surface": "#FBFBFB", "ink": "#1F2937", "muted": "#6B7280", "accent": "#1095C1" },
-    "fonts": { "display": "system-ui", "body": "system-ui", "mono": "ui-monospace" },
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#FBFBFB",
+      "ink": "#1F2937",
+      "muted": "#6B7280",
+      "accent": "#1095C1"
+    },
+    "fonts": {
+      "display": "system-ui",
+      "body": "system-ui",
+      "mono": "ui-monospace"
+    },
     "subtraction": "不强制写满工具类字符串，用优雅的语义 HTML + 原生 CSS 变量即可搭建应用界面。",
     "whyItWorks": "克制的圆角、舒适表单比例与开箱即用暗色模式，是轻量化产品的瑞士军刀。",
     "prompt": "Design a clean semantic web app UI inspired by Pico.css: neutral light bg #FFFFFF, balanced slate ink #1F2937, calm cyan-blue accent #1095C1, airy form controls, zero utility-class sprawl.",
-    "tags": ["migrated", "css", "semantic", "dark-mode"]
+    "tags": [
+      "migrated",
+      "css",
+      "semantic",
+      "dark-mode"
+    ],
+    "layer": "spec_tool"
   },
   {
     "id": "guizang-ppt-skill",
@@ -631,12 +1291,28 @@
     "category": "Editorial & Print",
     "style": "Swiss Grid",
     "tone": "both",
-    "palette": { "bg": "#F4F3EF", "surface": "#FFFFFF", "ink": "#141414", "muted": "#686864", "accent": "#D9381E" },
-    "fonts": { "display": "Inter", "body": "PingFang SC", "mono": "JetBrains Mono" },
+    "palette": {
+      "bg": "#F4F3EF",
+      "surface": "#FFFFFF",
+      "ink": "#141414",
+      "muted": "#686864",
+      "accent": "#D9381E"
+    },
+    "fonts": {
+      "display": "Inter",
+      "body": "PingFang SC",
+      "mono": "JetBrains Mono"
+    },
     "subtraction": "砍掉传统 PPT 的廉价模板装饰与满屏文字，提炼瑞士网格与编辑感构图规则。",
     "whyItWorks": "将高审美演示文稿逻辑封装为可复用 Agent Skill，让每一页幻灯片都像杂志跨页。",
     "prompt": "Design an editorial presentation slide inspired by guizang-ppt-skill: crisp grid alignment, stark headline hierarchy, warm architectural paper bg #F4F3EF, single vermilion accent #D9381E, generous negative space and one idea per slide.",
-    "tags": ["ppt", "skill", "editorial", "open-source"]
+    "tags": [
+      "ppt",
+      "skill",
+      "editorial",
+      "open-source"
+    ],
+    "layer": "spec_tool"
   },
   {
     "id": "guizang-social-card-skill",
@@ -646,12 +1322,28 @@
     "category": "Editorial & Print",
     "style": "Eastern Ink",
     "tone": "light",
-    "palette": { "bg": "#F5F2EB", "surface": "#FFFFFF", "ink": "#1A1917", "muted": "#6B675E", "accent": "#B33A2E" },
-    "fonts": { "display": "Noto Serif SC", "body": "PingFang SC", "mono": "IBM Plex Mono" },
+    "palette": {
+      "bg": "#F5F2EB",
+      "surface": "#FFFFFF",
+      "ink": "#1A1917",
+      "muted": "#6B675E",
+      "accent": "#B33A2E"
+    },
+    "fonts": {
+      "display": "Noto Serif SC",
+      "body": "PingFang SC",
+      "mono": "IBM Plex Mono"
+    },
     "subtraction": "去除社交媒体海报的喧哗贴纸与大红大紫渐变，回归克制的卡片留白与金句层级。",
     "whyItWorks": "精准平衡中文信息密度与呼吸感，手机小屏一眼就能抓住重点与美学气质。",
     "prompt": "Design a refined social sharing card inspired by guizang-social-card-skill: warm paper bg #F5F2EB, crisp serif headline, subtle hairline frame, single cinnabar accent #B33A2E, balanced breathing room for mobile readability.",
-    "tags": ["social-card", "skill", "editorial", "open-source"]
+    "tags": [
+      "social-card",
+      "skill",
+      "editorial",
+      "open-source"
+    ],
+    "layer": "spec_tool"
   },
   {
     "id": "a-thousand-threads",
@@ -661,12 +1353,28 @@
     "category": "Chinese & Eastern",
     "style": "Eastern Ink",
     "tone": "light",
-    "palette": { "bg": "#F6F3EC", "surface": "#FBF9F5", "ink": "#1D1B18", "muted": "#6D685E", "accent": "#8C3B2B" },
-    "fonts": { "display": "Noto Serif SC", "body": "PingFang SC", "mono": "JetBrains Mono" },
+    "palette": {
+      "bg": "#F6F3EC",
+      "surface": "#FBF9F5",
+      "ink": "#1D1B18",
+      "muted": "#6D685E",
+      "accent": "#8C3B2B"
+    },
+    "fonts": {
+      "display": "Noto Serif SC",
+      "body": "PingFang SC",
+      "mono": "JetBrains Mono"
+    },
     "subtraction": "摒弃繁杂的多页框架与外部依赖，以单文件交互画卷承载千丝万缕的东方纹脉叙事。",
     "whyItWorks": "零构建单 HTML 交付，兼顾东方细腻色彩韵味与极简轻盈的浏览体验。",
     "prompt": "Create a single-file interactive Eastern editorial showcase inspired by a-thousand-threads: aged xuan paper bg #F6F3EC, muted silk surface #FBF9F5, ink black #1D1B18, kiln-rust accent #8C3B2B, calm serif headlines and silky transitions.",
-    "tags": ["interactive", "single-file", "eastern", "open-source"]
+    "tags": [
+      "interactive",
+      "single-file",
+      "eastern",
+      "open-source"
+    ],
+    "layer": "source_library"
   },
   {
     "id": "awesome-jsonschema",
@@ -676,11 +1384,1947 @@
     "category": "Design System",
     "style": "Mono-Type",
     "tone": "light",
-    "palette": { "bg": "#FFFFFF", "surface": "#F5F6F8", "ink": "#111827", "muted": "#6B7280", "accent": "#2563EB" },
-    "fonts": { "display": "Inter", "body": "Inter", "mono": "JetBrains Mono" },
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F5F6F8",
+      "ink": "#111827",
+      "muted": "#6B7280",
+      "accent": "#2563EB"
+    },
+    "fonts": {
+      "display": "Inter",
+      "body": "Inter",
+      "mono": "JetBrains Mono"
+    },
     "subtraction": "把混乱的资源清单收束进严谨的 JSON Schema 契约，杜绝字段缺失与结构腐化。",
     "whyItWorks": "用机器可校验的结构化思维支撑零维护成本的开源策划站（正是本仓库的底层骨架）。",
     "prompt": "Design a schema-driven developer directory: crisp white bg #FFFFFF, slate code blocks #F5F6F8, clear monospace validation badges, blue accent #2563EB, disciplined tabular alignment.",
-    "tags": ["json-schema", "data-driven", "open-source"]
+    "tags": [
+      "json-schema",
+      "data-driven",
+      "open-source"
+    ],
+    "layer": "spec_tool"
+  },
+  {
+    "id": "stripe-press",
+    "name": "Stripe Press",
+    "url": "https://press.stripe.com/",
+    "region": "North America",
+    "category": "Editorial & Print",
+    "style": "Swiss Grid",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Publishing/Press",
+    "writing_ref": true,
+    "structure": "顶部极简品牌导航 + 单列书目陈列墙 + 全幅封面特写，书籍之间留出大面积呼吸空间。",
+    "subtracted": "删掉了电商式促销横幅、评分弹窗和侧边分类树。",
+    "hook": "把书本当作艺术品展示，克制的纸感留白让每本硬壳书的配色自然跳出来。",
+    "palette": {
+      "bg": "#F8F8F6",
+      "surface": "#FFFFFF",
+      "ink": "#111111",
+      "muted": "#666666",
+      "accent": "#1A1A1A"
+    },
+    "fonts": {
+      "display": "Georgia",
+      "body": "Inter",
+      "mono": "JetBrains Mono"
+    },
+    "subtraction": "删掉了电商式促销横幅、评分弹窗和侧边分类树。",
+    "whyItWorks": "把书本当作艺术品展示，克制的纸感留白让每本硬壳书的配色自然跳出来。",
+    "prompt": "Design a minimalist website inspired by Stripe Press (Publishing/Press, Swiss Grid, light tone): bg #F8F8F6, surface #FFFFFF, ink #111111, muted #666666, accent #1A1A1A. Typography: Georgia (display) / Inter (body) / JetBrains Mono (mono). Layout: 顶部极简品牌导航 + 单列书目陈列墙 + 全幅封面特写，书籍之间留出大面积呼吸空间。 Restraint: 删掉了电商式促销横幅、评分弹窗和侧边分类树。",
+    "tags": [
+      "site-template",
+      "publishing-press",
+      "books",
+      "publishing",
+      "press",
+      "writing"
+    ],
+    "designMdPath": "design-md/swiss-grid.md"
+  },
+  {
+    "id": "fitzcarraldo-editions",
+    "name": "Fitzcarraldo Editions",
+    "url": "https://fitzcarraldoeditions.com/",
+    "region": "Europe",
+    "category": "Editorial & Print",
+    "style": "Editorial Print",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Publishing/Press",
+    "writing_ref": true,
+    "structure": "高饱和克莱因蓝书封与纯白底色严格交替的出版网格，顶部仅留单行书系切换。",
+    "subtracted": "砍掉了多余的装饰边框、背景纹理和冗长的作者宣传语。",
+    "hook": "仅靠「蓝底非虚构 / 白底虚构」的双色纪律，就建立起极强的出版社识别度。",
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F5F7FB",
+      "ink": "#0A0A0A",
+      "muted": "#5C6370",
+      "accent": "#0033A0"
+    },
+    "fonts": {
+      "display": "EB Garamond",
+      "body": "Inter",
+      "mono": "IBM Plex Mono"
+    },
+    "subtraction": "砍掉了多余的装饰边框、背景纹理和冗长的作者宣传语。",
+    "whyItWorks": "仅靠「蓝底非虚构 / 白底虚构」的双色纪律，就建立起极强的出版社识别度。",
+    "prompt": "Design a minimalist website inspired by Fitzcarraldo Editions (Publishing/Press, Editorial Print, light tone): bg #FFFFFF, surface #F5F7FB, ink #0A0A0A, muted #5C6370, accent #0033A0. Typography: EB Garamond (display) / Inter (body) / IBM Plex Mono (mono). Layout: 高饱和克莱因蓝书封与纯白底色严格交替的出版网格，顶部仅留单行书系切换。 Restraint: 砍掉了多余的装饰边框、背景纹理和冗长的作者宣传语。",
+    "tags": [
+      "site-template",
+      "publishing-press",
+      "books",
+      "editorial",
+      "blue",
+      "writing"
+    ]
+  },
+  {
+    "id": "hobonichi-techo",
+    "name": "Hobonichi",
+    "url": "https://www.1101.com/store/techo/en/",
+    "region": "Japan",
+    "category": "Editorial & Print",
+    "style": "Japanese Ma",
+    "tone": "warm",
+    "layer": "site_template",
+    "subcategory": "Publishing/Press",
+    "writing_ref": true,
+    "structure": "杂志专题式分栏 + 手账实物微距图 + 清晰的年份/尺寸索引矩阵。",
+    "subtracted": "去掉了冷冰冰的 SaaS 卡片和强对比色块广告。",
+    "hook": "用温暖的纸本色调与亲切的短文叙述，把工具类手账做成了可逛的出版物。",
+    "palette": {
+      "bg": "#FAF7F2",
+      "surface": "#FFFFFF",
+      "ink": "#2B2825",
+      "muted": "#766E65",
+      "accent": "#C84B31"
+    },
+    "fonts": {
+      "display": "Noto Serif JP",
+      "body": "Inter",
+      "mono": "SFMono-Regular"
+    },
+    "subtraction": "去掉了冷冰冰的 SaaS 卡片和强对比色块广告。",
+    "whyItWorks": "用温暖的纸本色调与亲切的短文叙述，把工具类手账做成了可逛的出版物。",
+    "prompt": "Design a minimalist website inspired by Hobonichi (Publishing/Press, Japanese Ma, warm tone): bg #FAF7F2, surface #FFFFFF, ink #2B2825, muted #766E65, accent #C84B31. Typography: Noto Serif JP (display) / Inter (body) / SFMono-Regular (mono). Layout: 杂志专题式分栏 + 手账实物微距图 + 清晰的年份/尺寸索引矩阵。 Restraint: 去掉了冷冰冰的 SaaS 卡片和强对比色块广告。",
+    "tags": [
+      "site-template",
+      "publishing-press",
+      "japan",
+      "stationery",
+      "notebook",
+      "warm",
+      "writing"
+    ],
+    "designMdPath": "design-md/japanese-ma.md"
+  },
+  {
+    "id": "works-in-progress",
+    "name": "Works in Progress",
+    "url": "https://worksinprogress.co/",
+    "region": "Europe",
+    "category": "Editorial & Print",
+    "style": "Editorial Print",
+    "tone": "warm",
+    "layer": "site_template",
+    "subcategory": "Editorial/Magazine",
+    "writing_ref": true,
+    "structure": "古典期刊封面式首屏 + 居中双栏期号目录 + 舒展的 65ch 长文阅读排版。",
+    "subtracted": "删掉了实时信息流、弹窗订阅轰炸和花哨的数据挂件。",
+    "hook": "纸感米白底配高可读衬线体，把互联网长文做出了实体季刊的沉静感。",
+    "palette": {
+      "bg": "#F6F2EA",
+      "surface": "#FDFBF7",
+      "ink": "#1F1D1A",
+      "muted": "#6D665C",
+      "accent": "#8C3B2B"
+    },
+    "fonts": {
+      "display": "Newsreader",
+      "body": "Inter",
+      "mono": "IBM Plex Mono"
+    },
+    "subtraction": "删掉了实时信息流、弹窗订阅轰炸和花哨的数据挂件。",
+    "whyItWorks": "纸感米白底配高可读衬线体，把互联网长文做出了实体季刊的沉静感。",
+    "prompt": "Design a minimalist website inspired by Works in Progress (Editorial/Magazine, Editorial Print, warm tone): bg #F6F2EA, surface #FDFBF7, ink #1F1D1A, muted #6D665C, accent #8C3B2B. Typography: Newsreader (display) / Inter (body) / IBM Plex Mono (mono). Layout: 古典期刊封面式首屏 + 居中双栏期号目录 + 舒展的 65ch 长文阅读排版。 Restraint: 删掉了实时信息流、弹窗订阅轰炸和花哨的数据挂件。",
+    "tags": [
+      "site-template",
+      "editorial-magazine",
+      "magazine",
+      "essays",
+      "longform",
+      "warm",
+      "writing"
+    ]
+  },
+  {
+    "id": "kinfolk",
+    "name": "Kinfolk",
+    "url": "https://www.kinfolk.com/",
+    "region": "Europe",
+    "category": "Editorial & Print",
+    "style": "Japanese Ma",
+    "tone": "warm",
+    "layer": "site_template",
+    "subcategory": "Editorial/Magazine",
+    "writing_ref": true,
+    "structure": "超大留白边距 + 胶片感画幅摄影 + 极细衬线标题的非对称画册网格。",
+    "subtracted": "剔除了高饱和按钮、浮动侧栏和一切抢夺视线的商业角标。",
+    "hook": "严格控制图片与文字的留白比例，让每一屏都像翻开一本北欧生活方式画册。",
+    "palette": {
+      "bg": "#F4F1EC",
+      "surface": "#FFFFFF",
+      "ink": "#1D1B19",
+      "muted": "#746D65",
+      "accent": "#4A433B"
+    },
+    "fonts": {
+      "display": "Cormorant Garamond",
+      "body": "Inter",
+      "mono": "Menlo"
+    },
+    "subtraction": "剔除了高饱和按钮、浮动侧栏和一切抢夺视线的商业角标。",
+    "whyItWorks": "严格控制图片与文字的留白比例，让每一屏都像翻开一本北欧生活方式画册。",
+    "prompt": "Design a minimalist website inspired by Kinfolk (Editorial/Magazine, Japanese Ma, warm tone): bg #F4F1EC, surface #FFFFFF, ink #1D1B19, muted #746D65, accent #4A433B. Typography: Cormorant Garamond (display) / Inter (body) / Menlo (mono). Layout: 超大留白边距 + 胶片感画幅摄影 + 极细衬线标题的非对称画册网格。 Restraint: 剔除了高饱和按钮、浮动侧栏和一切抢夺视线的商业角标。",
+    "tags": [
+      "site-template",
+      "editorial-magazine",
+      "magazine",
+      "lifestyle",
+      "photography",
+      "warm",
+      "writing"
+    ],
+    "designMdPath": "design-md/japanese-ma.md"
+  },
+  {
+    "id": "cereal",
+    "name": "Cereal",
+    "url": "https://www.readcereal.com/category/travel",
+    "region": "Europe",
+    "category": "Editorial & Print",
+    "style": "Japanese Ma",
+    "tone": "warm",
+    "layer": "site_template",
+    "subcategory": "Editorial/Magazine",
+    "writing_ref": true,
+    "structure": "宽幅杂志专题头图 + 等宽三列旅行故事墙 + 极低存在感的顶部导航。",
+    "subtracted": "去掉了旅游网站常见的价格标签、预订浮窗和冗余筛选器。",
+    "hook": "用克制的低饱和风景图和充足呼吸空间，将旅行内容升华为安静的视觉散文。",
+    "palette": {
+      "bg": "#F5F3EF",
+      "surface": "#FFFFFF",
+      "ink": "#22201E",
+      "muted": "#757069",
+      "accent": "#3B3732"
+    },
+    "fonts": {
+      "display": "Playfair Display",
+      "body": "Inter",
+      "mono": "SFMono-Regular"
+    },
+    "subtraction": "去掉了旅游网站常见的价格标签、预订浮窗和冗余筛选器。",
+    "whyItWorks": "用克制的低饱和风景图和充足呼吸空间，将旅行内容升华为安静的视觉散文。",
+    "prompt": "Design a minimalist website inspired by Cereal (Editorial/Magazine, Japanese Ma, warm tone): bg #F5F3EF, surface #FFFFFF, ink #22201E, muted #757069, accent #3B3732. Typography: Playfair Display (display) / Inter (body) / SFMono-Regular (mono). Layout: 宽幅杂志专题头图 + 等宽三列旅行故事墙 + 极低存在感的顶部导航。 Restraint: 去掉了旅游网站常见的价格标签、预订浮窗和冗余筛选器。",
+    "tags": [
+      "site-template",
+      "editorial-magazine",
+      "magazine",
+      "travel",
+      "editorial",
+      "warm",
+      "writing"
+    ]
+  },
+  {
+    "id": "aeon",
+    "name": "Aeon",
+    "url": "https://aeon.co/",
+    "region": "Global",
+    "category": "Editorial & Print",
+    "style": "Editorial Print",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Editorial/Magazine",
+    "writing_ref": true,
+    "structure": "清晰栏目分区 + 大画幅题图搭配精炼导语 + 无干扰居中长文正文列。",
+    "subtracted": "删掉了正文两侧的推荐广告栏、浮动点赞条和打断阅读的弹窗。",
+    "hook": "在保证每日更新信息密度的同时，依然守住了出版级的正文行高与字号层级。",
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F7F7F5",
+      "ink": "#161616",
+      "muted": "#666666",
+      "accent": "#B33A2E"
+    },
+    "fonts": {
+      "display": "Georgia",
+      "body": "Inter",
+      "mono": "IBM Plex Mono"
+    },
+    "subtraction": "删掉了正文两侧的推荐广告栏、浮动点赞条和打断阅读的弹窗。",
+    "whyItWorks": "在保证每日更新信息密度的同时，依然守住了出版级的正文行高与字号层级。",
+    "prompt": "Design a minimalist website inspired by Aeon (Editorial/Magazine, Editorial Print, light tone): bg #FFFFFF, surface #F7F7F5, ink #161616, muted #666666, accent #B33A2E. Typography: Georgia (display) / Inter (body) / IBM Plex Mono (mono). Layout: 清晰栏目分区 + 大画幅题图搭配精炼导语 + 无干扰居中长文正文列。 Restraint: 删掉了正文两侧的推荐广告栏、浮动点赞条和打断阅读的弹窗。",
+    "tags": [
+      "site-template",
+      "editorial-magazine",
+      "magazine",
+      "essays",
+      "philosophy",
+      "writing"
+    ]
+  },
+  {
+    "id": "noema-magazine",
+    "name": "Noema Magazine",
+    "url": "https://www.noemamag.com/",
+    "region": "North America",
+    "category": "Editorial & Print",
+    "style": "Editorial Print",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Editorial/Magazine",
+    "writing_ref": true,
+    "structure": "双线报纸报头 + 不对称头条组合 + 章节清晰的长篇特稿目录。",
+    "subtracted": "砍掉了多余的圆角卡片和花哨的背景渐变。",
+    "hook": "结合当代报刊的严肃网格与艺术感插图，让深度思想阅读显得庄重而不枯燥。",
+    "palette": {
+      "bg": "#FAF9F6",
+      "surface": "#FFFFFF",
+      "ink": "#121212",
+      "muted": "#62605B",
+      "accent": "#C0482A"
+    },
+    "fonts": {
+      "display": "Libre Baskerville",
+      "body": "Inter",
+      "mono": "JetBrains Mono"
+    },
+    "subtraction": "砍掉了多余的圆角卡片和花哨的背景渐变。",
+    "whyItWorks": "结合当代报刊的严肃网格与艺术感插图，让深度思想阅读显得庄重而不枯燥。",
+    "prompt": "Design a minimalist website inspired by Noema Magazine (Editorial/Magazine, Editorial Print, light tone): bg #FAF9F6, surface #FFFFFF, ink #121212, muted #62605B, accent #C0482A. Typography: Libre Baskerville (display) / Inter (body) / JetBrains Mono (mono). Layout: 双线报纸报头 + 不对称头条组合 + 章节清晰的长篇特稿目录。 Restraint: 砍掉了多余的圆角卡片和花哨的背景渐变。",
+    "tags": [
+      "site-template",
+      "editorial-magazine",
+      "magazine",
+      "ideas",
+      "editorial",
+      "writing"
+    ]
+  },
+  {
+    "id": "the-type",
+    "name": "The Type",
+    "url": "https://www.thetype.com/",
+    "region": "China",
+    "category": "Typography",
+    "style": "Editorial Print",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Editorial/Magazine",
+    "writing_ref": true,
+    "structure": "简洁刊头 + 播客与专栏文章混排列表 + 极其考究的中西混排正文页面。",
+    "subtracted": "舍弃了视觉噪音、夸张海报头图和无关侧边挂件。",
+    "hook": "中文排印细节的教科书，行距、标点挤压与字重节奏都非常适合写作站直接借鉴。",
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F6F5F2",
+      "ink": "#1A1A1A",
+      "muted": "#686662",
+      "accent": "#9E2A2B"
+    },
+    "fonts": {
+      "display": "Noto Serif SC",
+      "body": "PingFang SC",
+      "mono": "IBM Plex Mono"
+    },
+    "subtraction": "舍弃了视觉噪音、夸张海报头图和无关侧边挂件。",
+    "whyItWorks": "中文排印细节的教科书，行距、标点挤压与字重节奏都非常适合写作站直接借鉴。",
+    "prompt": "Design a minimalist website inspired by The Type (Editorial/Magazine, Editorial Print, light tone): bg #FFFFFF, surface #F6F5F2, ink #1A1A1A, muted #686662, accent #9E2A2B. Typography: Noto Serif SC (display) / PingFang SC (body) / IBM Plex Mono (mono). Layout: 简洁刊头 + 播客与专栏文章混排列表 + 极其考究的中西混排正文页面。 Restraint: 舍弃了视觉噪音、夸张海报头图和无关侧边挂件。",
+    "tags": [
+      "site-template",
+      "editorial-magazine",
+      "typography",
+      "chinese",
+      "podcast",
+      "writing"
+    ],
+    "designMdPath": "design-md/eastern-editorial.md"
+  },
+  {
+    "id": "craig-mod",
+    "name": "Craig Mod",
+    "url": "https://craigmod.com/",
+    "region": "Japan",
+    "category": "Editorial & Print",
+    "style": "Editorial Print",
+    "tone": "warm",
+    "layer": "site_template",
+    "subcategory": "Writing/Essay",
+    "writing_ref": true,
+    "structure": "顶部导航 + 精选长文卡片 + 按年份归档的极简文字索引与步行摄影集。",
+    "subtracted": "去掉了评论区、社交分享图标堆和浮夸的 JS 转场动效。",
+    "hook": "个人写作与出版结合的典范：每篇游记都像一本精致的迷你电子书。",
+    "palette": {
+      "bg": "#F8F5EE",
+      "surface": "#FFFFFF",
+      "ink": "#1E1C19",
+      "muted": "#6E685F",
+      "accent": "#C84B31"
+    },
+    "fonts": {
+      "display": "Charter",
+      "body": "Inter",
+      "mono": "IBM Plex Mono"
+    },
+    "subtraction": "去掉了评论区、社交分享图标堆和浮夸的 JS 转场动效。",
+    "whyItWorks": "个人写作与出版结合的典范：每篇游记都像一本精致的迷你电子书。",
+    "prompt": "Design a minimalist website inspired by Craig Mod (Writing/Essay, Editorial Print, warm tone): bg #F8F5EE, surface #FFFFFF, ink #1E1C19, muted #6E685F, accent #C84B31. Typography: Charter (display) / Inter (body) / IBM Plex Mono (mono). Layout: 顶部导航 + 精选长文卡片 + 按年份归档的极简文字索引与步行摄影集。 Restraint: 去掉了评论区、社交分享图标堆和浮夸的 JS 转场动效。",
+    "tags": [
+      "site-template",
+      "writing-essay",
+      "essay",
+      "japan",
+      "newsletter",
+      "warm",
+      "writing"
+    ]
+  },
+  {
+    "id": "paul-graham",
+    "name": "Paul Graham",
+    "url": "https://www.paulgraham.com/articles.html",
+    "region": "North America",
+    "category": "Editorial & Print",
+    "style": "Classless Web",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Writing/Essay",
+    "writing_ref": true,
+    "structure": "经典左侧极窄菜单 + 单栏纯文字文章索引列表 + 无任何视觉装饰的阅读页。",
+    "subtracted": "几乎删掉了所有现代网页设计元素：零大图、零卡片、零动画、零追踪。",
+    "hook": "证明了当内容密度与思想锐度足够高时，最原始的 HTML 反而最经得起时间考验。",
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F7F7F7",
+      "ink": "#000000",
+      "muted": "#555555",
+      "accent": "#0000CC"
+    },
+    "fonts": {
+      "display": "Verdana",
+      "body": "Verdana",
+      "mono": "Courier New"
+    },
+    "subtraction": "几乎删掉了所有现代网页设计元素：零大图、零卡片、零动画、零追踪。",
+    "whyItWorks": "证明了当内容密度与思想锐度足够高时，最原始的 HTML 反而最经得起时间考验。",
+    "prompt": "Design a minimalist website inspired by Paul Graham (Writing/Essay, Classless Web, light tone): bg #FFFFFF, surface #F7F7F7, ink #000000, muted #555555, accent #0000CC. Typography: Verdana (display) / Verdana (body) / Courier New (mono). Layout: 经典左侧极窄菜单 + 单栏纯文字文章索引列表 + 无任何视觉装饰的阅读页。 Restraint: 几乎删掉了所有现代网页设计元素：零大图、零卡片、零动画、零追踪。",
+    "tags": [
+      "site-template",
+      "writing-essay",
+      "essay",
+      "classic",
+      "html-first",
+      "writing"
+    ],
+    "designMdPath": "design-md/dead-simple-web.md"
+  },
+  {
+    "id": "derek-sivers",
+    "name": "Derek Sivers",
+    "url": "https://sive.rs/",
+    "region": "Global",
+    "category": "Editorial & Print",
+    "style": "Classless Web",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Writing/Essay",
+    "writing_ref": true,
+    "structure": "单栏居中窄版布局 + 纯文字导航行 + 时间倒序短文与读书笔记清单。",
+    "subtracted": "删掉了封面图、作者大头照轮播、弹窗订阅和一切多余 CSS 框架。",
+    "hook": "极致聚焦「一句话一个观点」，每篇文章都干净到像一封写给老友的信。",
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F5F5F5",
+      "ink": "#1A1A1A",
+      "muted": "#5E5E5E",
+      "accent": "#1D4ED8"
+    },
+    "fonts": {
+      "display": "Georgia",
+      "body": "Georgia",
+      "mono": "ui-monospace"
+    },
+    "subtraction": "删掉了封面图、作者大头照轮播、弹窗订阅和一切多余 CSS 框架。",
+    "whyItWorks": "极致聚焦「一句话一个观点」，每篇文章都干净到像一封写给老友的信。",
+    "prompt": "Design a minimalist website inspired by Derek Sivers (Writing/Essay, Classless Web, light tone): bg #FFFFFF, surface #F5F5F5, ink #1A1A1A, muted #5E5E5E, accent #1D4ED8. Typography: Georgia (display) / Georgia (body) / ui-monospace (mono). Layout: 单栏居中窄版布局 + 纯文字导航行 + 时间倒序短文与读书笔记清单。 Restraint: 删掉了封面图、作者大头照轮播、弹窗订阅和一切多余 CSS 框架。",
+    "tags": [
+      "site-template",
+      "writing-essay",
+      "essay",
+      "notes",
+      "simple",
+      "writing"
+    ],
+    "designMdPath": "design-md/dead-simple-web.md"
+  },
+  {
+    "id": "gwern",
+    "name": "Gwern.net",
+    "url": "https://gwern.net/",
+    "region": "North America",
+    "category": "Editorial & Print",
+    "style": "Editorial Print",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Writing/Essay",
+    "writing_ref": true,
+    "structure": "百科级目录树 + 悬停预览脚注弹窗 + 严谨的侧注与学术引用排版。",
+    "subtracted": "剔除了艳丽配色、营销口号和娱乐化瀑布流。",
+    "hook": "将超长深度研究文章的阅读体验推向极致，悬浮脚注与双向链接结构极值得学。",
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F6F6F4",
+      "ink": "#111111",
+      "muted": "#61615E",
+      "accent": "#4A4A4A"
+    },
+    "fonts": {
+      "display": "Source Serif Pro",
+      "body": "Inter",
+      "mono": "IBM Plex Mono"
+    },
+    "subtraction": "剔除了艳丽配色、营销口号和娱乐化瀑布流。",
+    "whyItWorks": "将超长深度研究文章的阅读体验推向极致，悬浮脚注与双向链接结构极值得学。",
+    "prompt": "Design a minimalist website inspired by Gwern.net (Writing/Essay, Editorial Print, light tone): bg #FFFFFF, surface #F6F6F4, ink #111111, muted #61615E, accent #4A4A4A. Typography: Source Serif Pro (display) / Inter (body) / IBM Plex Mono (mono). Layout: 百科级目录树 + 悬停预览脚注弹窗 + 严谨的侧注与学术引用排版。 Restraint: 剔除了艳丽配色、营销口号和娱乐化瀑布流。",
+    "tags": [
+      "site-template",
+      "writing-essay",
+      "research",
+      "sidenotes",
+      "longform",
+      "writing"
+    ]
+  },
+  {
+    "id": "steph-ango",
+    "name": "Steph Ango",
+    "url": "https://stephango.com/",
+    "region": "North America",
+    "category": "Editorial & Print",
+    "style": "Japanese Ma",
+    "tone": "warm",
+    "layer": "site_template",
+    "subcategory": "Writing/Essay",
+    "writing_ref": true,
+    "structure": "极简顶部两行导航 + 单栏居中等宽列表 + Flexoki 暖纸色系正负空间。",
+    "subtracted": "砍掉了冗余分类侧栏、花哨卡片阴影和复杂交互控件。",
+    "hook": "Flexoki 纸墨配色温柔耐看，把个人思考博客做成了如纸质笔记本般的静谧空间。",
+    "palette": {
+      "bg": "#FFFCF0",
+      "surface": "#F2F0E5",
+      "ink": "#100F0F",
+      "muted": "#6F6E69",
+      "accent": "#AF3029"
+    },
+    "fonts": {
+      "display": "Inter",
+      "body": "Inter",
+      "mono": "JetBrains Mono"
+    },
+    "subtraction": "砍掉了冗余分类侧栏、花哨卡片阴影和复杂交互控件。",
+    "whyItWorks": "Flexoki 纸墨配色温柔耐看，把个人思考博客做成了如纸质笔记本般的静谧空间。",
+    "prompt": "Design a minimalist website inspired by Steph Ango (Writing/Essay, Japanese Ma, warm tone): bg #FFFCF0, surface #F2F0E5, ink #100F0F, muted #6F6E69, accent #AF3029. Typography: Inter (display) / Inter (body) / JetBrains Mono (mono). Layout: 极简顶部两行导航 + 单栏居中等宽列表 + Flexoki 暖纸色系正负空间。 Restraint: 砍掉了冗余分类侧栏、花哨卡片阴影和复杂交互控件。",
+    "tags": [
+      "site-template",
+      "writing-essay",
+      "obsidian",
+      "flexoki",
+      "notes",
+      "warm",
+      "writing"
+    ]
+  },
+  {
+    "id": "robin-sloan",
+    "name": "Robin Sloan",
+    "url": "https://www.robinsloan.com/",
+    "region": "North America",
+    "category": "Editorial & Print",
+    "style": "Editorial Print",
+    "tone": "warm",
+    "layer": "site_template",
+    "subcategory": "Writing/Essay",
+    "writing_ref": true,
+    "structure": "居中书房式首屏 + 书目与实验项目陈列 + 温暖衬线体的通信归档页。",
+    "subtracted": "删掉了冰冷的后台感导航与千篇一律的 SaaS 卡片矩阵。",
+    "hook": "文字自带温度与幽默感，极少量的配色和插画就能营造出鲜明的作家个人气质。",
+    "palette": {
+      "bg": "#FBF8F1",
+      "surface": "#FFFFFF",
+      "ink": "#211F1C",
+      "muted": "#706A60",
+      "accent": "#2B5B4C"
+    },
+    "fonts": {
+      "display": "Lora",
+      "body": "Inter",
+      "mono": "JetBrains Mono"
+    },
+    "subtraction": "删掉了冰冷的后台感导航与千篇一律的 SaaS 卡片矩阵。",
+    "whyItWorks": "文字自带温度与幽默感，极少量的配色和插画就能营造出鲜明的作家个人气质。",
+    "prompt": "Design a minimalist website inspired by Robin Sloan (Writing/Essay, Editorial Print, warm tone): bg #FBF8F1, surface #FFFFFF, ink #211F1C, muted #706A60, accent #2B5B4C. Typography: Lora (display) / Inter (body) / JetBrains Mono (mono). Layout: 居中书房式首屏 + 书目与实验项目陈列 + 温暖衬线体的通信归档页。 Restraint: 删掉了冰冷的后台感导航与千篇一律的 SaaS 卡片矩阵。",
+    "tags": [
+      "site-template",
+      "writing-essay",
+      "author",
+      "newsletter",
+      "books",
+      "warm",
+      "writing"
+    ]
+  },
+  {
+    "id": "bear-app",
+    "name": "Bear",
+    "url": "https://bear.app/",
+    "region": "Europe",
+    "category": "Product & Industrial",
+    "style": "Japanese Ma",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Writing/Essay",
+    "writing_ref": false,
+    "structure": "居中大标题 + 高清软件窗口实拍图 + 清晰三栏特性介绍与克制朱红点缀。",
+    "subtracted": "去掉了密密麻麻的功能对比表和吵闹的营销弹窗。",
+    "hook": "将「克制的红色小熊」与大面积纯白留白结合，一眼传递出优雅写作工具的质感。",
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F8F7F7",
+      "ink": "#232323",
+      "muted": "#6B6B6B",
+      "accent": "#D9381E"
+    },
+    "fonts": {
+      "display": "Inter",
+      "body": "Inter",
+      "mono": "SFMono-Regular"
+    },
+    "subtraction": "去掉了密密麻麻的功能对比表和吵闹的营销弹窗。",
+    "whyItWorks": "将「克制的红色小熊」与大面积纯白留白结合，一眼传递出优雅写作工具的质感。",
+    "prompt": "Design a minimalist website inspired by Bear (Writing/Essay, Japanese Ma, light tone): bg #FFFFFF, surface #F8F7F7, ink #232323, muted #6B6B6B, accent #D9381E. Typography: Inter (display) / Inter (body) / SFMono-Regular (mono). Layout: 居中大标题 + 高清软件窗口实拍图 + 清晰三栏特性介绍与克制朱红点缀。 Restraint: 去掉了密密麻麻的功能对比表和吵闹的营销弹窗。",
+    "tags": [
+      "site-template",
+      "writing-essay",
+      "app",
+      "markdown",
+      "notes",
+      "product"
+    ]
+  },
+  {
+    "id": "ia-writer",
+    "name": "iA Writer",
+    "url": "https://ia.net/writer",
+    "region": "Europe",
+    "category": "Typography",
+    "style": "Swiss Grid",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Writing/Essay",
+    "writing_ref": true,
+    "structure": "瑞士网格对齐的单栏叙事 + 大号等宽/衬线混排演示图 + 极简蓝色强调链接。",
+    "subtracted": "砍掉了多余工具栏装饰、花哨背景图与夸张动效。",
+    "hook": "把「专注写作」本身做成了视觉语言，其等宽混排字体与行宽比例值得每个写作站抄作业。",
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F5F5F5",
+      "ink": "#191919",
+      "muted": "#666666",
+      "accent": "#1F8EC7"
+    },
+    "fonts": {
+      "display": "iA Writer Quattro",
+      "body": "Inter",
+      "mono": "iA Writer Mono"
+    },
+    "subtraction": "砍掉了多余工具栏装饰、花哨背景图与夸张动效。",
+    "whyItWorks": "把「专注写作」本身做成了视觉语言，其等宽混排字体与行宽比例值得每个写作站抄作业。",
+    "prompt": "Design a minimalist website inspired by iA Writer (Writing/Essay, Swiss Grid, light tone): bg #FFFFFF, surface #F5F5F5, ink #191919, muted #666666, accent #1F8EC7. Typography: iA Writer Quattro (display) / Inter (body) / iA Writer Mono (mono). Layout: 瑞士网格对齐的单栏叙事 + 大号等宽/衬线混排演示图 + 极简蓝色强调链接。 Restraint: 砍掉了多余工具栏装饰、花哨背景图与夸张动效。",
+    "tags": [
+      "site-template",
+      "writing-essay",
+      "typography",
+      "writer",
+      "swiss-grid",
+      "writing"
+    ],
+    "designMdPath": "design-md/swiss-grid.md"
+  },
+  {
+    "id": "paco-coursey",
+    "name": "Paco Coursey",
+    "url": "https://paco.me/",
+    "region": "North America",
+    "category": "Web Showcase",
+    "style": "Japanese Ma",
+    "tone": "dark",
+    "layer": "site_template",
+    "subcategory": "Portfolio/Personal",
+    "writing_ref": true,
+    "structure": "窄栏居中单列 + 三栏极简索引（Building / Projects / Now）+ 纯文本写作列表。",
+    "subtracted": "删掉了自我吹嘘的巨大头像、技能进度条和复杂项目大图卡片。",
+    "hook": "暗色模式下的克制标杆：仅靠字重、斜体衬线词与微弱灰度差，就做出高级质感。",
+    "palette": {
+      "bg": "#111111",
+      "surface": "#1A1A1A",
+      "ink": "#EDEDED",
+      "muted": "#8A8A8A",
+      "accent": "#FFFFFF"
+    },
+    "fonts": {
+      "display": "Inter",
+      "body": "Newsreader",
+      "mono": "JetBrains Mono"
+    },
+    "subtraction": "删掉了自我吹嘘的巨大头像、技能进度条和复杂项目大图卡片。",
+    "whyItWorks": "暗色模式下的克制标杆：仅靠字重、斜体衬线词与微弱灰度差，就做出高级质感。",
+    "prompt": "Design a minimalist website inspired by Paco Coursey (Portfolio/Personal, Japanese Ma, dark tone): bg #111111, surface #1A1A1A, ink #EDEDED, muted #8A8A8A, accent #FFFFFF. Typography: Inter (display) / Newsreader (body) / JetBrains Mono (mono). Layout: 窄栏居中单列 + 三栏极简索引（Building / Projects / Now）+ 纯文本写作列表。 Restraint: 删掉了自我吹嘘的巨大头像、技能进度条和复杂项目大图卡片。",
+    "tags": [
+      "site-template",
+      "portfolio-personal",
+      "portfolio",
+      "dark-mode",
+      "minimal",
+      "writing"
+    ]
+  },
+  {
+    "id": "rauno-freiberg",
+    "name": "Rauno Freiberg",
+    "url": "https://rauno.me/",
+    "region": "Europe",
+    "category": "Web Showcase",
+    "style": "Swiss Grid",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Portfolio/Personal",
+    "writing_ref": false,
+    "structure": "极简首页引导 + 交互实验组件画廊 + 丝滑的底部悬浮 Dock 导航。",
+    "subtracted": "摒弃了传统设计师冗长的案例文字叙述和花哨背景。",
+    "hook": "把微交互细节打磨到像实体硬件开关一样清脆，是设计工程师的灵感圣地。",
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F5F5F5",
+      "ink": "#111111",
+      "muted": "#707070",
+      "accent": "#111111"
+    },
+    "fonts": {
+      "display": "Inter",
+      "body": "Inter",
+      "mono": "JetBrains Mono"
+    },
+    "subtraction": "摒弃了传统设计师冗长的案例文字叙述和花哨背景。",
+    "whyItWorks": "把微交互细节打磨到像实体硬件开关一样清脆，是设计工程师的灵感圣地。",
+    "prompt": "Design a minimalist website inspired by Rauno Freiberg (Portfolio/Personal, Swiss Grid, light tone): bg #FFFFFF, surface #F5F5F5, ink #111111, muted #707070, accent #111111. Typography: Inter (display) / Inter (body) / JetBrains Mono (mono). Layout: 极简首页引导 + 交互实验组件画廊 + 丝滑的底部悬浮 Dock 导航。 Restraint: 摒弃了传统设计师冗长的案例文字叙述和花哨背景。",
+    "tags": [
+      "site-template",
+      "portfolio-personal",
+      "portfolio",
+      "craft",
+      "interaction",
+      "design-engineer"
+    ]
+  },
+  {
+    "id": "rasmus-andersson",
+    "name": "Rasmus Andersson",
+    "url": "https://rsms.me/",
+    "region": "Europe",
+    "category": "Web Showcase",
+    "style": "Swiss Grid",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Portfolio/Personal",
+    "writing_ref": true,
+    "structure": "左对齐简洁索引 + 极清晰的字体与项目清单 + 干净利落的文档阅读流。",
+    "subtracted": "去掉了所有装饰性边框、阴影和多余色彩。",
+    "hook": "Inter 字体作者的个人站：用最纯正的瑞士无衬线字距与留白直接展示专业品味。",
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F4F4F2",
+      "ink": "#141414",
+      "muted": "#666666",
+      "accent": "#141414"
+    },
+    "fonts": {
+      "display": "Inter",
+      "body": "Inter",
+      "mono": "JetBrains Mono"
+    },
+    "subtraction": "去掉了所有装饰性边框、阴影和多余色彩。",
+    "whyItWorks": "Inter 字体作者的个人站：用最纯正的瑞士无衬线字距与留白直接展示专业品味。",
+    "prompt": "Design a minimalist website inspired by Rasmus Andersson (Portfolio/Personal, Swiss Grid, light tone): bg #FFFFFF, surface #F4F4F2, ink #141414, muted #666666, accent #141414. Typography: Inter (display) / Inter (body) / JetBrains Mono (mono). Layout: 左对齐简洁索引 + 极清晰的字体与项目清单 + 干净利落的文档阅读流。 Restraint: 去掉了所有装饰性边框、阴影和多余色彩。",
+    "tags": [
+      "site-template",
+      "portfolio-personal",
+      "portfolio",
+      "inter",
+      "typography",
+      "writing"
+    ],
+    "designMdPath": "design-md/swiss-grid.md"
+  },
+  {
+    "id": "emil-kowalski",
+    "name": "Emil Kowalski",
+    "url": "https://emilkowal.ski/",
+    "region": "Europe",
+    "category": "Web Showcase",
+    "style": "Japanese Ma",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Portfolio/Personal",
+    "writing_ref": true,
+    "structure": "居中小宽度单栏（约 640px）+ 精简个人简介 + 精选文章与 UI 交互笔记列表。",
+    "subtracted": "删掉了多余网格背景、弹窗卡片和无意义的装饰图形。",
+    "hook": "克制到极致的设计工程博客，微小的动效与字距打磨让静谧的页面充满生命力。",
+    "palette": {
+      "bg": "#FAFAFA",
+      "surface": "#FFFFFF",
+      "ink": "#171717",
+      "muted": "#6E6E6E",
+      "accent": "#171717"
+    },
+    "fonts": {
+      "display": "Inter",
+      "body": "Inter",
+      "mono": "JetBrains Mono"
+    },
+    "subtraction": "删掉了多余网格背景、弹窗卡片和无意义的装饰图形。",
+    "whyItWorks": "克制到极致的设计工程博客，微小的动效与字距打磨让静谧的页面充满生命力。",
+    "prompt": "Design a minimalist website inspired by Emil Kowalski (Portfolio/Personal, Japanese Ma, light tone): bg #FAFAFA, surface #FFFFFF, ink #171717, muted #6E6E6E, accent #171717. Typography: Inter (display) / Inter (body) / JetBrains Mono (mono). Layout: 居中小宽度单栏（约 640px）+ 精简个人简介 + 精选文章与 UI 交互笔记列表。 Restraint: 删掉了多余网格背景、弹窗卡片和无意义的装饰图形。",
+    "tags": [
+      "site-template",
+      "portfolio-personal",
+      "portfolio",
+      "motion",
+      "writing",
+      "design-engineer"
+    ]
+  },
+  {
+    "id": "brian-lovin",
+    "name": "Brian Lovin",
+    "url": "https://brianlovin.com/",
+    "region": "North America",
+    "category": "Web Showcase",
+    "style": "Dieter Rams",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Portfolio/Personal",
+    "writing_ref": true,
+    "structure": "经典双栏/单栏切换结构：简洁列表目录 + 清晰日期元数据 + 专注阅读正文。",
+    "subtracted": "砍掉了多余的装饰横幅和花哨卡片配色。",
+    "hook": "个人网站信息架构的范本，将笔记、书签、项目与播客收纳得像工具箱一样整齐。",
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F4F4F5",
+      "ink": "#18181B",
+      "muted": "#71717A",
+      "accent": "#2563EB"
+    },
+    "fonts": {
+      "display": "Inter",
+      "body": "Inter",
+      "mono": "JetBrains Mono"
+    },
+    "subtraction": "砍掉了多余的装饰横幅和花哨卡片配色。",
+    "whyItWorks": "个人网站信息架构的范本，将笔记、书签、项目与播客收纳得像工具箱一样整齐。",
+    "prompt": "Design a minimalist website inspired by Brian Lovin (Portfolio/Personal, Dieter Rams, light tone): bg #FFFFFF, surface #F4F4F5, ink #18181B, muted #71717A, accent #2563EB. Typography: Inter (display) / Inter (body) / JetBrains Mono (mono). Layout: 经典双栏/单栏切换结构：简洁列表目录 + 清晰日期元数据 + 专注阅读正文。 Restraint: 砍掉了多余的装饰横幅和花哨卡片配色。",
+    "tags": [
+      "site-template",
+      "portfolio-personal",
+      "portfolio",
+      "notes",
+      "bookmarks",
+      "writing"
+    ]
+  },
+  {
+    "id": "lee-robinson",
+    "name": "Lee Robinson",
+    "url": "https://leerob.com/",
+    "region": "North America",
+    "category": "Web Showcase",
+    "style": "Classless Web",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Portfolio/Personal",
+    "writing_ref": true,
+    "structure": "居中极窄纯文字单列 + 一段个人简介 + 精选文章与工作经历超链接清单。",
+    "subtracted": "彻底删掉了 Hero 大图、导航栏花边、社交卡片和任何多余视觉层。",
+    "hook": "现代开发者个人站的极简终点：打开秒读，所有信息一眼看尽。",
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F5F5F5",
+      "ink": "#111111",
+      "muted": "#666666",
+      "accent": "#111111"
+    },
+    "fonts": {
+      "display": "Inter",
+      "body": "Inter",
+      "mono": "JetBrains Mono"
+    },
+    "subtraction": "彻底删掉了 Hero 大图、导航栏花边、社交卡片和任何多余视觉层。",
+    "whyItWorks": "现代开发者个人站的极简终点：打开秒读，所有信息一眼看尽。",
+    "prompt": "Design a minimalist website inspired by Lee Robinson (Portfolio/Personal, Classless Web, light tone): bg #FFFFFF, surface #F5F5F5, ink #111111, muted #666666, accent #111111. Typography: Inter (display) / Inter (body) / JetBrains Mono (mono). Layout: 居中极窄纯文字单列 + 一段个人简介 + 精选文章与工作经历超链接清单。 Restraint: 彻底删掉了 Hero 大图、导航栏花边、社交卡片和任何多余视觉层。",
+    "tags": [
+      "site-template",
+      "portfolio-personal",
+      "portfolio",
+      "developer",
+      "writing",
+      "simple"
+    ],
+    "designMdPath": "design-md/dead-simple-web.md"
+  },
+  {
+    "id": "nippon-design-center",
+    "name": "Nippon Design Center",
+    "url": "https://www.ndc.co.jp/en/",
+    "region": "Japan",
+    "category": "Architecture & Space",
+    "style": "Japanese Ma",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Portfolio/Personal",
+    "writing_ref": false,
+    "structure": "大画幅作品摄影网格 + 极端克制的黑白日英双语索引 + 宽裕页边距。",
+    "subtracted": "删掉了浮夸装饰色块和密集的项目参数堆砌。",
+    "hook": "原研哉所在设计事务所的官网，将日式「白」与现代企业网格融合到毫无瑕疵。",
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F7F7F5",
+      "ink": "#111111",
+      "muted": "#6B6B6B",
+      "accent": "#111111"
+    },
+    "fonts": {
+      "display": "Helvetica Neue",
+      "body": "Noto Sans JP",
+      "mono": "IBM Plex Mono"
+    },
+    "subtraction": "删掉了浮夸装饰色块和密集的项目参数堆砌。",
+    "whyItWorks": "原研哉所在设计事务所的官网，将日式「白」与现代企业网格融合到毫无瑕疵。",
+    "prompt": "Design a minimalist website inspired by Nippon Design Center (Portfolio/Personal, Japanese Ma, light tone): bg #FFFFFF, surface #F7F7F5, ink #111111, muted #6B6B6B, accent #111111. Typography: Helvetica Neue (display) / Noto Sans JP (body) / IBM Plex Mono (mono). Layout: 大画幅作品摄影网格 + 极端克制的黑白日英双语索引 + 宽裕页边距。 Restraint: 删掉了浮夸装饰色块和密集的项目参数堆砌。",
+    "tags": [
+      "site-template",
+      "portfolio-personal",
+      "japan",
+      "studio",
+      "japanese-ma",
+      "agency"
+    ],
+    "designMdPath": "design-md/japanese-ma.md"
+  },
+  {
+    "id": "tw93",
+    "name": "Tw93",
+    "url": "https://tw93.fun/",
+    "region": "China",
+    "category": "Web Showcase",
+    "style": "Eastern Ink",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Portfolio/Personal",
+    "writing_ref": true,
+    "structure": "干净单栏个人介绍 + 开源项目与摄影/周刊分区 + 舒展的中文博客排版。",
+    "subtracted": "去掉了复杂侧栏、彩色标签云和繁琐的博客挂件。",
+    "hook": "中文独立开发者个人站标杆，用朴素诚实的文字节奏和开源作品赢得高辨识度。",
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F7F7F5",
+      "ink": "#1E1E1E",
+      "muted": "#6B6B6B",
+      "accent": "#111111"
+    },
+    "fonts": {
+      "display": "PingFang SC",
+      "body": "Noto Sans SC",
+      "mono": "JetBrains Mono"
+    },
+    "subtraction": "去掉了复杂侧栏、彩色标签云和繁琐的博客挂件。",
+    "whyItWorks": "中文独立开发者个人站标杆，用朴素诚实的文字节奏和开源作品赢得高辨识度。",
+    "prompt": "Design a minimalist website inspired by Tw93 (Portfolio/Personal, Eastern Ink, light tone): bg #FFFFFF, surface #F7F7F5, ink #1E1E1E, muted #6B6B6B, accent #111111. Typography: PingFang SC (display) / Noto Sans SC (body) / JetBrains Mono (mono). Layout: 干净单栏个人介绍 + 开源项目与摄影/周刊分区 + 舒展的中文博客排版。 Restraint: 去掉了复杂侧栏、彩色标签云和繁琐的博客挂件。",
+    "tags": [
+      "site-template",
+      "portfolio-personal",
+      "china",
+      "developer",
+      "blog",
+      "writing"
+    ]
+  },
+  {
+    "id": "linear",
+    "name": "Linear",
+    "url": "https://linear.app/",
+    "region": "North America",
+    "category": "Product & Industrial",
+    "style": "Swiss Grid",
+    "tone": "dark",
+    "layer": "site_template",
+    "subcategory": "Product/SaaS",
+    "writing_ref": false,
+    "structure": "深邃暗黑单色舞台 + 1px 微光发丝边界 + 精密产品 UI 切片展示与对齐网格。",
+    "subtracted": "摒弃了廉价霓虹渐变、多余插画和喧哗的弹窗。",
+    "hook": "重新定义了当代软件官网的精密美学：暗场高对比 + 极克制的字距与微光层次。",
+    "palette": {
+      "bg": "#08090A",
+      "surface": "#141517",
+      "ink": "#F7F8F8",
+      "muted": "#8A8F98",
+      "accent": "#5E6AD2"
+    },
+    "fonts": {
+      "display": "Inter",
+      "body": "Inter",
+      "mono": "JetBrains Mono"
+    },
+    "subtraction": "摒弃了廉价霓虹渐变、多余插画和喧哗的弹窗。",
+    "whyItWorks": "重新定义了当代软件官网的精密美学：暗场高对比 + 极克制的字距与微光层次。",
+    "prompt": "Design a minimalist website inspired by Linear (Product/SaaS, Swiss Grid, dark tone): bg #08090A, surface #141517, ink #F7F8F8, muted #8A8F98, accent #5E6AD2. Typography: Inter (display) / Inter (body) / JetBrains Mono (mono). Layout: 深邃暗黑单色舞台 + 1px 微光发丝边界 + 精密产品 UI 切片展示与对齐网格。 Restraint: 摒弃了廉价霓虹渐变、多余插画和喧哗的弹窗。",
+    "tags": [
+      "site-template",
+      "product-saas",
+      "saas",
+      "dark-mode",
+      "precision",
+      "product"
+    ],
+    "designMdPath": "design-md/swiss-grid.md"
+  },
+  {
+    "id": "vercel",
+    "name": "Vercel",
+    "url": "https://vercel.com/",
+    "region": "North America",
+    "category": "Product & Industrial",
+    "style": "Swiss Grid",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Product/SaaS",
+    "writing_ref": false,
+    "structure": "严格几何网格底线 + 黑白高对比主标题 + 模块化架构特性格子。",
+    "subtracted": "删掉了冗余插画人物、厚重阴影和低对比灰字。",
+    "hook": "用纯正黑白与 Geist 字体体系，把开发者基础设施官网做出了瑞士海报感。",
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#FAFAFA",
+      "ink": "#000000",
+      "muted": "#666666",
+      "accent": "#0070F3"
+    },
+    "fonts": {
+      "display": "Geist",
+      "body": "Geist",
+      "mono": "Geist Mono"
+    },
+    "subtraction": "删掉了冗余插画人物、厚重阴影和低对比灰字。",
+    "whyItWorks": "用纯正黑白与 Geist 字体体系，把开发者基础设施官网做出了瑞士海报感。",
+    "prompt": "Design a minimalist website inspired by Vercel (Product/SaaS, Swiss Grid, light tone): bg #FFFFFF, surface #FAFAFA, ink #000000, muted #666666, accent #0070F3. Typography: Geist (display) / Geist (body) / Geist Mono (mono). Layout: 严格几何网格底线 + 黑白高对比主标题 + 模块化架构特性格子。 Restraint: 删掉了冗余插画人物、厚重阴影和低对比灰字。",
+    "tags": [
+      "site-template",
+      "product-saas",
+      "saas",
+      "developer",
+      "grid",
+      "product"
+    ],
+    "designMdPath": "design-md/swiss-grid.md"
+  },
+  {
+    "id": "raycast",
+    "name": "Raycast",
+    "url": "https://www.raycast.com/",
+    "region": "Europe",
+    "category": "Product & Industrial",
+    "style": "Dieter Rams",
+    "tone": "dark",
+    "layer": "site_template",
+    "subcategory": "Product/SaaS",
+    "writing_ref": false,
+    "structure": "暗场居中主视觉 + 命令面板实景演示 + 快捷键提示与模块化插件网格。",
+    "subtracted": "去掉了臃肿的传统软件菜单展示和冗长卖点列表。",
+    "hook": "用键盘快捷键的秩序感贯穿视觉，一抹克制珊瑚红让暗黑界面瞬间鲜活。",
+    "palette": {
+      "bg": "#07080A",
+      "surface": "#121316",
+      "ink": "#F5F5F7",
+      "muted": "#8B8F98",
+      "accent": "#FF6363"
+    },
+    "fonts": {
+      "display": "Inter",
+      "body": "Inter",
+      "mono": "JetBrains Mono"
+    },
+    "subtraction": "去掉了臃肿的传统软件菜单展示和冗长卖点列表。",
+    "whyItWorks": "用键盘快捷键的秩序感贯穿视觉，一抹克制珊瑚红让暗黑界面瞬间鲜活。",
+    "prompt": "Design a minimalist website inspired by Raycast (Product/SaaS, Dieter Rams, dark tone): bg #07080A, surface #121316, ink #F5F5F7, muted #8B8F98, accent #FF6363. Typography: Inter (display) / Inter (body) / JetBrains Mono (mono). Layout: 暗场居中主视觉 + 命令面板实景演示 + 快捷键提示与模块化插件网格。 Restraint: 去掉了臃肿的传统软件菜单展示和冗长卖点列表。",
+    "tags": [
+      "site-template",
+      "product-saas",
+      "saas",
+      "dark-mode",
+      "launcher",
+      "product"
+    ]
+  },
+  {
+    "id": "things-app",
+    "name": "Things",
+    "url": "https://culturedcode.com/things/",
+    "region": "Europe",
+    "category": "Product & Industrial",
+    "style": "Dieter Rams",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Product/SaaS",
+    "writing_ref": false,
+    "structure": "纯白大留白画布 + 精准还原的原生界面特写 + 温和清晰的功能图文节奏。",
+    "subtracted": "删掉了夸大营销词汇、急迫倒计时和杂乱的用户评价墙。",
+    "hook": "像一本精致的苹果软件使用说明书，把「安静、可靠、优雅」写进每一处留白。",
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F6F8FB",
+      "ink": "#1C2430",
+      "muted": "#6B7280",
+      "accent": "#2F7CF6"
+    },
+    "fonts": {
+      "display": "Inter",
+      "body": "Inter",
+      "mono": "SFMono-Regular"
+    },
+    "subtraction": "删掉了夸大营销词汇、急迫倒计时和杂乱的用户评价墙。",
+    "whyItWorks": "像一本精致的苹果软件使用说明书，把「安静、可靠、优雅」写进每一处留白。",
+    "prompt": "Design a minimalist website inspired by Things (Product/SaaS, Dieter Rams, light tone): bg #FFFFFF, surface #F6F8FB, ink #1C2430, muted #6B7280, accent #2F7CF6. Typography: Inter (display) / Inter (body) / SFMono-Regular (mono). Layout: 纯白大留白画布 + 精准还原的原生界面特写 + 温和清晰的功能图文节奏。 Restraint: 删掉了夸大营销词汇、急迫倒计时和杂乱的用户评价墙。",
+    "tags": [
+      "site-template",
+      "product-saas",
+      "app",
+      "productivity",
+      "mac",
+      "product"
+    ]
+  },
+  {
+    "id": "daylight-computer",
+    "name": "Daylight Computer",
+    "url": "https://daylightcomputer.com/",
+    "region": "North America",
+    "category": "Product & Industrial",
+    "style": "Japanese Ma",
+    "tone": "warm",
+    "layer": "site_template",
+    "subcategory": "Product/SaaS",
+    "writing_ref": false,
+    "structure": "暖黄纸感背景 + 户外阅读自然光摄影 + 舒展的故事化产品长卷。",
+    "subtracted": "摒弃了电子消费品常见的冷蓝科技光效和暗黑赛博感。",
+    "hook": "用视觉色彩直接复现产品「无蓝光纸感屏」的核心卖点，审美与功能高度统一。",
+    "palette": {
+      "bg": "#F4EFE6",
+      "surface": "#FAF7F1",
+      "ink": "#1F1D19",
+      "muted": "#6E675D",
+      "accent": "#D97706"
+    },
+    "fonts": {
+      "display": "Newsreader",
+      "body": "Inter",
+      "mono": "JetBrains Mono"
+    },
+    "subtraction": "摒弃了电子消费品常见的冷蓝科技光效和暗黑赛博感。",
+    "whyItWorks": "用视觉色彩直接复现产品「无蓝光纸感屏」的核心卖点，审美与功能高度统一。",
+    "prompt": "Design a minimalist website inspired by Daylight Computer (Product/SaaS, Japanese Ma, warm tone): bg #F4EFE6, surface #FAF7F1, ink #1F1D19, muted #6E675D, accent #D97706. Typography: Newsreader (display) / Inter (body) / JetBrains Mono (mono). Layout: 暖黄纸感背景 + 户外阅读自然光摄影 + 舒展的故事化产品长卷。 Restraint: 摒弃了电子消费品常见的冷蓝科技光效和暗黑赛博感。",
+    "tags": [
+      "site-template",
+      "product-saas",
+      "hardware",
+      "calm-tech",
+      "warm",
+      "product"
+    ]
+  },
+  {
+    "id": "teenage-engineering",
+    "name": "Teenage Engineering",
+    "url": "https://teenage.engineering/",
+    "region": "Europe",
+    "category": "Product & Industrial",
+    "style": "Dieter Rams",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Hardware/Object",
+    "writing_ref": false,
+    "structure": "模块化工业网格 + 全小写等宽标签 + 高精度正交硬件产品白底图。",
+    "subtracted": "彻底删掉了多余的情感化修辞、重投影和花哨背景。",
+    "hook": "将瑞典工业设计手册搬到网页上：精准、冷静、偶尔闪现一抹工业橙。",
+    "palette": {
+      "bg": "#F4F4F2",
+      "surface": "#FFFFFF",
+      "ink": "#111111",
+      "muted": "#666666",
+      "accent": "#FF5500"
+    },
+    "fonts": {
+      "display": "Space Grotesk",
+      "body": "Inter",
+      "mono": "JetBrains Mono"
+    },
+    "subtraction": "彻底删掉了多余的情感化修辞、重投影和花哨背景。",
+    "whyItWorks": "将瑞典工业设计手册搬到网页上：精准、冷静、偶尔闪现一抹工业橙。",
+    "prompt": "Design a minimalist website inspired by Teenage Engineering (Hardware/Object, Dieter Rams, light tone): bg #F4F4F2, surface #FFFFFF, ink #111111, muted #666666, accent #FF5500. Typography: Space Grotesk (display) / Inter (body) / JetBrains Mono (mono). Layout: 模块化工业网格 + 全小写等宽标签 + 高精度正交硬件产品白底图。 Restraint: 彻底删掉了多余的情感化修辞、重投影和花哨背景。",
+    "tags": [
+      "site-template",
+      "hardware-object",
+      "hardware",
+      "audio",
+      "industrial",
+      "dieter-rams"
+    ]
+  },
+  {
+    "id": "analogue",
+    "name": "Analogue",
+    "url": "https://www.analogue.co/",
+    "region": "North America",
+    "category": "Product & Industrial",
+    "style": "Swiss Grid",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Hardware/Object",
+    "writing_ref": false,
+    "structure": "纯黑纯白高对比画廊 + 极简居中硬件雕塑感特写 + 冷静的等宽参数栏。",
+    "subtracted": "去掉了复古游戏机常见的花哨像素贴纸和喧嚣色彩。",
+    "hook": "用博物馆级的摄影与极简排版，把复古游戏硬件抬升到了设计收藏品的高度。",
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F5F5F5",
+      "ink": "#0A0A0A",
+      "muted": "#686868",
+      "accent": "#0A0A0A"
+    },
+    "fonts": {
+      "display": "Inter",
+      "body": "Inter",
+      "mono": "IBM Plex Mono"
+    },
+    "subtraction": "去掉了复古游戏机常见的花哨像素贴纸和喧嚣色彩。",
+    "whyItWorks": "用博物馆级的摄影与极简排版，把复古游戏硬件抬升到了设计收藏品的高度。",
+    "prompt": "Design a minimalist website inspired by Analogue (Hardware/Object, Swiss Grid, light tone): bg #FFFFFF, surface #F5F5F5, ink #0A0A0A, muted #686868, accent #0A0A0A. Typography: Inter (display) / Inter (body) / IBM Plex Mono (mono). Layout: 纯黑纯白高对比画廊 + 极简居中硬件雕塑感特写 + 冷静的等宽参数栏。 Restraint: 去掉了复古游戏机常见的花哨像素贴纸和喧嚣色彩。",
+    "tags": [
+      "site-template",
+      "hardware-object",
+      "hardware",
+      "gaming",
+      "monochrome",
+      "industrial"
+    ]
+  },
+  {
+    "id": "nothing-tech",
+    "name": "Nothing",
+    "url": "https://nothing.tech/",
+    "region": "Europe",
+    "category": "Product & Industrial",
+    "style": "Brutalist Minimal",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Hardware/Object",
+    "writing_ref": false,
+    "structure": "大画幅产品视觉分块 + 点阵等宽字体标识 + 锐利直角边界与红白黑三色。",
+    "subtracted": "剔除了圆润柔和的常规消费电子排版与多余装饰线条。",
+    "hook": "将硬件的「透明外壳 + 点阵灯」语言直接转译成鲜明的网页字体与网格符号。",
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F2F2F2",
+      "ink": "#111111",
+      "muted": "#666666",
+      "accent": "#D71921"
+    },
+    "fonts": {
+      "display": "Space Mono",
+      "body": "Inter",
+      "mono": "Space Mono"
+    },
+    "subtraction": "剔除了圆润柔和的常规消费电子排版与多余装饰线条。",
+    "whyItWorks": "将硬件的「透明外壳 + 点阵灯」语言直接转译成鲜明的网页字体与网格符号。",
+    "prompt": "Design a minimalist website inspired by Nothing (Hardware/Object, Brutalist Minimal, light tone): bg #FFFFFF, surface #F2F2F2, ink #111111, muted #666666, accent #D71921. Typography: Space Mono (display) / Inter (body) / Space Mono (mono). Layout: 大画幅产品视觉分块 + 点阵等宽字体标识 + 锐利直角边界与红白黑三色。 Restraint: 剔除了圆润柔和的常规消费电子排版与多余装饰线条。",
+    "tags": [
+      "site-template",
+      "hardware-object",
+      "hardware",
+      "phone",
+      "dot-matrix",
+      "industrial"
+    ]
+  },
+  {
+    "id": "vitsoe",
+    "name": "Vitsœ",
+    "url": "https://www.vitsoe.com/",
+    "region": "Europe",
+    "category": "Product & Industrial",
+    "style": "Dieter Rams",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Hardware/Object",
+    "writing_ref": false,
+    "structure": "古典瑞士目录网格 + 清晰的 606 置物架系统图解 + 零噪音文字说明。",
+    "subtracted": "没有任何限时促销、弹窗广告和浮夸动画。",
+    "hook": "Dieter Rams「少，却更好」的活化石官网，数十年如一日保持着惊人的克制。",
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F7F7F5",
+      "ink": "#1A1A1A",
+      "muted": "#666666",
+      "accent": "#1A1A1A"
+    },
+    "fonts": {
+      "display": "Helvetica Neue",
+      "body": "Inter",
+      "mono": "IBM Plex Mono"
+    },
+    "subtraction": "没有任何限时促销、弹窗广告和浮夸动画。",
+    "whyItWorks": "Dieter Rams「少，却更好」的活化石官网，数十年如一日保持着惊人的克制。",
+    "prompt": "Design a minimalist website inspired by Vitsœ (Hardware/Object, Dieter Rams, light tone): bg #FFFFFF, surface #F7F7F5, ink #1A1A1A, muted #666666, accent #1A1A1A. Typography: Helvetica Neue (display) / Inter (body) / IBM Plex Mono (mono). Layout: 古典瑞士目录网格 + 清晰的 606 置物架系统图解 + 零噪音文字说明。 Restraint: 没有任何限时促销、弹窗广告和浮夸动画。",
+    "tags": [
+      "site-template",
+      "hardware-object",
+      "furniture",
+      "dieter-rams",
+      "classic",
+      "industrial"
+    ]
+  },
+  {
+    "id": "balmuda",
+    "name": "BALMUDA",
+    "url": "https://www.balmuda.com/",
+    "region": "Japan",
+    "category": "Product & Industrial",
+    "style": "Japanese Ma",
+    "tone": "dark",
+    "layer": "site_template",
+    "subcategory": "Hardware/Object",
+    "writing_ref": false,
+    "structure": "暗场电影感首屏 + 大比例光影器物摄影 + 静谧纤细的标题排版。",
+    "subtracted": "砍掉了家电官网常见的参数轰炸表格和刺眼大红卖点贴片。",
+    "hook": "用克制的光影与慢节奏叙事，让烤面包机与台灯都散发出建筑般的仪式感。",
+    "palette": {
+      "bg": "#0E0E0E",
+      "surface": "#191919",
+      "ink": "#F2F2EE",
+      "muted": "#999994",
+      "accent": "#FFFFFF"
+    },
+    "fonts": {
+      "display": "Noto Serif JP",
+      "body": "Noto Sans JP",
+      "mono": "Inter"
+    },
+    "subtraction": "砍掉了家电官网常见的参数轰炸表格和刺眼大红卖点贴片。",
+    "whyItWorks": "用克制的光影与慢节奏叙事，让烤面包机与台灯都散发出建筑般的仪式感。",
+    "prompt": "Design a minimalist website inspired by BALMUDA (Hardware/Object, Japanese Ma, dark tone): bg #0E0E0E, surface #191919, ink #F2F2EE, muted #999994, accent #FFFFFF. Typography: Noto Serif JP (display) / Noto Sans JP (body) / Inter (mono). Layout: 暗场电影感首屏 + 大比例光影器物摄影 + 静谧纤细的标题排版。 Restraint: 砍掉了家电官网常见的参数轰炸表格和刺眼大红卖点贴片。",
+    "tags": [
+      "site-template",
+      "hardware-object",
+      "japan",
+      "appliances",
+      "dark-mode",
+      "industrial"
+    ]
+  },
+  {
+    "id": "norm-architects",
+    "name": "Norm Architects",
+    "url": "https://normcph.com/",
+    "region": "Europe",
+    "category": "Architecture & Space",
+    "style": "Japanese Ma",
+    "tone": "warm",
+    "layer": "site_template",
+    "subcategory": "Architecture/Studio",
+    "writing_ref": false,
+    "structure": "温暖陶土与石材色调背景 + 非对称大幅建筑摄影 + 细线项目索引目录。",
+    "subtracted": "删掉了密集的项目介绍段落、多余图标和强对比按钮。",
+    "hook": "完美诠释「Soft Minimalism」：极简的同时保留了木头、亚麻与自然光的温度。",
+    "palette": {
+      "bg": "#F4F1EC",
+      "surface": "#FAF8F4",
+      "ink": "#24211E",
+      "muted": "#756E66",
+      "accent": "#5C5349"
+    },
+    "fonts": {
+      "display": "Cormorant Garamond",
+      "body": "Inter",
+      "mono": "IBM Plex Mono"
+    },
+    "subtraction": "删掉了密集的项目介绍段落、多余图标和强对比按钮。",
+    "whyItWorks": "完美诠释「Soft Minimalism」：极简的同时保留了木头、亚麻与自然光的温度。",
+    "prompt": "Design a minimalist website inspired by Norm Architects (Architecture/Studio, Japanese Ma, warm tone): bg #F4F1EC, surface #FAF8F4, ink #24211E, muted #756E66, accent #5C5349. Typography: Cormorant Garamond (display) / Inter (body) / IBM Plex Mono (mono). Layout: 温暖陶土与石材色调背景 + 非对称大幅建筑摄影 + 细线项目索引目录。 Restraint: 删掉了密集的项目介绍段落、多余图标和强对比按钮。",
+    "tags": [
+      "site-template",
+      "architecture-studio",
+      "architecture",
+      "soft-minimal",
+      "warm",
+      "studio"
+    ]
+  },
+  {
+    "id": "snohetta",
+    "name": "Snøhetta",
+    "url": "https://snohetta.com/",
+    "region": "Europe",
+    "category": "Architecture & Space",
+    "style": "Swiss Grid",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Architecture/Studio",
+    "writing_ref": false,
+    "structure": "全宽建筑影像流 + 严谨瑞士网格排版 + 清晰的跨学科项目索引。",
+    "subtracted": "剔除了冗余阴影、圆角和情绪化装饰。",
+    "hook": "宏观建筑尺度与冷静排版秩序的绝佳平衡，作品本身承担全部视觉情绪。",
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F6F6F4",
+      "ink": "#111111",
+      "muted": "#666666",
+      "accent": "#111111"
+    },
+    "fonts": {
+      "display": "Helvetica Neue",
+      "body": "Inter",
+      "mono": "IBM Plex Mono"
+    },
+    "subtraction": "剔除了冗余阴影、圆角和情绪化装饰。",
+    "whyItWorks": "宏观建筑尺度与冷静排版秩序的绝佳平衡，作品本身承担全部视觉情绪。",
+    "prompt": "Design a minimalist website inspired by Snøhetta (Architecture/Studio, Swiss Grid, light tone): bg #FFFFFF, surface #F6F6F4, ink #111111, muted #666666, accent #111111. Typography: Helvetica Neue (display) / Inter (body) / IBM Plex Mono (mono). Layout: 全宽建筑影像流 + 严谨瑞士网格排版 + 清晰的跨学科项目索引。 Restraint: 剔除了冗余阴影、圆角和情绪化装饰。",
+    "tags": [
+      "site-template",
+      "architecture-studio",
+      "architecture",
+      "nordic",
+      "grid",
+      "studio"
+    ]
+  },
+  {
+    "id": "pentagram",
+    "name": "Pentagram",
+    "url": "https://pentagram.com/",
+    "region": "Global",
+    "category": "Architecture & Space",
+    "style": "Swiss Grid",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Architecture/Studio",
+    "writing_ref": false,
+    "structure": "纯白无缝网格 + 大尺寸高辨识度品牌案例墙 + 极简顶部单词导航。",
+    "subtracted": "砍掉了多余的边框线、卡片背景色块和花哨过滤面板。",
+    "hook": "全球顶级设计事务所的自信极简：只靠顶级作品截图排成阵列，气场就已经拉满。",
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F5F5F5",
+      "ink": "#0F0F0F",
+      "muted": "#666666",
+      "accent": "#E1251B"
+    },
+    "fonts": {
+      "display": "Inter",
+      "body": "Inter",
+      "mono": "IBM Plex Mono"
+    },
+    "subtraction": "砍掉了多余的边框线、卡片背景色块和花哨过滤面板。",
+    "whyItWorks": "全球顶级设计事务所的自信极简：只靠顶级作品截图排成阵列，气场就已经拉满。",
+    "prompt": "Design a minimalist website inspired by Pentagram (Architecture/Studio, Swiss Grid, light tone): bg #FFFFFF, surface #F5F5F5, ink #0F0F0F, muted #666666, accent #E1251B. Typography: Inter (display) / Inter (body) / IBM Plex Mono (mono). Layout: 纯白无缝网格 + 大尺寸高辨识度品牌案例墙 + 极简顶部单词导航。 Restraint: 砍掉了多余的边框线、卡片背景色块和花哨过滤面板。",
+    "tags": [
+      "site-template",
+      "architecture-studio",
+      "agency",
+      "branding",
+      "swiss-grid",
+      "studio"
+    ]
+  },
+  {
+    "id": "kengo-kuma",
+    "name": "Kengo Kuma",
+    "url": "https://kkaa.co.jp/en/",
+    "region": "Japan",
+    "category": "Architecture & Space",
+    "style": "Japanese Ma",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Architecture/Studio",
+    "writing_ref": false,
+    "structure": "极简留白头图 + 整齐的建筑年表与地区索引 + 大画幅自然光空间照。",
+    "subtracted": "去掉了复杂的 3D 噱头和多余视觉装饰。",
+    "hook": "像一本安静的日本建筑图录，文字退后，让木构与光线成为主角。",
+    "palette": {
+      "bg": "#F8F7F4",
+      "surface": "#FFFFFF",
+      "ink": "#1D1C1A",
+      "muted": "#6F6C66",
+      "accent": "#1D1C1A"
+    },
+    "fonts": {
+      "display": "Noto Serif JP",
+      "body": "Inter",
+      "mono": "IBM Plex Mono"
+    },
+    "subtraction": "去掉了复杂的 3D 噱头和多余视觉装饰。",
+    "whyItWorks": "像一本安静的日本建筑图录，文字退后，让木构与光线成为主角。",
+    "prompt": "Design a minimalist website inspired by Kengo Kuma (Architecture/Studio, Japanese Ma, light tone): bg #F8F7F4, surface #FFFFFF, ink #1D1C1A, muted #6F6C66, accent #1D1C1A. Typography: Noto Serif JP (display) / Inter (body) / IBM Plex Mono (mono). Layout: 极简留白头图 + 整齐的建筑年表与地区索引 + 大画幅自然光空间照。 Restraint: 去掉了复杂的 3D 噱头和多余视觉装饰。",
+    "tags": [
+      "site-template",
+      "architecture-studio",
+      "japan",
+      "architecture",
+      "wood",
+      "studio"
+    ],
+    "designMdPath": "design-md/japanese-ma.md"
+  },
+  {
+    "id": "neri-and-hu",
+    "name": "Neri&Hu",
+    "url": "https://neriandhu.com/",
+    "region": "China",
+    "category": "Architecture & Space",
+    "style": "Eastern Ink",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Architecture/Studio",
+    "writing_ref": false,
+    "structure": "建筑摄影大画幅切换 + 清晰的跨学科目录（建筑/室内/产品/研究）。",
+    "subtracted": "舍弃了喧哗的商业展示逻辑和多余按钮。",
+    "hook": "将当代东方空间哲学转译成冷静、克制、有历史厚重感的网页结构。",
+    "palette": {
+      "bg": "#F5F3EF",
+      "surface": "#FFFFFF",
+      "ink": "#1A1917",
+      "muted": "#6D6962",
+      "accent": "#7A4B3A"
+    },
+    "fonts": {
+      "display": "Noto Serif SC",
+      "body": "Inter",
+      "mono": "IBM Plex Mono"
+    },
+    "subtraction": "舍弃了喧哗的商业展示逻辑和多余按钮。",
+    "whyItWorks": "将当代东方空间哲学转译成冷静、克制、有历史厚重感的网页结构。",
+    "prompt": "Design a minimalist website inspired by Neri&Hu (Architecture/Studio, Eastern Ink, light tone): bg #F5F3EF, surface #FFFFFF, ink #1A1917, muted #6D6962, accent #7A4B3A. Typography: Noto Serif SC (display) / Inter (body) / IBM Plex Mono (mono). Layout: 建筑摄影大画幅切换 + 清晰的跨学科目录（建筑/室内/产品/研究）。 Restraint: 舍弃了喧哗的商业展示逻辑和多余按钮。",
+    "tags": [
+      "site-template",
+      "architecture-studio",
+      "china",
+      "architecture",
+      "interiors",
+      "studio"
+    ]
+  },
+  {
+    "id": "vector-architects",
+    "name": "Vector Architects",
+    "url": "https://vectorarchitects.com/",
+    "region": "China",
+    "category": "Architecture & Space",
+    "style": "Eastern Ink",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Architecture/Studio",
+    "writing_ref": false,
+    "structure": "安静水平/垂直作品索引 + 混凝土与海风质感空间大图 + 极细分隔线。",
+    "subtracted": "删掉了浮夸动效、商业宣传语和密集导航层级。",
+    "hook": "直向建筑的诗意网页版：用纯粹的空间留白和光影图，传递出极高的东方建筑审美。",
+    "palette": {
+      "bg": "#F7F6F2",
+      "surface": "#FFFFFF",
+      "ink": "#1E1D1B",
+      "muted": "#706C65",
+      "accent": "#333330"
+    },
+    "fonts": {
+      "display": "Noto Serif SC",
+      "body": "Inter",
+      "mono": "JetBrains Mono"
+    },
+    "subtraction": "删掉了浮夸动效、商业宣传语和密集导航层级。",
+    "whyItWorks": "直向建筑的诗意网页版：用纯粹的空间留白和光影图，传递出极高的东方建筑审美。",
+    "prompt": "Design a minimalist website inspired by Vector Architects (Architecture/Studio, Eastern Ink, light tone): bg #F7F6F2, surface #FFFFFF, ink #1E1D1B, muted #706C65, accent #333330. Typography: Noto Serif SC (display) / Inter (body) / JetBrains Mono (mono). Layout: 安静水平/垂直作品索引 + 混凝土与海风质感空间大图 + 极细分隔线。 Restraint: 删掉了浮夸动效、商业宣传语和密集导航层级。",
+    "tags": [
+      "site-template",
+      "architecture-studio",
+      "china",
+      "architecture",
+      "space",
+      "studio"
+    ],
+    "designMdPath": "design-md/eastern-editorial.md"
+  },
+  {
+    "id": "klim-type",
+    "name": "Klim Type Foundry",
+    "url": "https://klim.co.nz/",
+    "region": "Global",
+    "category": "Typography",
+    "style": "Editorial Print",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Type Foundry",
+    "writing_ref": false,
+    "structure": "超大字样张海报 + 细腻的字体故事长文 + 严谨的字重测试矩阵。",
+    "subtracted": "摒弃了花哨的 UI 组件装饰，让字母本身成为全部图形。",
+    "hook": "字体铸造厂网站的最高标准：排版比例与负空间控制值得所有设计站学习。",
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F6F5F2",
+      "ink": "#141414",
+      "muted": "#666666",
+      "accent": "#B33A2E"
+    },
+    "fonts": {
+      "display": "Söhne",
+      "body": "Inter",
+      "mono": "IBM Plex Mono"
+    },
+    "subtraction": "摒弃了花哨的 UI 组件装饰，让字母本身成为全部图形。",
+    "whyItWorks": "字体铸造厂网站的最高标准：排版比例与负空间控制值得所有设计站学习。",
+    "prompt": "Design a minimalist website inspired by Klim Type Foundry (Type Foundry, Editorial Print, light tone): bg #FFFFFF, surface #F6F5F2, ink #141414, muted #666666, accent #B33A2E. Typography: Söhne (display) / Inter (body) / IBM Plex Mono (mono). Layout: 超大字样张海报 + 细腻的字体故事长文 + 严谨的字重测试矩阵。 Restraint: 摒弃了花哨的 UI 组件装饰，让字母本身成为全部图形。",
+    "tags": [
+      "site-template",
+      "type-foundry",
+      "typography",
+      "foundry",
+      "specimen"
+    ]
+  },
+  {
+    "id": "dinamo",
+    "name": "Dinamo",
+    "url": "https://abcdinamo.com/",
+    "region": "Europe",
+    "category": "Typography",
+    "style": "Brutalist Minimal",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Type Foundry",
+    "writing_ref": false,
+    "structure": "高对比实验性排版网格 + 实时可交互字体试打区 + 粗粝鲜明的标签贴纸。",
+    "subtracted": "打破了传统字体目录一成不变的死板表格。",
+    "hook": "在严谨瑞士秩序里保留一丝俏皮的粗野张力，字体展示极具生命力。",
+    "palette": {
+      "bg": "#F4F4F2",
+      "surface": "#FFFFFF",
+      "ink": "#0D0D0D",
+      "muted": "#5E5E5E",
+      "accent": "#1D4ED8"
+    },
+    "fonts": {
+      "display": "ABC Whyte",
+      "body": "Inter",
+      "mono": "IBM Plex Mono"
+    },
+    "subtraction": "打破了传统字体目录一成不变的死板表格。",
+    "whyItWorks": "在严谨瑞士秩序里保留一丝俏皮的粗野张力，字体展示极具生命力。",
+    "prompt": "Design a minimalist website inspired by Dinamo (Type Foundry, Brutalist Minimal, light tone): bg #F4F4F2, surface #FFFFFF, ink #0D0D0D, muted #5E5E5E, accent #1D4ED8. Typography: ABC Whyte (display) / Inter (body) / IBM Plex Mono (mono). Layout: 高对比实验性排版网格 + 实时可交互字体试打区 + 粗粝鲜明的标签贴纸。 Restraint: 打破了传统字体目录一成不变的死板表格。",
+    "tags": [
+      "site-template",
+      "type-foundry",
+      "typography",
+      "foundry",
+      "brutalist",
+      "interactive"
+    ]
+  },
+  {
+    "id": "grilli-type",
+    "name": "Grilli Type",
+    "url": "https://www.grillitype.com/",
+    "region": "Europe",
+    "category": "Typography",
+    "style": "Swiss Grid",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Type Foundry",
+    "writing_ref": false,
+    "structure": "精密瑞士网格 + 色彩鲜明但极其克制的字体样张卡 + 清晰的试用下载动线。",
+    "subtracted": "去掉了冗余说明文字和无关背景纹理。",
+    "hook": "把瑞士设计的严谨与当代网页的轻快结合得恰到好处。",
+    "palette": {
+      "bg": "#FAFAFA",
+      "surface": "#FFFFFF",
+      "ink": "#111111",
+      "muted": "#666666",
+      "accent": "#E63946"
+    },
+    "fonts": {
+      "display": "GT America",
+      "body": "Inter",
+      "mono": "JetBrains Mono"
+    },
+    "subtraction": "去掉了冗余说明文字和无关背景纹理。",
+    "whyItWorks": "把瑞士设计的严谨与当代网页的轻快结合得恰到好处。",
+    "prompt": "Design a minimalist website inspired by Grilli Type (Type Foundry, Swiss Grid, light tone): bg #FAFAFA, surface #FFFFFF, ink #111111, muted #666666, accent #E63946. Typography: GT America (display) / Inter (body) / JetBrains Mono (mono). Layout: 精密瑞士网格 + 色彩鲜明但极其克制的字体样张卡 + 清晰的试用下载动线。 Restraint: 去掉了冗余说明文字和无关背景纹理。",
+    "tags": [
+      "site-template",
+      "type-foundry",
+      "typography",
+      "foundry",
+      "swiss-grid"
+    ]
+  },
+  {
+    "id": "pangram-pangram",
+    "name": "Pangram Pangram",
+    "url": "https://pangrampangram.com/",
+    "region": "North America",
+    "category": "Typography",
+    "style": "Swiss Grid",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Type Foundry",
+    "writing_ref": false,
+    "structure": "超大号标题瀑布流 + 一目了然的字体试用与授权入口 + 干净的高对比卡片。",
+    "subtracted": "砍掉了繁复的多层购买向导与多余弹窗。",
+    "hook": "当代潮流极简字体厂牌代表，字距极紧的大字排版冲击力极强。",
+    "palette": {
+      "bg": "#F5F5F3",
+      "surface": "#FFFFFF",
+      "ink": "#111111",
+      "muted": "#646460",
+      "accent": "#111111"
+    },
+    "fonts": {
+      "display": "Neue Montreal",
+      "body": "Inter",
+      "mono": "JetBrains Mono"
+    },
+    "subtraction": "砍掉了繁复的多层购买向导与多余弹窗。",
+    "whyItWorks": "当代潮流极简字体厂牌代表，字距极紧的大字排版冲击力极强。",
+    "prompt": "Design a minimalist website inspired by Pangram Pangram (Type Foundry, Swiss Grid, light tone): bg #F5F5F3, surface #FFFFFF, ink #111111, muted #646460, accent #111111. Typography: Neue Montreal (display) / Inter (body) / JetBrains Mono (mono). Layout: 超大号标题瀑布流 + 一目了然的字体试用与授权入口 + 干净的高对比卡片。 Restraint: 砍掉了繁复的多层购买向导与多余弹窗。",
+    "tags": [
+      "site-template",
+      "type-foundry",
+      "typography",
+      "foundry",
+      "modern"
+    ]
+  },
+  {
+    "id": "muji-global",
+    "name": "MUJI",
+    "url": "https://www.muji.com/",
+    "region": "Japan",
+    "category": "Product & Industrial",
+    "style": "Japanese Ma",
+    "tone": "light",
+    "layer": "site_template",
+    "subcategory": "Lifestyle",
+    "writing_ref": false,
+    "structure": "极简全球入口与干净的网格分区 + 中性自然原色产品图 + 极克制的臙脂红徽标。",
+    "subtracted": "删掉了情绪化促销广告语和一切喧哗色块。",
+    "hook": "全球最著名的「无印」哲学载体，用克制与空白包容万物。",
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F7F5F0",
+      "ink": "#2A2825",
+      "muted": "#767168",
+      "accent": "#7F0019"
+    },
+    "fonts": {
+      "display": "Noto Serif JP",
+      "body": "Noto Sans",
+      "mono": "Menlo"
+    },
+    "subtraction": "删掉了情绪化促销广告语和一切喧哗色块。",
+    "whyItWorks": "全球最著名的「无印」哲学载体，用克制与空白包容万物。",
+    "prompt": "Design a minimalist website inspired by MUJI (Lifestyle, Japanese Ma, light tone): bg #FFFFFF, surface #F7F5F0, ink #2A2825, muted #767168, accent #7F0019. Typography: Noto Serif JP (display) / Noto Sans (body) / Menlo (mono). Layout: 极简全球入口与干净的网格分区 + 中性自然原色产品图 + 极克制的臙脂红徽标。 Restraint: 删掉了情绪化促销广告语和一切喧哗色块。",
+    "tags": [
+      "site-template",
+      "lifestyle",
+      "japan",
+      "lifestyle",
+      "japanese-ma",
+      "retail"
+    ],
+    "designMdPath": "design-md/japanese-ma.md"
+  },
+  {
+    "id": "aesop",
+    "name": "Aesop",
+    "url": "https://www.aesop.com/",
+    "region": "Global",
+    "category": "Product & Industrial",
+    "style": "Editorial Print",
+    "tone": "warm",
+    "layer": "site_template",
+    "subcategory": "Lifestyle",
+    "writing_ref": false,
+    "structure": "标志性米黄纸感底色 + 大画幅器物与空间摄影 + 极具文学感的短句排版。",
+    "subtracted": "摒弃了美妆行业常见的闪亮高光、渐变与弹窗优惠券。",
+    "hook": "用极高的文字审美与温暖亚麻底色，把日化电商做成了安静的独立药房画册。",
+    "palette": {
+      "bg": "#F6F5E8",
+      "surface": "#FFFEF2",
+      "ink": "#333333",
+      "muted": "#6D6C64",
+      "accent": "#252525"
+    },
+    "fonts": {
+      "display": "Suisse Int'l",
+      "body": "Inter",
+      "mono": "IBM Plex Mono"
+    },
+    "subtraction": "摒弃了美妆行业常见的闪亮高光、渐变与弹窗优惠券。",
+    "whyItWorks": "用极高的文字审美与温暖亚麻底色，把日化电商做成了安静的独立药房画册。",
+    "prompt": "Design a minimalist website inspired by Aesop (Lifestyle, Editorial Print, warm tone): bg #F6F5E8, surface #FFFEF2, ink #333333, muted #6D6C64, accent #252525. Typography: Suisse Int'l (display) / Inter (body) / IBM Plex Mono (mono). Layout: 标志性米黄纸感底色 + 大画幅器物与空间摄影 + 极具文学感的短句排版。 Restraint: 摒弃了美妆行业常见的闪亮高光、渐变与弹窗优惠券。",
+    "tags": [
+      "site-template",
+      "lifestyle",
+      "skincare",
+      "editorial",
+      "warm",
+      "lifestyle"
+    ]
+  },
+  {
+    "id": "kinto",
+    "name": "KINTO",
+    "url": "https://kinto.co.jp/",
+    "region": "Japan",
+    "category": "Product & Industrial",
+    "style": "Japanese Ma",
+    "tone": "warm",
+    "layer": "site_template",
+    "subcategory": "Lifestyle",
+    "writing_ref": false,
+    "structure": "自然光器物生活场景大图 + 温和舒展的产品网格 + 极细分隔线。",
+    "subtracted": "去掉了急促的购买提示与高饱和促销标签。",
+    "hook": "将器物的触感与清晨咖啡的静谧时间融进网页留白里，温暖又克制。",
+    "palette": {
+      "bg": "#F7F4EF",
+      "surface": "#FFFFFF",
+      "ink": "#2C2926",
+      "muted": "#7B746C",
+      "accent": "#4A433B"
+    },
+    "fonts": {
+      "display": "Noto Serif JP",
+      "body": "Inter",
+      "mono": "SFMono-Regular"
+    },
+    "subtraction": "去掉了急促的购买提示与高饱和促销标签。",
+    "whyItWorks": "将器物的触感与清晨咖啡的静谧时间融进网页留白里，温暖又克制。",
+    "prompt": "Design a minimalist website inspired by KINTO (Lifestyle, Japanese Ma, warm tone): bg #F7F4EF, surface #FFFFFF, ink #2C2926, muted #7B746C, accent #4A433B. Typography: Noto Serif JP (display) / Inter (body) / SFMono-Regular (mono). Layout: 自然光器物生活场景大图 + 温和舒展的产品网格 + 极细分隔线。 Restraint: 去掉了急促的购买提示与高饱和促销标签。",
+    "tags": [
+      "site-template",
+      "lifestyle",
+      "japan",
+      "tableware",
+      "warm",
+      "lifestyle"
+    ],
+    "designMdPath": "design-md/japanese-ma.md"
+  },
+  {
+    "id": "frama",
+    "name": "FRAMA",
+    "url": "https://framacph.com/",
+    "region": "Europe",
+    "category": "Architecture & Space",
+    "style": "Japanese Ma",
+    "tone": "warm",
+    "layer": "site_template",
+    "subcategory": "Lifestyle",
+    "writing_ref": false,
+    "structure": "低饱和建筑材料色板 + 雕塑感家具与香氛特写 + 极细全宽网格分割。",
+    "subtracted": "删掉了多余圆角、阴影和商业化修饰语言。",
+    "hook": "哥本哈根跨学科生活品牌的冷暖平衡：像站在一个充满自然光的老药房展厅。",
+    "palette": {
+      "bg": "#F2EEE8",
+      "surface": "#FAF8F4",
+      "ink": "#211E1B",
+      "muted": "#736B62",
+      "accent": "#3E3832"
+    },
+    "fonts": {
+      "display": "Inter",
+      "body": "Inter",
+      "mono": "IBM Plex Mono"
+    },
+    "subtraction": "删掉了多余圆角、阴影和商业化修饰语言。",
+    "whyItWorks": "哥本哈根跨学科生活品牌的冷暖平衡：像站在一个充满自然光的老药房展厅。",
+    "prompt": "Design a minimalist website inspired by FRAMA (Lifestyle, Japanese Ma, warm tone): bg #F2EEE8, surface #FAF8F4, ink #211E1B, muted #736B62, accent #3E3832. Typography: Inter (display) / Inter (body) / IBM Plex Mono (mono). Layout: 低饱和建筑材料色板 + 雕塑感家具与香氛特写 + 极细全宽网格分割。 Restraint: 删掉了多余圆角、阴影和商业化修饰语言。",
+    "tags": [
+      "site-template",
+      "lifestyle",
+      "nordic",
+      "interior",
+      "warm",
+      "lifestyle"
+    ]
+  },
+  {
+    "id": "songmont",
+    "name": "Songmont",
+    "url": "https://songmontofficial.com/",
+    "region": "China",
+    "category": "Product & Industrial",
+    "style": "Eastern Ink",
+    "tone": "warm",
+    "layer": "site_template",
+    "subcategory": "Lifestyle",
+    "writing_ref": false,
+    "structure": "东方大地色系画册首屏 + 皮具器物细腻特写 + 舒展的杂志式故事区块。",
+    "subtracted": "避开了传统女包电商常见的浮夸闪购banner与杂乱配色。",
+    "hook": "当代中国生活方式品牌出海标杆：松弛、温润，带着克制的东方器物气韵。",
+    "palette": {
+      "bg": "#F5F1EA",
+      "surface": "#FAF8F3",
+      "ink": "#23201C",
+      "muted": "#746D63",
+      "accent": "#6E473B"
+    },
+    "fonts": {
+      "display": "Noto Serif SC",
+      "body": "Inter",
+      "mono": "SFMono-Regular"
+    },
+    "subtraction": "避开了传统女包电商常见的浮夸闪购banner与杂乱配色。",
+    "whyItWorks": "当代中国生活方式品牌出海标杆：松弛、温润，带着克制的东方器物气韵。",
+    "prompt": "Design a minimalist website inspired by Songmont (Lifestyle, Eastern Ink, warm tone): bg #F5F1EA, surface #FAF8F3, ink #23201C, muted #746D63, accent #6E473B. Typography: Noto Serif SC (display) / Inter (body) / SFMono-Regular (mono). Layout: 东方大地色系画册首屏 + 皮具器物细腻特写 + 舒展的杂志式故事区块。 Restraint: 避开了传统女包电商常见的浮夸闪购banner与杂乱配色。",
+    "tags": [
+      "site-template",
+      "lifestyle",
+      "china",
+      "bags",
+      "warm",
+      "lifestyle",
+      "eastern"
+    ]
   }
 ]
