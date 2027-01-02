@@ -26,9 +26,10 @@
     toneSwitch: document.getElementById("toneSwitch"),
     scopeSwitch: document.getElementById("scopeSwitch"),
     scopeCountAll: document.getElementById("scopeCountAll"),
-    scopeCountReal: document.getElementById("scopeCountReal"),
-    scopeCountPattern: document.getElementById("scopeCountPattern"),
-    scopeCountTools: document.getElementById("scopeCountTools"),
+    scopeCountSiteTemplate: document.getElementById("scopeCountSiteTemplate"),
+    scopeCountWritingRef: document.getElementById("scopeCountWritingRef"),
+    scopeCountSourceLibrary: document.getElementById("scopeCountSourceLibrary"),
+    scopeCountSpecTool: document.getElementById("scopeCountSpecTool"),
     styleChips: document.getElementById("styleChips"),
     categoryChips: document.getElementById("categoryChips"),
     regionSelect: document.getElementById("regionSelect"),
@@ -43,6 +44,7 @@
     modalNext: document.getElementById("modalNext"),
     modalIndex: document.getElementById("modalIndex"),
     modalMeta: document.getElementById("modalMeta"),
+    modalLayerBadge: document.getElementById("modalLayerBadge"),
     modalLiveBadge: document.getElementById("modalLiveBadge"),
     modalDesignBadge: document.getElementById("modalDesignBadge"),
     modalTitle: document.getElementById("modalTitle"),
@@ -171,30 +173,19 @@
     return { id: "swiss-grid", label: "Swiss Grid Poster" };
   }
 
-  /* Top-level collection filter: all / real / pattern / tools */
+  const LAYER_LABELS = {
+    site_template: "Layer 1 · 实站范例",
+    source_library: "Layer 2 · 审美信源",
+    spec_tool: "规范与工具",
+  };
+
+  /* Top-level collection filter: all / site_template / writing_ref / source_library / spec_tool */
   function matchesScope(work, scope) {
     if (scope === "all") return true;
-    const archId = getArchetype(work).id;
-    const tags = work.tags || [];
-
-    if (scope === "real") {
-      return Boolean(work.preview_image);
-    }
-    if (scope === "pattern") {
-      return (
-        archId === "eastern-color" ||
-        archId === "eastern-pattern" ||
-        tags.some((t) => ["pattern", "color", "palette", "symbols"].includes(t))
-      );
-    }
-    if (scope === "tools") {
-      return (
-        ["CSS Base", "Design System", "Typography"].includes(work.category) ||
-        tags.some((t) =>
-          ["design-md", "classless", "css", "tokens", "tools", "open-source", "skill", "json-schema", "awesome-list", "theme"].includes(t)
-        )
-      );
-    }
+    if (scope === "site_template") return work.layer === "site_template";
+    if (scope === "writing_ref") return Boolean(work.writing_ref);
+    if (scope === "source_library") return work.layer === "source_library";
+    if (scope === "spec_tool") return work.layer === "spec_tool";
     return true;
   }
 
@@ -624,6 +615,11 @@
         work.category,
         work.style,
         work.tone,
+        work.layer || "",
+        work.subcategory || "",
+        work.structure || "",
+        work.subtracted || "",
+        work.hook || "",
         work.subtraction,
         work.whyItWorks,
         work.fonts.display,
@@ -671,9 +667,10 @@
 
   function updateScopeCounts() {
     els.scopeCountAll.textContent = String(works.length);
-    els.scopeCountReal.textContent = String(works.filter((w) => matchesScope(w, "real")).length);
-    els.scopeCountPattern.textContent = String(works.filter((w) => matchesScope(w, "pattern")).length);
-    els.scopeCountTools.textContent = String(works.filter((w) => matchesScope(w, "tools")).length);
+    els.scopeCountSiteTemplate.textContent = String(works.filter((w) => matchesScope(w, "site_template")).length);
+    els.scopeCountWritingRef.textContent = String(works.filter((w) => matchesScope(w, "writing_ref")).length);
+    els.scopeCountSourceLibrary.textContent = String(works.filter((w) => matchesScope(w, "source_library")).length);
+    els.scopeCountSpecTool.textContent = String(works.filter((w) => matchesScope(w, "spec_tool")).length);
   }
 
   function renderGrid() {
@@ -698,6 +695,9 @@
       const liveBadge = hasRealImg
         ? `<span class="card-live-badge">实站</span>`
         : "";
+      const writingBadge = work.writing_ref
+        ? `<span class="card-writing-badge">写作</span>`
+        : "";
       const designBadge = work.designMdPath
         ? `<span class="card-design-dot">DESIGN.md</span>`
         : "";
@@ -715,6 +715,7 @@
           </div>
           <div class="card-badges-left">
             ${liveBadge}
+            ${writingBadge}
             ${designBadge}
           </div>
           <span class="card-hover-pill">查看 &amp; 复制 Prompt ↗</span>
@@ -803,16 +804,20 @@
     const f = work.fonts;
 
     els.modalIndex.textContent = `#${formatIndex(origIdx >= 0 ? origIdx : filteredIdx)}`;
-    els.modalMeta.textContent = `${work.region} · ${work.category} · ${work.style} · ${work.tone}`;
+    const metaParts = [work.region, work.subcategory || work.category, work.style, work.tone].filter(Boolean);
+    els.modalMeta.textContent = metaParts.join(" · ");
     els.modalTitle.textContent = work.name;
     els.modalExternalLink.href = work.url;
     els.modalSourceFooterLink.href = work.url;
+    const layerLabel = LAYER_LABELS[work.layer] || "";
+    els.modalLayerBadge.textContent = layerLabel;
+    els.modalLayerBadge.hidden = !layerLabel;
     els.modalLiveBadge.hidden = !work.preview_image;
     els.modalDesignBadge.hidden = !work.designMdPath;
 
-    els.modalSkeleton.textContent = buildSkeletonSummary(work);
-    els.modalWhy.textContent = work.whyItWorks;
-    els.modalSubtraction.textContent = work.subtraction;
+    els.modalSkeleton.textContent = work.structure || buildSkeletonSummary(work);
+    els.modalWhy.textContent = work.hook || work.whyItWorks;
+    els.modalSubtraction.textContent = work.subtracted || work.subtraction;
     els.modalTags.innerHTML = (work.tags || [])
       .map((t) => `<span class="tag-pill">#${escapeHtml(t)}</span>`)
       .join("");

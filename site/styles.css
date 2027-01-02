@@ -1944,3 +1944,29 @@ html[data-theme="dark"] .badge-live {
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+.card-writing-badge {
+  padding: 3px 7px;
+  border-radius: 5px;
+  background: rgba(255, 253, 248, 0.88);
+  color: #1A1917;
+  border: 1px solid rgba(26, 25, 23, 0.14);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.badge-layer {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 8px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}

@@ -15,7 +15,7 @@
           <span class="brand-dot" aria-hidden="true"></span>
           <span class="brand-title">Awesome Minimalism</span>
         </a>
-        <span class="brand-count" id="liveCount" aria-live="polite">45 Works</span>
+        <span class="brand-count" id="liveCount" aria-live="polite">95 Works</span>
       </div>
 
       <div class="topbar-center">
@@ -23,6 +23,7 @@
           <button type="button" class="seg-btn active" data-tone="All" role="tab" aria-selected="true">All</button>
           <button type="button" class="seg-btn" data-tone="light" role="tab" aria-selected="false">Light</button>
           <button type="button" class="seg-btn" data-tone="dark" role="tab" aria-selected="false">Dark</button>
+          <button type="button" class="seg-btn" data-tone="warm" role="tab" aria-selected="false">Warm</button>
         </div>
 
         <label class="search-wrap" aria-label="Search works">
@@ -62,22 +63,25 @@
         <h1>先看见气场，再拿走提示词。</h1>
       </div>
       <p class="hero-sub">
-        45 个全球与东方极简标杆，实站截图与实时构图骨架同屏展示——点击任意作品，查看「网站解构」并一键复制 Code / Design Prompt 与 CSS Token。
+        两层极简架构：50 个 Layer 1 实站范例（网站骨架）+ 27 个 Layer 2 审美信源（色场 / 纹样 / 古籍）+ 18 个规范与工具——点击任意作品查看「网站解构」并一键复制 Code / Design Prompt 与 CSS Token。
       </p>
     </section>
 
     <section class="scope-bar" id="scopeSwitch" role="tablist" aria-label="Top-level gallery collections">
       <button type="button" class="scope-btn active" data-scope="all" role="tab" aria-selected="true">
-        全部 <span class="scope-count" id="scopeCountAll">45</span>
+        全部 <span class="scope-count" id="scopeCountAll">95</span>
       </button>
-      <button type="button" class="scope-btn" data-scope="real" role="tab" aria-selected="false">
-        实站案例 <span class="scope-count" id="scopeCountReal">0</span>
+      <button type="button" class="scope-btn" data-scope="site_template" role="tab" aria-selected="false">
+        实站范例 (骨架) <span class="scope-count" id="scopeCountSiteTemplate">0</span>
       </button>
-      <button type="button" class="scope-btn" data-scope="pattern" role="tab" aria-selected="false">
-        纹路与色场 <span class="scope-count" id="scopeCountPattern">0</span>
+      <button type="button" class="scope-btn" data-scope="writing_ref" role="tab" aria-selected="false">
+        适合写作站 <span class="scope-count" id="scopeCountWritingRef">0</span>
       </button>
-      <button type="button" class="scope-btn" data-scope="tools" role="tab" aria-selected="false">
-        规范与工具 <span class="scope-count" id="scopeCountTools">0</span>
+      <button type="button" class="scope-btn" data-scope="source_library" role="tab" aria-selected="false">
+        审美信源 (素材) <span class="scope-count" id="scopeCountSourceLibrary">0</span>
+      </button>
+      <button type="button" class="scope-btn" data-scope="spec_tool" role="tab" aria-selected="false">
+        规范与工具 <span class="scope-count" id="scopeCountSpecTool">0</span>
       </button>
     </section>
 
@@ -105,7 +109,7 @@
 
     <div id="emptyState" class="empty-state" hidden>
       <p>没有找到匹配的作品。</p>
-      <button id="emptyResetBtn" class="btn btn-outline" type="button">恢复全部 45 个作品</button>
+      <button id="emptyResetBtn" class="btn btn-outline" type="button">恢复全部作品</button>
     </div>
   </main>
 
@@ -127,6 +131,7 @@
           <div class="modal-meta-row">
             <span class="modal-index" id="modalIndex">#01</span>
             <span class="modal-meta" id="modalMeta"></span>
+            <span class="badge-layer" id="modalLayerBadge" hidden></span>
             <span class="badge-live" id="modalLiveBadge" hidden>实站</span>
             <span class="badge-accent" id="modalDesignBadge" hidden>DESIGN.md</span>
           </div>
@@ -173,7 +178,7 @@
                 <p id="modalSkeleton"></p>
               </div>
               <div class="insight-item">
-                <span class="insight-kicker">第一眼亮点</span>
+                <span class="insight-kicker">最值得学的点</span>
                 <p id="modalWhy"></p>
               </div>
               <div class="insight-item">

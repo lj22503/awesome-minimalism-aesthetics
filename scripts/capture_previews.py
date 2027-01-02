@@ -16,6 +16,12 @@ MAX_BYTES = 120 * 1024
 
 SKIP_HOSTS = ("github.com", "gist.github.com", "gitlab.com", "npmjs.com")
 
+LAYER_PRIORITY = {
+    "site_template": 0,
+    "source_library": 1,
+    "spec_tool": 2,
+}
+
 
 def load_works(path: Path):
     data = json.loads(path.read_text(encoding="utf-8"))
@@ -25,6 +31,14 @@ def load_works(path: Path):
         if isinstance(data.get(key), list):
             return data, data[key], key
     raise ValueError("Unsupported works.json structure")
+
+
+def prioritize_items(items: list[dict]) -> list[dict]:
+    """Capture Layer 1 (site_template) entries first, preserving relative order."""
+    return sorted(
+        items,
+        key=lambda item: LAYER_PRIORITY.get(str(item.get("layer", "")), 9),
+    )
 
 
 def slugify(text: str) -> str:
@@ -63,6 +77,7 @@ def main():
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     root_data, items, _ = load_works(WORKS_PATH)
+    ordered_items = prioritize_items(items)
 
     captured, skipped, failed = 0, 0, 0
     processed = 0
@@ -80,7 +95,7 @@ def main():
         )
         page = context.new_page()
 
-        for item in items:
+        for item in ordered_items:
             if args.limit and processed >= args.limit:
                 break
             url = item.get("url") or item.get("link") or ""
@@ -97,7 +112,8 @@ def main():
                 continue
 
             processed += 1
-            print(f"[capture] {item_id} -> {url}")
+            layer_tag = item.get("layer") or "legacy"
+            print(f"[capture:{layer_tag}] {item_id} -> {url}")
             try:
                 try:
                     page.goto(url, wait_until="networkidle", timeout=18000)
