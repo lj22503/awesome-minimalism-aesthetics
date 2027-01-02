@@ -1970,3 +1970,28 @@ html[data-theme="dark"] .badge-live {
   font-weight: 600;
   letter-spacing: 0.02em;
 }
+
+.slot-chain {
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+gap: 5px;
+}
+
+.slot-pill {
+padding: 2px 8px;
+border-radius: var(--radius-pill);
+border: 1px solid var(--border-strong);
+background: var(--surface);
+color: var(--ink);
+font-family: var(--font-mono);
+font-size: 0.62rem;
+font-weight: 600;
+}
+
+.slot-arrow {
+color: var(--muted);
+font-family: var(--font-mono);
+font-size: 0.62rem;
+}
+
