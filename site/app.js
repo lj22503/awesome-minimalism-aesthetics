@@ -2,6 +2,7 @@
   const state = {
     query: "",
     scope: "all",
+    sceneGroup: "All",
     category: "All",
     style: "All",
     region: "All",
@@ -30,6 +31,7 @@
     scopeCountWritingRef: document.getElementById("scopeCountWritingRef"),
     scopeCountSourceLibrary: document.getElementById("scopeCountSourceLibrary"),
     scopeCountSpecTool: document.getElementById("scopeCountSpecTool"),
+    sceneGroupChips: document.getElementById("sceneGroupChips"),
     styleChips: document.getElementById("styleChips"),
     categoryChips: document.getElementById("categoryChips"),
     regionSelect: document.getElementById("regionSelect"),
@@ -55,6 +57,8 @@
     modalSkeleton: document.getElementById("modalSkeleton"),
     modalWhy: document.getElementById("modalWhy"),
     modalSubtraction: document.getElementById("modalSubtraction"),
+    modalSlotsWrap: document.getElementById("modalSlotsWrap"),
+    modalSlotsChain: document.getElementById("modalSlotsChain"),
     modalTags: document.getElementById("modalTags"),
     modalSwatches: document.getElementById("modalSwatches"),
     modalTypeSpecimen: document.getElementById("modalTypeSpecimen"),
@@ -604,6 +608,7 @@
   function matches(work) {
     if (!matchesScope(work, state.scope)) return false;
     if (state.tone !== "All" && work.tone !== state.tone && work.tone !== "both") return false;
+    if (state.sceneGroup !== "All" && work.sceneGroup !== state.sceneGroup) return false;
     if (state.category !== "All" && work.category !== state.category) return false;
     if (state.style !== "All" && work.style !== state.style) return false;
     if (state.region !== "All" && work.region !== state.region) return false;
@@ -617,6 +622,8 @@
         work.tone,
         work.layer || "",
         work.subcategory || "",
+        work.sceneGroup || "",
+        ...(work.sceneTags || []),
         work.structure || "",
         work.subtracted || "",
         work.hook || "",
@@ -631,6 +638,27 @@
       if (!hay.includes(state.query)) return false;
     }
     return true;
+  }
+
+  function renderSceneGroupChips(options) {
+    if (!els.sceneGroupChips) return;
+    els.sceneGroupChips.innerHTML = "";
+    options.forEach((val) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = `chip${state.sceneGroup === val ? " active" : ""}`;
+      const count = val === "All"
+        ? works.filter((w) => w.sceneGroup).length
+        : works.filter((w) => w.sceneGroup === val).length;
+      const label = val === "All" ? "全部场景" : val;
+      btn.textContent = `${label} (${count})`;
+      btn.addEventListener("click", () => {
+        state.sceneGroup = val;
+        renderSceneGroupChips(options);
+        renderGrid();
+      });
+      els.sceneGroupChips.appendChild(btn);
+    });
   }
 
   function renderChipGroup(container, key, options) {
@@ -818,6 +846,28 @@
     els.modalSkeleton.textContent = work.structure || buildSkeletonSummary(work);
     els.modalWhy.textContent = work.hook || work.whyItWorks;
     els.modalSubtraction.textContent = work.subtracted || work.subtraction;
+    if (Array.isArray(work.slots) && work.slots.length > 0) {
+      const slotLabels = {
+        hero: "Hero",
+        bio: "Bio",
+        proof: "Proof",
+        essays: "Essays",
+        timeline: "Timeline",
+        projects: "Projects",
+        contact: "Contact",
+      };
+      els.modalSlotsChain.innerHTML = work.slots
+        .map((s) => {
+          const title = `${s.variant} · ${s.density} · ${s.dataKeys.join("/")}`;
+          return `<span class="slot-pill" title="${escapeHtml(title)}">${escapeHtml(slotLabels[s.id] || s.id)}</span>`;
+        })
+        .join(`<span class="slot-arrow" aria-hidden="true">→</span>`);
+      els.modalSlotsWrap.hidden = false;
+    } else {
+      els.modalSlotsChain.innerHTML = "";
+      els.modalSlotsWrap.hidden = true;
+    }
+
     els.modalTags.innerHTML = (work.tags || [])
       .map((t) => `<span class="tag-pill">#${escapeHtml(t)}</span>`)
       .join("");
@@ -895,7 +945,8 @@
     openModal(filteredWorks[nextIdx], nextIdx);
   }
 
-  function resetAllFilters(categories, styles) {
+  function resetAllFilters(categories, styles, sceneGroups) {
+    state.sceneGroup = "All";
     state.query = "";
     state.scope = "all";
     state.category = "All";
@@ -906,6 +957,7 @@
     els.regionSelect.value = "All";
     syncScopeButtons();
     syncToneButtons();
+    if (sceneGroups) renderSceneGroupChips(sceneGroups);
     renderChipGroup(els.styleChips, "style", styles);
     renderChipGroup(els.categoryChips, "category", categories);
     renderGrid();
@@ -947,6 +999,8 @@
     const styles = uniqueValues("style");
     const categories = uniqueValues("category");
     const regions = uniqueValues("region");
+    const sceneGroupOrder = ["All", "写作与阅读", "个人 IP 与作品集", "产品与工具", "建筑与品牌器物"];
+    renderSceneGroupChips(sceneGroupOrder);
 
     renderChipGroup(els.styleChips, "style", styles);
     renderChipGroup(els.categoryChips, "category", categories);
@@ -980,8 +1034,8 @@
       renderGrid();
     });
 
-    els.resetFilters.addEventListener("click", () => resetAllFilters(categories, styles));
-    els.emptyResetBtn.addEventListener("click", () => resetAllFilters(categories, styles));
+    els.resetFilters.addEventListener("click", () => resetAllFilters(categories, styles, sceneGroupOrder));
+    els.emptyResetBtn.addEventListener("click", () => resetAllFilters(categories, styles, sceneGroupOrder));
 
     // Modal controls
     els.modalClose.addEventListener("click", closeModal);
