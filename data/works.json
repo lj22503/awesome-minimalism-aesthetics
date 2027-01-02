@@ -1443,7 +1443,8 @@
       "press",
       "writing"
     ],
-    "designMdPath": "design-md/swiss-grid.md"
+    "designMdPath": "design-md/swiss-grid.md",
+    "sceneGroup": "写作与阅读"
   },
   {
     "id": "fitzcarraldo-editions",
@@ -1481,7 +1482,8 @@
       "editorial",
       "blue",
       "writing"
-    ]
+    ],
+    "sceneGroup": "写作与阅读"
   },
   {
     "id": "hobonichi-techo",
@@ -1521,7 +1523,8 @@
       "warm",
       "writing"
     ],
-    "designMdPath": "design-md/japanese-ma.md"
+    "designMdPath": "design-md/japanese-ma.md",
+    "sceneGroup": "写作与阅读"
   },
   {
     "id": "works-in-progress",
@@ -1560,7 +1563,8 @@
       "longform",
       "warm",
       "writing"
-    ]
+    ],
+    "sceneGroup": "写作与阅读"
   },
   {
     "id": "kinfolk",
@@ -1600,7 +1604,8 @@
       "warm",
       "writing"
     ],
-    "designMdPath": "design-md/japanese-ma.md"
+    "designMdPath": "design-md/japanese-ma.md",
+    "sceneGroup": "写作与阅读"
   },
   {
     "id": "cereal",
@@ -1639,7 +1644,8 @@
       "editorial",
       "warm",
       "writing"
-    ]
+    ],
+    "sceneGroup": "写作与阅读"
   },
   {
     "id": "aeon",
@@ -1677,7 +1683,8 @@
       "essays",
       "philosophy",
       "writing"
-    ]
+    ],
+    "sceneGroup": "写作与阅读"
   },
   {
     "id": "noema-magazine",
@@ -1715,7 +1722,8 @@
       "ideas",
       "editorial",
       "writing"
-    ]
+    ],
+    "sceneGroup": "写作与阅读"
   },
   {
     "id": "the-type",
@@ -1754,7 +1762,8 @@
       "podcast",
       "writing"
     ],
-    "designMdPath": "design-md/eastern-editorial.md"
+    "designMdPath": "design-md/eastern-editorial.md",
+    "sceneGroup": "写作与阅读"
   },
   {
     "id": "craig-mod",
@@ -1793,6 +1802,61 @@
       "newsletter",
       "warm",
       "writing"
+    ],
+    "sceneGroup": "写作与阅读",
+    "sceneTags": [
+      "个人 IP"
+    ],
+    "slots": [
+      {
+        "id": "hero",
+        "variant": "letter-masthead",
+        "density": "sparse",
+        "required": true,
+        "dataKeys": [
+          "name",
+          "soul"
+        ]
+      },
+      {
+        "id": "bio",
+        "variant": "author-colophon",
+        "density": "balanced",
+        "required": true,
+        "dataKeys": [
+          "soul",
+          "timeline"
+        ]
+      },
+      {
+        "id": "essays",
+        "variant": "serialized-dispatches",
+        "density": "balanced",
+        "required": true,
+        "dataKeys": [
+          "framework",
+          "resources"
+        ]
+      },
+      {
+        "id": "projects",
+        "variant": "books-shelf",
+        "density": "balanced",
+        "required": false,
+        "dataKeys": [
+          "work"
+        ]
+      },
+      {
+        "id": "contact",
+        "variant": "membership-cta",
+        "density": "sparse",
+        "required": true,
+        "dataKeys": [
+          "contact",
+          "form"
+        ]
+      }
     ]
   },
   {
@@ -1832,7 +1896,50 @@
       "html-first",
       "writing"
     ],
-    "designMdPath": "design-md/dead-simple-web.md"
+    "designMdPath": "design-md/dead-simple-web.md",
+    "sceneGroup": "写作与阅读",
+    "sceneTags": [
+      "个人 IP"
+    ],
+    "slots": [
+      {
+        "id": "hero",
+        "variant": "bare-index-title",
+        "density": "compact",
+        "required": true,
+        "dataKeys": [
+          "name"
+        ]
+      },
+      {
+        "id": "bio",
+        "variant": "sidebar-note",
+        "density": "sparse",
+        "required": false,
+        "dataKeys": [
+          "soul"
+        ]
+      },
+      {
+        "id": "essays",
+        "variant": "dense-single-col",
+        "density": "compact",
+        "required": true,
+        "dataKeys": [
+          "framework",
+          "resources"
+        ]
+      },
+      {
+        "id": "contact",
+        "variant": "text-link",
+        "density": "sparse",
+        "required": false,
+        "dataKeys": [
+          "contact"
+        ]
+      }
+    ]
   },
   {
     "id": "derek-sivers",
@@ -1871,7 +1978,61 @@
       "simple",
       "writing"
     ],
-    "designMdPath": "design-md/dead-simple-web.md"
+    "designMdPath": "design-md/dead-simple-web.md",
+    "sceneGroup": "写作与阅读",
+    "sceneTags": [
+      "个人 IP"
+    ],
+    "slots": [
+      {
+        "id": "hero",
+        "variant": "plain-intro-block",
+        "density": "sparse",
+        "required": true,
+        "dataKeys": [
+          "name",
+          "soul"
+        ]
+      },
+      {
+        "id": "bio",
+        "variant": "now-page-summary",
+        "density": "balanced",
+        "required": true,
+        "dataKeys": [
+          "soul",
+          "timeline"
+        ]
+      },
+      {
+        "id": "essays",
+        "variant": "article-ledger",
+        "density": "compact",
+        "required": true,
+        "dataKeys": [
+          "framework",
+          "resources"
+        ]
+      },
+      {
+        "id": "projects",
+        "variant": "books-and-notes",
+        "density": "compact",
+        "required": false,
+        "dataKeys": [
+          "work"
+        ]
+      },
+      {
+        "id": "contact",
+        "variant": "direct-email-note",
+        "density": "sparse",
+        "required": true,
+        "dataKeys": [
+          "contact"
+        ]
+      }
+    ]
   },
   {
     "id": "gwern",
@@ -1909,6 +2070,60 @@
       "sidenotes",
       "longform",
       "writing"
+    ],
+    "sceneGroup": "写作与阅读",
+    "sceneTags": [
+      "个人 IP"
+    ],
+    "slots": [
+      {
+        "id": "hero",
+        "variant": "scholarly-masthead",
+        "density": "balanced",
+        "required": true,
+        "dataKeys": [
+          "name",
+          "soul"
+        ]
+      },
+      {
+        "id": "bio",
+        "variant": "epistemic-abstract",
+        "density": "compact",
+        "required": true,
+        "dataKeys": [
+          "soul",
+          "skills"
+        ]
+      },
+      {
+        "id": "essays",
+        "variant": "categorized-wiki-index",
+        "density": "compact",
+        "required": true,
+        "dataKeys": [
+          "framework",
+          "resources"
+        ]
+      },
+      {
+        "id": "timeline",
+        "variant": "changelog-feed",
+        "density": "compact",
+        "required": false,
+        "dataKeys": [
+          "timeline"
+        ]
+      },
+      {
+        "id": "contact",
+        "variant": "colophon-links",
+        "density": "sparse",
+        "required": false,
+        "dataKeys": [
+          "contact"
+        ]
+      }
     ]
   },
   {
@@ -1948,6 +2163,60 @@
       "notes",
       "warm",
       "writing"
+    ],
+    "sceneGroup": "写作与阅读",
+    "sceneTags": [
+      "个人 IP"
+    ],
+    "slots": [
+      {
+        "id": "hero",
+        "variant": "single-column-name",
+        "density": "sparse",
+        "required": true,
+        "dataKeys": [
+          "name",
+          "soul"
+        ]
+      },
+      {
+        "id": "bio",
+        "variant": "one-line-manifesto",
+        "density": "sparse",
+        "required": true,
+        "dataKeys": [
+          "soul"
+        ]
+      },
+      {
+        "id": "essays",
+        "variant": "evergreen-index",
+        "density": "compact",
+        "required": true,
+        "dataKeys": [
+          "framework",
+          "resources"
+        ]
+      },
+      {
+        "id": "projects",
+        "variant": "plain-link-list",
+        "density": "compact",
+        "required": false,
+        "dataKeys": [
+          "work",
+          "skills"
+        ]
+      },
+      {
+        "id": "contact",
+        "variant": "minimal-email",
+        "density": "sparse",
+        "required": false,
+        "dataKeys": [
+          "contact"
+        ]
+      }
     ]
   },
   {
@@ -1987,6 +2256,51 @@
       "books",
       "warm",
       "writing"
+    ],
+    "sceneGroup": "写作与阅读",
+    "sceneTags": [
+      "个人 IP"
+    ],
+    "slots": [
+      {
+        "id": "hero",
+        "variant": "studio-notebook-head",
+        "density": "balanced",
+        "required": true,
+        "dataKeys": [
+          "name",
+          "soul"
+        ]
+      },
+      {
+        "id": "essays",
+        "variant": "illustrated-dispatches",
+        "density": "balanced",
+        "required": true,
+        "dataKeys": [
+          "framework",
+          "resources"
+        ]
+      },
+      {
+        "id": "projects",
+        "variant": "fiction-and-experiments",
+        "density": "balanced",
+        "required": false,
+        "dataKeys": [
+          "work"
+        ]
+      },
+      {
+        "id": "contact",
+        "variant": "newsletter-note",
+        "density": "sparse",
+        "required": true,
+        "dataKeys": [
+          "contact",
+          "form"
+        ]
+      }
     ]
   },
   {
@@ -2025,7 +2339,8 @@
       "markdown",
       "notes",
       "product"
-    ]
+    ],
+    "sceneGroup": "写作与阅读"
   },
   {
     "id": "ia-writer",
@@ -2064,7 +2379,8 @@
       "swiss-grid",
       "writing"
     ],
-    "designMdPath": "design-md/swiss-grid.md"
+    "designMdPath": "design-md/swiss-grid.md",
+    "sceneGroup": "写作与阅读"
   },
   {
     "id": "paco-coursey",
@@ -2102,6 +2418,48 @@
       "dark-mode",
       "minimal",
       "writing"
+    ],
+    "sceneGroup": "个人 IP 与作品集",
+    "slots": [
+      {
+        "id": "hero",
+        "variant": "whisper-intro",
+        "density": "sparse",
+        "required": true,
+        "dataKeys": [
+          "name",
+          "soul"
+        ]
+      },
+      {
+        "id": "projects",
+        "variant": "three-col-list",
+        "density": "compact",
+        "required": true,
+        "dataKeys": [
+          "work",
+          "skills"
+        ]
+      },
+      {
+        "id": "essays",
+        "variant": "minimal-writing-list",
+        "density": "compact",
+        "required": false,
+        "dataKeys": [
+          "framework",
+          "resources"
+        ]
+      },
+      {
+        "id": "contact",
+        "variant": "inline-links",
+        "density": "sparse",
+        "required": true,
+        "dataKeys": [
+          "contact"
+        ]
+      }
     ]
   },
   {
@@ -2140,6 +2498,48 @@
       "craft",
       "interaction",
       "design-engineer"
+    ],
+    "sceneGroup": "个人 IP 与作品集",
+    "slots": [
+      {
+        "id": "hero",
+        "variant": "crafted-statement",
+        "density": "sparse",
+        "required": true,
+        "dataKeys": [
+          "name",
+          "soul"
+        ]
+      },
+      {
+        "id": "projects",
+        "variant": "interactive-lab-grid",
+        "density": "balanced",
+        "required": true,
+        "dataKeys": [
+          "work",
+          "skills"
+        ]
+      },
+      {
+        "id": "proof",
+        "variant": "recognition-strip",
+        "density": "compact",
+        "required": false,
+        "dataKeys": [
+          "timeline",
+          "work"
+        ]
+      },
+      {
+        "id": "contact",
+        "variant": "quiet-links",
+        "density": "sparse",
+        "required": true,
+        "dataKeys": [
+          "contact"
+        ]
+      }
     ]
   },
   {
@@ -2179,7 +2579,58 @@
       "typography",
       "writing"
     ],
-    "designMdPath": "design-md/swiss-grid.md"
+    "designMdPath": "design-md/swiss-grid.md",
+    "sceneGroup": "个人 IP 与作品集",
+    "slots": [
+      {
+        "id": "hero",
+        "variant": "swiss-masthead",
+        "density": "sparse",
+        "required": true,
+        "dataKeys": [
+          "name",
+          "soul"
+        ]
+      },
+      {
+        "id": "projects",
+        "variant": "artifact-index",
+        "density": "balanced",
+        "required": true,
+        "dataKeys": [
+          "work",
+          "skills"
+        ]
+      },
+      {
+        "id": "essays",
+        "variant": "technical-notes",
+        "density": "balanced",
+        "required": false,
+        "dataKeys": [
+          "framework",
+          "resources"
+        ]
+      },
+      {
+        "id": "timeline",
+        "variant": "career-ledger",
+        "density": "compact",
+        "required": false,
+        "dataKeys": [
+          "timeline"
+        ]
+      },
+      {
+        "id": "contact",
+        "variant": "plain-footer",
+        "density": "sparse",
+        "required": true,
+        "dataKeys": [
+          "contact"
+        ]
+      }
+    ]
   },
   {
     "id": "emil-kowalski",
@@ -2217,6 +2668,48 @@
       "motion",
       "writing",
       "design-engineer"
+    ],
+    "sceneGroup": "个人 IP 与作品集",
+    "slots": [
+      {
+        "id": "hero",
+        "variant": "concise-headline",
+        "density": "sparse",
+        "required": true,
+        "dataKeys": [
+          "name",
+          "soul"
+        ]
+      },
+      {
+        "id": "essays",
+        "variant": "essay-with-demos",
+        "density": "balanced",
+        "required": true,
+        "dataKeys": [
+          "framework",
+          "skills"
+        ]
+      },
+      {
+        "id": "projects",
+        "variant": "compact-showcase",
+        "density": "compact",
+        "required": true,
+        "dataKeys": [
+          "work",
+          "resources"
+        ]
+      },
+      {
+        "id": "contact",
+        "variant": "minimal-links",
+        "density": "sparse",
+        "required": false,
+        "dataKeys": [
+          "contact"
+        ]
+      }
     ]
   },
   {
@@ -2255,6 +2748,57 @@
       "notes",
       "bookmarks",
       "writing"
+    ],
+    "sceneGroup": "个人 IP 与作品集",
+    "slots": [
+      {
+        "id": "hero",
+        "variant": "compact-profile",
+        "density": "balanced",
+        "required": true,
+        "dataKeys": [
+          "name",
+          "soul"
+        ]
+      },
+      {
+        "id": "bio",
+        "variant": "rail-summary",
+        "density": "balanced",
+        "required": true,
+        "dataKeys": [
+          "soul",
+          "skills"
+        ]
+      },
+      {
+        "id": "projects",
+        "variant": "bookmarks-grid",
+        "density": "compact",
+        "required": true,
+        "dataKeys": [
+          "work",
+          "resources"
+        ]
+      },
+      {
+        "id": "essays",
+        "variant": "dated-feed",
+        "density": "compact",
+        "required": false,
+        "dataKeys": [
+          "framework"
+        ]
+      },
+      {
+        "id": "contact",
+        "variant": "social-row",
+        "density": "sparse",
+        "required": false,
+        "dataKeys": [
+          "contact"
+        ]
+      }
     ]
   },
   {
@@ -2294,7 +2838,59 @@
       "writing",
       "simple"
     ],
-    "designMdPath": "design-md/dead-simple-web.md"
+    "designMdPath": "design-md/dead-simple-web.md",
+    "sceneGroup": "个人 IP 与作品集",
+    "slots": [
+      {
+        "id": "hero",
+        "variant": "editorial-lead",
+        "density": "sparse",
+        "required": true,
+        "dataKeys": [
+          "name",
+          "soul"
+        ]
+      },
+      {
+        "id": "proof",
+        "variant": "metrics-inline",
+        "density": "compact",
+        "required": false,
+        "dataKeys": [
+          "skills",
+          "work"
+        ]
+      },
+      {
+        "id": "essays",
+        "variant": "chronological-index",
+        "density": "balanced",
+        "required": true,
+        "dataKeys": [
+          "framework",
+          "resources"
+        ]
+      },
+      {
+        "id": "projects",
+        "variant": "selected-work-rows",
+        "density": "compact",
+        "required": false,
+        "dataKeys": [
+          "work"
+        ]
+      },
+      {
+        "id": "contact",
+        "variant": "newsletter-footer",
+        "density": "sparse",
+        "required": true,
+        "dataKeys": [
+          "contact",
+          "form"
+        ]
+      }
+    ]
   },
   {
     "id": "nippon-design-center",
@@ -2333,7 +2929,60 @@
       "japanese-ma",
       "agency"
     ],
-    "designMdPath": "design-md/japanese-ma.md"
+    "designMdPath": "design-md/japanese-ma.md",
+    "sceneGroup": "个人 IP 与作品集",
+    "slots": [
+      {
+        "id": "hero",
+        "variant": "ma-statement",
+        "density": "sparse",
+        "required": true,
+        "dataKeys": [
+          "name",
+          "soul"
+        ]
+      },
+      {
+        "id": "bio",
+        "variant": "studio-philosophy",
+        "density": "sparse",
+        "required": true,
+        "dataKeys": [
+          "soul",
+          "framework"
+        ]
+      },
+      {
+        "id": "projects",
+        "variant": "gallery-grid",
+        "density": "balanced",
+        "required": true,
+        "dataKeys": [
+          "work",
+          "skills"
+        ]
+      },
+      {
+        "id": "proof",
+        "variant": "client-archive",
+        "density": "compact",
+        "required": false,
+        "dataKeys": [
+          "timeline",
+          "work"
+        ]
+      },
+      {
+        "id": "contact",
+        "variant": "inquiry-sheet",
+        "density": "sparse",
+        "required": true,
+        "dataKeys": [
+          "contact",
+          "form"
+        ]
+      }
+    ]
   },
   {
     "id": "tw93",
@@ -2371,6 +3020,57 @@
       "developer",
       "blog",
       "writing"
+    ],
+    "sceneGroup": "个人 IP 与作品集",
+    "slots": [
+      {
+        "id": "hero",
+        "variant": "bilingual-intro",
+        "density": "balanced",
+        "required": true,
+        "dataKeys": [
+          "name",
+          "soul"
+        ]
+      },
+      {
+        "id": "projects",
+        "variant": "open-source-cards",
+        "density": "balanced",
+        "required": true,
+        "dataKeys": [
+          "work",
+          "skills"
+        ]
+      },
+      {
+        "id": "essays",
+        "variant": "weekly-notes-list",
+        "density": "compact",
+        "required": true,
+        "dataKeys": [
+          "framework",
+          "resources"
+        ]
+      },
+      {
+        "id": "timeline",
+        "variant": "year-archive",
+        "density": "compact",
+        "required": false,
+        "dataKeys": [
+          "timeline"
+        ]
+      },
+      {
+        "id": "contact",
+        "variant": "footer-channels",
+        "density": "sparse",
+        "required": true,
+        "dataKeys": [
+          "contact"
+        ]
+      }
     ]
   },
   {
@@ -2410,7 +3110,8 @@
       "precision",
       "product"
     ],
-    "designMdPath": "design-md/swiss-grid.md"
+    "designMdPath": "design-md/swiss-grid.md",
+    "sceneGroup": "产品与工具"
   },
   {
     "id": "vercel",
@@ -2449,7 +3150,8 @@
       "grid",
       "product"
     ],
-    "designMdPath": "design-md/swiss-grid.md"
+    "designMdPath": "design-md/swiss-grid.md",
+    "sceneGroup": "产品与工具"
   },
   {
     "id": "raycast",
@@ -2487,7 +3189,8 @@
       "dark-mode",
       "launcher",
       "product"
-    ]
+    ],
+    "sceneGroup": "产品与工具"
   },
   {
     "id": "things-app",
@@ -2525,7 +3228,8 @@
       "productivity",
       "mac",
       "product"
-    ]
+    ],
+    "sceneGroup": "产品与工具"
   },
   {
     "id": "daylight-computer",
@@ -2563,7 +3267,8 @@
       "calm-tech",
       "warm",
       "product"
-    ]
+    ],
+    "sceneGroup": "产品与工具"
   },
   {
     "id": "teenage-engineering",
@@ -2601,7 +3306,8 @@
       "audio",
       "industrial",
       "dieter-rams"
-    ]
+    ],
+    "sceneGroup": "建筑与品牌器物"
   },
   {
     "id": "analogue",
@@ -2639,7 +3345,8 @@
       "gaming",
       "monochrome",
       "industrial"
-    ]
+    ],
+    "sceneGroup": "建筑与品牌器物"
   },
   {
     "id": "nothing-tech",
@@ -2677,7 +3384,8 @@
       "phone",
       "dot-matrix",
       "industrial"
-    ]
+    ],
+    "sceneGroup": "建筑与品牌器物"
   },
   {
     "id": "vitsoe",
@@ -2715,7 +3423,8 @@
       "dieter-rams",
       "classic",
       "industrial"
-    ]
+    ],
+    "sceneGroup": "建筑与品牌器物"
   },
   {
     "id": "balmuda",
@@ -2753,7 +3462,8 @@
       "appliances",
       "dark-mode",
       "industrial"
-    ]
+    ],
+    "sceneGroup": "建筑与品牌器物"
   },
   {
     "id": "norm-architects",
@@ -2791,6 +3501,57 @@
       "soft-minimal",
       "warm",
       "studio"
+    ],
+    "sceneGroup": "建筑与品牌器物",
+    "slots": [
+      {
+        "id": "hero",
+        "variant": "fullbleed-calm",
+        "density": "sparse",
+        "required": true,
+        "dataKeys": [
+          "name",
+          "soul"
+        ]
+      },
+      {
+        "id": "bio",
+        "variant": "soft-minimal-ethos",
+        "density": "sparse",
+        "required": true,
+        "dataKeys": [
+          "soul",
+          "framework"
+        ]
+      },
+      {
+        "id": "projects",
+        "variant": "editorial-portfolio",
+        "density": "balanced",
+        "required": true,
+        "dataKeys": [
+          "work"
+        ]
+      },
+      {
+        "id": "timeline",
+        "variant": "monograph-index",
+        "density": "compact",
+        "required": false,
+        "dataKeys": [
+          "timeline",
+          "resources"
+        ]
+      },
+      {
+        "id": "contact",
+        "variant": "studio-address",
+        "density": "sparse",
+        "required": true,
+        "dataKeys": [
+          "contact"
+        ]
+      }
     ]
   },
   {
@@ -2829,7 +3590,8 @@
       "nordic",
       "grid",
       "studio"
-    ]
+    ],
+    "sceneGroup": "建筑与品牌器物"
   },
   {
     "id": "pentagram",
@@ -2867,7 +3629,8 @@
       "branding",
       "swiss-grid",
       "studio"
-    ]
+    ],
+    "sceneGroup": "建筑与品牌器物"
   },
   {
     "id": "kengo-kuma",
@@ -2906,7 +3669,8 @@
       "wood",
       "studio"
     ],
-    "designMdPath": "design-md/japanese-ma.md"
+    "designMdPath": "design-md/japanese-ma.md",
+    "sceneGroup": "建筑与品牌器物"
   },
   {
     "id": "neri-and-hu",
@@ -2944,7 +3708,8 @@
       "architecture",
       "interiors",
       "studio"
-    ]
+    ],
+    "sceneGroup": "建筑与品牌器物"
   },
   {
     "id": "vector-architects",
@@ -2983,7 +3748,8 @@
       "space",
       "studio"
     ],
-    "designMdPath": "design-md/eastern-editorial.md"
+    "designMdPath": "design-md/eastern-editorial.md",
+    "sceneGroup": "建筑与品牌器物"
   },
   {
     "id": "klim-type",
@@ -3020,7 +3786,8 @@
       "typography",
       "foundry",
       "specimen"
-    ]
+    ],
+    "sceneGroup": "产品与工具"
   },
   {
     "id": "dinamo",
@@ -3058,7 +3825,8 @@
       "foundry",
       "brutalist",
       "interactive"
-    ]
+    ],
+    "sceneGroup": "产品与工具"
   },
   {
     "id": "grilli-type",
@@ -3095,7 +3863,8 @@
       "typography",
       "foundry",
       "swiss-grid"
-    ]
+    ],
+    "sceneGroup": "产品与工具"
   },
   {
     "id": "pangram-pangram",
@@ -3132,7 +3901,8 @@
       "typography",
       "foundry",
       "modern"
-    ]
+    ],
+    "sceneGroup": "产品与工具"
   },
   {
     "id": "muji-global",
@@ -3171,7 +3941,8 @@
       "japanese-ma",
       "retail"
     ],
-    "designMdPath": "design-md/japanese-ma.md"
+    "designMdPath": "design-md/japanese-ma.md",
+    "sceneGroup": "建筑与品牌器物"
   },
   {
     "id": "aesop",
@@ -3209,7 +3980,8 @@
       "editorial",
       "warm",
       "lifestyle"
-    ]
+    ],
+    "sceneGroup": "建筑与品牌器物"
   },
   {
     "id": "kinto",
@@ -3248,7 +4020,8 @@
       "warm",
       "lifestyle"
     ],
-    "designMdPath": "design-md/japanese-ma.md"
+    "designMdPath": "design-md/japanese-ma.md",
+    "sceneGroup": "建筑与品牌器物"
   },
   {
     "id": "frama",
@@ -3286,7 +4059,8 @@
       "interior",
       "warm",
       "lifestyle"
-    ]
+    ],
+    "sceneGroup": "建筑与品牌器物"
   },
   {
     "id": "songmont",
@@ -3325,6 +4099,7 @@
       "warm",
       "lifestyle",
       "eastern"
-    ]
+    ],
+    "sceneGroup": "建筑与品牌器物"
   }
 ]

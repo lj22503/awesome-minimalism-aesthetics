@@ -50,6 +50,11 @@ STYLES = {
 }
 TONES = {"light", "dark", "warm", "both"}
 LAYERS = {"site_template", "source_library", "spec_tool"}
+SCENE_GROUPS = {"写作与阅读", "个人 IP 与作品集", "产品与工具", "建筑与品牌器物"}
+SLOT_IDS = {"hero", "bio", "proof", "essays", "timeline", "projects", "contact"}
+SLOT_DENSITIES = {"sparse", "balanced", "compact"}
+SLOT_DATA_KEYS = {"soul", "framework", "skills", "work", "timeline", "resources", "form", "contact", "name"}
+SLOT_REQUIRED_KEYS = {"id", "variant", "density", "required", "dataKeys"}
 REQUIRED_KEYS = {
     "id",
     "name",
@@ -73,6 +78,9 @@ OPTIONAL_KEYS = {
     "structure",
     "subtracted",
     "hook",
+    "sceneGroup",
+    "sceneTags",
+    "slots",
 }
 PALETTE_KEYS = {"bg", "surface", "ink", "muted", "accent"}
 FONT_KEYS = {"display", "body", "mono"}
@@ -135,6 +143,42 @@ def validate_works(works: list[dict]) -> list[str]:
         for text_key in ("structure", "subtracted", "hook"):
             if text_key in item and (not isinstance(item[text_key], str) or len(item[text_key].strip()) < 4):
                 errors.append(f"{prefix} {text_key} must be a non-empty string (min 4 chars).")
+
+        if "sceneGroup" in item and item["sceneGroup"] not in SCENE_GROUPS:
+            errors.append(f"{prefix} Invalid sceneGroup: {item['sceneGroup']!r}")
+
+        if "sceneTags" in item:
+            st = item["sceneTags"]
+            if not isinstance(st, list) or not st or not all(isinstance(t, str) and t.strip() for t in st):
+                errors.append(f"{prefix} sceneTags must be a non-empty list of strings.")
+
+        if "slots" in item:
+            slots = item["slots"]
+            if not isinstance(slots, list) or not slots:
+                errors.append(f"{prefix} slots must be a non-empty list of objects.")
+            else:
+                for s_idx, slot in enumerate(slots):
+                    sp = f"{prefix}.slots[{s_idx}]"
+                    if not isinstance(slot, dict):
+                        errors.append(f"{sp} Slot must be an object.")
+                        continue
+                    s_missing = SLOT_REQUIRED_KEYS - slot.keys()
+                    s_extra = slot.keys() - SLOT_REQUIRED_KEYS
+                    if s_missing:
+                        errors.append(f"{sp} Missing keys: {sorted(s_missing)}")
+                    if s_extra:
+                        errors.append(f"{sp} Unexpected keys: {sorted(s_extra)}")
+                    if slot.get("id") not in SLOT_IDS:
+                        errors.append(f"{sp} Invalid slot id: {slot.get('id')!r}")
+                    if not isinstance(slot.get("variant"), str) or not slot["variant"].strip():
+                        errors.append(f"{sp} variant must be a non-empty string.")
+                    if slot.get("density") not in SLOT_DENSITIES:
+                        errors.append(f"{sp} Invalid density: {slot.get('density')!r}")
+                    if not isinstance(slot.get("required"), bool):
+                        errors.append(f"{sp} required must be a boolean.")
+                    dks = slot.get("dataKeys")
+                    if not isinstance(dks, list) or not dks or not all(isinstance(k, str) and k in SLOT_DATA_KEYS for k in dks):
+                        errors.append(f"{sp} Invalid dataKeys: {dks!r}")
 
         palette = item.get("palette")
         if not isinstance(palette, dict) or set(palette.keys()) != PALETTE_KEYS:
@@ -211,6 +255,15 @@ def count_layers(works: list[dict]) -> dict[str, int]:
     return counts
 
 
+def count_scene_groups(works: list[dict]) -> dict[str, int]:
+    counts = {g: 0 for g in ("写作与阅读", "个人 IP 与作品集", "产品与工具", "建筑与品牌器物")}
+    for item in works:
+        g = item.get("sceneGroup")
+        if g in counts:
+            counts[g] += 1
+    return counts
+
+
 def update_readme_count_badge(count: int) -> bool:
     if not README_PATH.is_file():
         return False
@@ -253,6 +306,8 @@ def main() -> int:
     preview_map = load_preview_image_map()
     enriched_works, preview_count = inject_preview_images(works, preview_map)
     layer_counts = count_layers(enriched_works)
+    scene_group_counts = count_scene_groups(enriched_works)
+    slot_blueprint_count = sum(1 for item in enriched_works if item.get("slots"))
 
     if args.check_only:
         print(
@@ -272,6 +327,8 @@ def main() -> int:
         "count": len(enriched_works),
         "previewCount": preview_count,
         "layerCounts": layer_counts,
+        "sceneGroupCounts": scene_group_counts,
+        "slotBlueprintCount": slot_blueprint_count,
         "works": enriched_works,
         "designDocs": design_docs,
     }

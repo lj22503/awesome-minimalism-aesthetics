@@ -1,6 +1,6 @@
 # Awesome Minimalism Aesthetics
 
-<!-- WORKS_COUNT_BADGE -->![Works](https://img.shields.io/badge/works-45-111111?style=flat-square)<!-- /WORKS_COUNT_BADGE -->
+<!-- WORKS_COUNT_BADGE -->![Works](https://img.shields.io/badge/works-95-111111?style=flat-square)<!-- /WORKS_COUNT_BADGE -->
 ![Schema](https://img.shields.io/badge/schema-Draft%202020--12-111111?style=flat-square)
 ![License](https://img.shields.io/badge/license-CC0--1.0-111111?style=flat-square)
 
@@ -13,7 +13,7 @@
 
 | 路径 | 职责 / Role |
 | --- | --- |
-| `data/works.json` | 结构化核心数据源（当前收录 **45** 条实测验证的全球与中国极简作品/资源） |
+| `data/works.json` | 结构化核心数据源（**95** 条：50 个 Layer 1 实站范例 + 27 个 Layer 2 审美信源 + 18 个规范与工具，已抓取 **54** 张实站截图，支持面向 `ip-studio` 的 `sceneGroup` 与 `slots` 蓝图） 
 | `schema/works.schema.json` | JSON Schema (Draft 2020-12) 严格字段契约（色板 Hex / 字体 / 减法动作 / Prompt） |
 | `design-md/` | 4 份旗舰级 9 节 `DESIGN.md` 逆向拆解模板（`swiss-grid` / `japanese-ma` / `dead-simple-web` / `eastern-editorial`） |
 | `site/` | 博物馆级高对比静态画廊（`#F4F4F2` 纸底 + `#FFFFFF` 纯白卡片 + `#111111` 墨色），零构建零外部依赖 |

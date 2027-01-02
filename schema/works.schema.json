@@ -42,7 +42,13 @@
       },
       "region": {
         "type": "string",
-        "enum": ["Global", "Europe", "Japan", "China", "North America"]
+        "enum": [
+          "Global",
+          "Europe",
+          "Japan",
+          "China",
+          "North America"
+        ]
       },
       "category": {
         "type": "string",
@@ -72,11 +78,20 @@
       },
       "tone": {
         "type": "string",
-        "enum": ["light", "dark", "warm", "both"]
+        "enum": [
+          "light",
+          "dark",
+          "warm",
+          "both"
+        ]
       },
       "layer": {
         "type": "string",
-        "enum": ["site_template", "source_library", "spec_tool"],
+        "enum": [
+          "site_template",
+          "source_library",
+          "spec_tool"
+        ],
         "description": "Two-layer taxonomy: site_template (Layer 1 real sites), source_library (Layer 2 aesthetic sources), spec_tool (CSS/design specs & tools)."
       },
       "subcategory": {
@@ -105,24 +120,58 @@
       },
       "palette": {
         "type": "object",
-        "required": ["bg", "surface", "ink", "muted", "accent"],
+        "required": [
+          "bg",
+          "surface",
+          "ink",
+          "muted",
+          "accent"
+        ],
         "additionalProperties": false,
         "properties": {
-          "bg": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
-          "surface": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
-          "ink": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
-          "muted": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
-          "accent": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" }
+          "bg": {
+            "type": "string",
+            "pattern": "^#[0-9A-Fa-f]{6}$"
+          },
+          "surface": {
+            "type": "string",
+            "pattern": "^#[0-9A-Fa-f]{6}$"
+          },
+          "ink": {
+            "type": "string",
+            "pattern": "^#[0-9A-Fa-f]{6}$"
+          },
+          "muted": {
+            "type": "string",
+            "pattern": "^#[0-9A-Fa-f]{6}$"
+          },
+          "accent": {
+            "type": "string",
+            "pattern": "^#[0-9A-Fa-f]{6}$"
+          }
         }
       },
       "fonts": {
         "type": "object",
-        "required": ["display", "body", "mono"],
+        "required": [
+          "display",
+          "body",
+          "mono"
+        ],
         "additionalProperties": false,
         "properties": {
-          "display": { "type": "string", "minLength": 1 },
-          "body": { "type": "string", "minLength": 1 },
-          "mono": { "type": "string", "minLength": 1 }
+          "display": {
+            "type": "string",
+            "minLength": 1
+          },
+          "body": {
+            "type": "string",
+            "minLength": 1
+          },
+          "mono": {
+            "type": "string",
+            "minLength": 1
+          }
         }
       },
       "subtraction": {
@@ -147,8 +196,93 @@
       },
       "tags": {
         "type": "array",
-        "items": { "type": "string", "minLength": 1 },
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
         "minItems": 1
+      },
+      "sceneGroup": {
+        "type": "string",
+        "enum": [
+          "写作与阅读",
+          "个人 IP 与作品集",
+          "产品与工具",
+          "建筑与品牌器物"
+        ],
+        "description": "Creator-perspective scene grouping for Layer 1 site_template entries."
+      },
+      "sceneTags": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "minItems": 1,
+        "description": "Optional cross-cutting scene tags (e.g., 个人 IP on writer-personal sites)."
+      },
+      "slots": {
+        "type": "array",
+        "minItems": 1,
+        "description": "Optional ip-studio blueprint slot sequence mapped to the 7 personal-IP dimensions.",
+        "items": {
+          "type": "object",
+          "required": [
+            "id",
+            "variant",
+            "density",
+            "required",
+            "dataKeys"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "string",
+              "enum": [
+                "hero",
+                "bio",
+                "proof",
+                "essays",
+                "timeline",
+                "projects",
+                "contact"
+              ]
+            },
+            "variant": {
+              "type": "string",
+              "minLength": 1
+            },
+            "density": {
+              "type": "string",
+              "enum": [
+                "sparse",
+                "balanced",
+                "compact"
+              ]
+            },
+            "required": {
+              "type": "boolean"
+            },
+            "dataKeys": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "soul",
+                  "framework",
+                  "skills",
+                  "work",
+                  "timeline",
+                  "resources",
+                  "form",
+                  "contact",
+                  "name"
+                ]
+              }
+            }
+          }
+        }
       }
     }
   }
