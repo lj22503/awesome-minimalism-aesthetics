@@ -72,7 +72,36 @@
       },
       "tone": {
         "type": "string",
-        "enum": ["light", "dark", "both"]
+        "enum": ["light", "dark", "warm", "both"]
+      },
+      "layer": {
+        "type": "string",
+        "enum": ["site_template", "source_library", "spec_tool"],
+        "description": "Two-layer taxonomy: site_template (Layer 1 real sites), source_library (Layer 2 aesthetic sources), spec_tool (CSS/design specs & tools)."
+      },
+      "subcategory": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Optional fine-grained grouping such as Publishing/Press, Editorial/Magazine, Writing/Essay, Portfolio/Personal, Product/SaaS, Hardware/Object, Architecture/Studio, Type Foundry, or Lifestyle."
+      },
+      "writing_ref": {
+        "type": "boolean",
+        "description": "Whether this entry is a strong reference for writing-focused personal sites or essays."
+      },
+      "structure": {
+        "type": "string",
+        "minLength": 4,
+        "description": "Concise layout skeleton breakdown (布局骨架)."
+      },
+      "subtracted": {
+        "type": "string",
+        "minLength": 4,
+        "description": "Concise note on what the site removed (它删掉了什么)."
+      },
+      "hook": {
+        "type": "string",
+        "minLength": 4,
+        "description": "Concise note on the standout detail worth learning (最值得学的点)."
       },
       "palette": {
         "type": "object",
